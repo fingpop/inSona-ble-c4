@@ -1,0 +1,128 @@
+<devicedata>
+  <copyright>Copyright 2020 inSona Corporation. All rights reserved.</copyright>
+  <config>
+    <properties>
+      <property>
+        <name>Device ID</name>
+        <type>STRING</type>
+        <default>1</default>
+        <readonly>false</readonly>
+      </property>
+      <property>
+        <name>Blind Level</name>
+        <type>RANGED_INTEGER</type>
+        <minimum>0</minimum>
+        <maximum>100</maximum>
+        <default>1</default>
+        <readonly>true</readonly>
+      </property>
+      <property>
+        <name>Driver Version</name>
+        <type>STRING</type>
+        <default />
+        <readonly>true</readonly>
+      </property>
+      <property>
+        <name>Debug Mode</name>
+        <type>LIST</type>
+        <items>
+          <item>true</item>
+          <item>false</item>
+        </items>
+        <default>false</default>
+        <readonly>false</readonly>
+      </property>
+      <property>
+        <name>Log Level</name>
+        <type>LIST</type>
+        <readonly>false</readonly>
+        <default>2 - Warning</default>
+        <items>
+          <item>0 - Alert</item>
+          <item>1 - Error</item>
+          <item>2 - Warning</item>
+          <item>3 - Info</item>
+          <item>4 - Trace</item>
+          <item>5 - Debug</item>
+        </items>
+      </property>
+    </properties>
+    <actions>
+    </actions>
+    <commands></commands>
+    <script file="driver.lua" encryption="2" />
+    <documentation file="doc.rtf" />
+  </config>
+  <capabilities>
+    <can_stop>True</can_stop>
+    <has_level>True</has_level>
+    <level_closed>0</level_closed>
+    <level_open>100</level_open>
+    <level_unknown>-1</level_unknown>
+    <level_discrete_control>True</level_discrete_control>
+    <type>4</type>
+  </capabilities>
+  <name>inSona BLE BlindV2</name>
+  <small>devices_sm\blinds.gif</small>
+  <large>devices_lg\blinds.gif</large>
+  <control>lua_gen</control>
+  <driver>DriverWorks</driver>
+  <composer_categories>
+    <category>Motorization</category>
+  </composer_categories>
+  <navigator_categories>
+    <category>Comfort</category>
+  </navigator_categories>
+  <proxies qty="1">
+    <proxy proxybindingid="5001" name="inSona BLE BlindV2">blind</proxy>
+  </proxies>
+  <search_types>
+    <type>inSona_BlindV2</type>
+  </search_types>
+  <states />
+  <connections>
+    <connection>
+      <id>1</id>
+      <facing>6</facing>
+      <connectionname>inSona BLE Blind</connectionname>
+      <type>1</type>
+      <consumer>True</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>True</linelevel>
+      <classes>
+        <class>
+          <classname>inSona_BLE_Service</classname>
+          <autobind>True</autobind>
+        </class>
+      </classes>
+    </connection>
+    <connection>
+      <id>5001</id>
+      <facing>6</facing>
+      <connectionname>Blinds</connectionname>
+      <type>2</type>
+      <consumer>false</consumer>
+      <audiosource>false</audiosource>
+      <videosource>false</videosource>
+      <linelevel>false</linelevel>
+      <classes>
+        <class>
+          <classname>BLIND</classname>
+        </class>
+      </classes>
+    </connection>
+  </connections>
+  <manufacturer>inSona</manufacturer>
+  <creator>inSona</creator>
+  <created>04/13/2020 10:09 AM</created>
+  <modified>04/13/2020 10:09 AM</modified>
+  <version>105</version>
+  <model>inSona_BlindV2</model>
+  <front />
+  <back />
+  <top />
+  <bottom />
+  <left />
+  <right />
+</devicedata>

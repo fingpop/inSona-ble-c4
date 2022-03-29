@@ -1,0 +1,182 @@
+<devicedata>
+  <copyright>Copyright 2020  inSona Corporation.  All rights reserved.</copyright>
+  <manufacturer>inSona</manufacturer>
+  <creator>inSona</creator>
+  <created>01/12/2021 10:11 AM</created>
+  <modified>01/12/2021 10:11 AM</modified>
+  <name>inSona_BLE_Switch</name>
+  <model>inSona_BLE_Switch</model>
+  <proxies>
+    <proxy proxybindingid="5001" name="inSona BLE Switch">light_v2</proxy>
+  </proxies>
+  <control>lua_gen</control>
+  <driver>DriverWorks</driver>
+  <composer_categories>
+    <category>Lighting</category>
+  </composer_categories>
+  <version>101</version>
+  <small>devices_sm/dimmer.gif</small>
+  <large>devices_lg/dimmer.gif</large>
+  <capabilities>
+    <on_off>True</on_off>
+    <has_leds>True</has_leds>
+    <has_button_events>false</has_button_events>
+    <load_group_support>false</load_group_support>
+    <supports_broadcast_scenes>false</supports_broadcast_scenes>
+    <advanced_scene_support>True</advanced_scene_support>
+    <hide_proxy_events>false</hide_proxy_events>
+    <hide_proxy_properties>false</hide_proxy_properties>
+    <buttons_are_virtual>false</buttons_are_virtual>
+  </capabilities>
+  <states />
+  <conditionals />
+  <connections>
+    <connection>
+      <id>1</id>
+      <facing>6</facing>
+      <connectionname>inSona BLE Switch</connectionname>
+      <type>1</type>
+      <consumer>True</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>True</linelevel>
+      <classes>
+        <class>
+          <classname>inSona_BLE_Service</classname>
+          <autobind>True</autobind>
+        </class>
+      </classes>
+    </connection>
+    <connection proxybindingid="5001">
+      <id>5101</id>
+      <facing>6</facing>
+      <connectionname>Light</connectionname>
+      <type>2</type>
+      <consumer>False</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>False</linelevel>
+      <classes>
+        <class>
+          <classname>LIGHT_V2</classname>
+        </class>
+      </classes>
+    </connection>
+    <connection>
+      <id>301</id>
+      <facing>6</facing>
+      <connectionname>Top Button Link</connectionname>
+      <type>1</type>
+      <consumer>False</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>True</linelevel>
+      <classes>
+        <class>
+          <classname>BUTTON_LINK</classname>
+        </class>
+      </classes>
+    </connection>
+    <connection>
+      <id>302</id>
+      <facing>6</facing>
+      <connectionname>Bottom Button Link</connectionname>
+      <type>1</type>
+      <consumer>False</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>True</linelevel>
+      <classes>
+        <class>
+          <classname>BUTTON_LINK</classname>
+        </class>
+      </classes>
+    </connection>
+    <connection>
+      <id>303</id>
+      <facing>6</facing>
+      <connectionname>Toggle Button Link</connectionname>
+      <type>1</type>
+      <consumer>False</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>True</linelevel>
+      <classes>
+        <class>
+          <classname>BUTTON_LINK</classname>
+        </class>
+      </classes>
+    </connection>
+  </connections>
+  <events>
+    <event>
+      <id>1</id>
+      <name>Level Change</name>
+      <description>Light Level Changes</description>
+    </event>
+  </events>
+  <config>
+    <properties>
+      <property>
+        <name>Light Level</name>
+        <type>STRING</type>
+        <default>1</default>
+        <readonly>true</readonly>
+      </property>
+      <property>
+        <name>Mac Addr</name>
+        <type>STRING</type>
+        <default>1</default>
+        <readonly>false</readonly>
+      </property>
+      <property>
+        <name>Driver Version</name>
+        <type>STRING</type>
+        <default />
+        <readonly>true</readonly>
+      </property>
+      <property>
+        <name>SceneData1</name>
+        <type>STRING</type>
+        <default />
+        <readonly>true</readonly>
+      </property>
+      <property>
+        <name>LastStatus</name>
+        <type>STRING</type>
+        <default></default>
+        <readonly>true</readonly>
+      </property>
+    </properties>
+    <actions>
+      <action>
+        <name>Light ON</name>
+        <command>ON</command>
+      </action>
+      <action>
+        <name>Light OFF</name>
+        <command>OFF</command>
+      </action>
+      <action>
+        <name>QueryState</name>
+        <command>QueryState</command>
+      </action>
+    </actions>
+    <commands>
+      <command>
+        <name>ON</name>
+        <description>Light ON</description>
+      </command>
+      <command>
+        <name>OFF</name>
+        <description>Light OFF</description>
+      </command>
+      <command>
+        <name>QueryState</name>
+        <description>QueryState</description>
+      </command>
+    </commands>
+    <script file="driver.lua" encryption="2" />
+    <documentation file="documentation.rtf" />
+  </config>
+</devicedata>

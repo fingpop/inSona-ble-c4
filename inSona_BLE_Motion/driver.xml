@@ -1,0 +1,123 @@
+<devicedata>
+  <copyright>Copyright 2020 Wirepath Home Systems, LLC. All Rights Reserved.</copyright>
+  <creator>inSona</creator>
+  <manufacturer>inSona</manufacturer>
+  <name>inSona BLE Sensor</name>
+  <model>inSona_BLE_Sensor</model>
+  <created>06/26/2021 3:21 PM</created>
+  <modified>06/26/2021 3:21 PM</modified>
+  <version>1</version>
+  <controlmethod>other</controlmethod>
+  <small>devices_sm/contactsingle_motionsensor_close.gif</small>
+  <large>devices_lg/contactsingle_motionsensor_close.gif</large>
+  <control>lua_gen</control>
+  <proxies qty="1">
+    <proxy proxy="5001" name="Lutron LEAP Occupancy Sensor">contactsingle_motionsensor</proxy>
+  </proxies>
+  <driver>DriverWorks</driver>
+  <connections>
+    <connection>
+      <id>5001</id>
+      <facing>6</facing>
+      <connectionname>Contact Sensor</connectionname>
+      <type>2</type>
+      <consumer>False</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>False</linelevel>
+      <classes>
+        <class>
+          <classname>CONTACT_SENSOR</classname>
+        </class>
+      </classes>
+    </connection>
+    <connection>
+      <id>1</id>
+      <facing>6</facing>
+      <connectionname>inSona BLE Blind</connectionname>
+      <type>1</type>
+      <consumer>True</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>True</linelevel>
+      <classes>
+        <class>
+          <classname>inSona_BLE_Service</classname>
+          <autobind>True</autobind>
+        </class>
+      </classes>
+    </connection>
+  </connections>
+  <powermanagementmethod>AlwaysOn</powermanagementmethod>
+  <states>
+    <state>
+      <id>1</id>
+      <small>devices_sm\contactsingle_motionsensor_open.gif</small>
+      <large>devices_lg\contactsingle_motionsensor_open.gif</large>
+    </state>
+    <state>
+      <id>2</id>
+      <small>devices_sm\contactsingle_motionsensor_close.gif</small>
+      <large>devices_lg\contactsingle_motionsensor_close.gif</large>
+    </state>
+  </states>
+  <conditionals />
+  <events />
+  <config>
+    <documentation file="www/documentation.rtf"></documentation>
+    <!-- to encrypt set attribute in script tag to encryption="2" -->
+    <script file="driver.lua" encryption="2" jit="1"></script>
+    <actions>
+      <action>
+        <name>Get Occupancy Status</name>
+        <command>GET_OCCUPANCY_STATUS</command>
+      </action>
+    </actions>
+    <commands>
+      <command>
+        <name>Get Status</name>
+        <description>Get NAME Status</description>
+      </command>
+    </commands>
+    <properties>
+      <property>
+        <name>Debug Mode</name>
+        <type>LIST</type>
+        <items>
+          <item>true</item>
+          <item>false</item>
+        </items>
+        <default>false</default>
+        <readonly>false</readonly>
+      </property>
+      <property>
+        <name>Mac Addr</name>
+        <type>STRING</type>
+        <default>1</default>
+        <readonly>false</readonly>
+      </property>
+      <property>
+        <name>Driver Version</name>
+        <type>STRING</type>
+        <readonly>true</readonly>
+        <default>1</default>
+      </property>
+      <property>
+        <name>getid</name>
+        <type>LIST</type>
+        <default>true</default>
+        <items>
+          <item>true</item>
+          <item>false</item>
+        </items>
+      </property>
+    </properties>
+  </config>
+  <composer_categories>
+    <category>Sensors</category>
+  </composer_categories>
+  <navigator_categories>
+    <category>Home</category>
+  </navigator_categories>
+  <search_types></search_types>
+</devicedata>

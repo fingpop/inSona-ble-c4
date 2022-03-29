@@ -1,0 +1,12 @@
+﻿<Driver type="c4z" name="inSona_BLE_KEYPAD" squishLua="true" manualsquish="true">
+ <Items>
+  <Item type="dir" c4zDir="icons" name="icons" recurse="true" exclude="false" />
+  <Item type="dir" c4zDir="www" name="www" recurse="true" exclude="false" />
+  <Item type="file" name="driver.lua" />
+  <Item type="file" name="driver.xml" />
+  <Item type="file" name="doucement.rtf" />
+ </Items>
+ <Squishy>
+  <File>driver.lua</File>
+ </Squishy>
+</Driver>

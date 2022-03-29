@@ -1,0 +1,149 @@
+<devicedata>
+  <copyright>Copyright 2020  inSona Corporation.  All rights reserved.</copyright>
+  <manufacturer>inSona</manufacturer>
+  <creator>inSona</creator>
+  <created>04/18/2020 9:32 AM</created>
+  <modified>04/18/2020 9:32 AM</modified>
+  <name>Bus BLE Ethernet Gateway V2</name>
+  <model>IN-C21-GATEWAY</model>
+  <combo>true</combo>
+  <proxies>
+    <proxy proxybindingid="5000">inSona_BLE_GATEWAY_V2</proxy>
+  </proxies>
+  <control>lua_gen</control>
+  <driver>DriverWorks</driver>
+  <version>101</version>
+  <events />
+  <capabilities />
+  <connections>
+    <connection>
+      <id>6001</id>
+      <facing>6</facing>
+      <connectionname>IP</connectionname>
+      <type>4</type>
+      <consumer>true</consumer>
+      <audiosource>false</audiosource>
+      <videosource>false</videosource>
+      <linelevel>true</linelevel>
+      <classes>
+        <class>
+          <classname>TCP</classname>
+          <ports>
+            <port>
+              <number>8091</number>
+              <auto_connect>true</auto_connect>
+              <monitor_connection>true</monitor_connection>
+              <keep_connection>true</keep_connection>
+            </port>
+          </ports>
+        </class>
+      </classes>
+    </connection>
+    <connection>
+      <id>1</id>
+      <facing>6</facing>
+      <connectionname>Gateway</connectionname>
+      <type>1</type>
+      <consumer>False</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>True</linelevel>
+      <classes>
+        <class>
+          <classname>inSona_BLE_Service</classname>
+          <autobind>True</autobind>
+        </class>
+      </classes>
+    </connection>
+  </connections>
+  <config>
+    <properties>
+      <property>
+        <name>License</name>
+        <type>STRING</type>
+        <default></default>
+        <readonly>false</readonly>
+      </property>
+      <property>
+        <name>Active Status</name>
+        <type>STRING</type>
+        <default>Not actived</default>
+        <readonly>true</readonly>
+      </property>
+      <property>
+        <name>Debug Mode</name>
+        <type>LIST</type>
+        <items>
+          <item>true</item>
+          <item>false</item>
+        </items>
+        <default>false</default>
+        <readonly>false</readonly>
+      </property>
+      <property>
+        <name>Driver Version</name>
+        <type>STRING</type>
+        <default />
+        <readonly>true</readonly>
+      </property>
+      <property>
+        <name>BindList</name>
+        <type>STRING</type>
+        <default></default>
+        <password>false</password>
+        <readonly>true</readonly>
+      </property>
+      <property>
+        <name>Connected Status</name>
+        <type>STRING</type>
+        <default></default>
+        <readonly>true</readonly>
+      </property>
+      <property>
+        <name>SendTimer</name>
+        <type>STRING</type>
+        <default>50</default>
+      </property>
+      <property>
+        <name>SceneData</name>
+        <type>STRING</type>
+        <default />
+        <readonly>true</readonly>
+      </property>
+    </properties>
+    <actions>
+      <action>
+        <name>Sync Status</name>
+        <command>SyncStatus</command>
+      </action>
+      <action>
+        <name>Add Device Drivers</name>
+        <command>SyncDeviceID</command>
+      </action>
+      <action>
+        <name>Sync Project</name>
+        <command>SyncProject</command>
+      </action>
+    </actions>
+    <commands>
+      <command>
+        <name>Active Scenes</name>
+        <description>Select  Scenes PARAM1 on NAME</description>
+        <params>
+          <param>
+            <name>Scenes</name>
+            <type>CUSTOM_SELECT:GetScenes</type>
+          </param>
+        </params>
+      </command>
+    </commands>
+    <script file="driver.lua" encryption="2"></script>
+    <documentation file="documentation.rtf" />
+    <identify_text>Entering gateway IP address to identify.</identify_text>
+  </config>
+  <composer_categories>
+    <category>Unknown</category>
+  </composer_categories>
+  <small>devices_sm\C4.gif</small>
+  <controlmethod>ip</controlmethod>
+</devicedata>

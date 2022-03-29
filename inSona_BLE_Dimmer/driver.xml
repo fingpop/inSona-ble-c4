@@ -1,0 +1,252 @@
+<devicedata>
+  <copyright>Copyright 2020  inSona Corporation.  All rights reserved.</copyright>
+  <manufacturer>inSona</manufacturer>
+  <creator>inSona</creator>
+  <created>06/03/2020 9:42 AM</created>
+  <modified>06/03/2020 9:42 AM</modified>
+  <name>inSona_BLE_Dimmer</name>
+  <model>inSona_BLE_Dimmer</model>
+  <proxies>
+    <proxy proxybindingid="5001" name="inSona BLE Dimmer Channel">light_v2</proxy>
+    <proxy proxybindingid="5002" name="inSona BLE Temp Channel">light_v2</proxy>
+  </proxies>
+  <control>lua_gen</control>
+  <driver>DriverWorks</driver>
+  <composer_categories>
+    <category>Lighting</category>
+  </composer_categories>
+  <version>101</version>
+  <small>devices_sm/dimmer.gif</small>
+  <large>devices_lg/dimmer.gif</large>
+  <capabilities>
+    <on_off>True</on_off>
+    <set_level>True</set_level>
+    <ramp_level>True</ramp_level>
+    <load_group_support>true</load_group_support>
+    <supports_broadcast_scenes>false</supports_broadcast_scenes>
+    <advanced_scene_support>True</advanced_scene_support>
+    <hide_proxy_events>false</hide_proxy_events>
+    <hide_proxy_properties>True</hide_proxy_properties>
+    <dimmer>True</dimmer>
+    <supports_multichannel_scenes>True</supports_multichannel_scenes>
+  </capabilities>
+  <states />
+  <conditionals />
+  <connections>
+    <connection>
+      <id>1</id>
+      <facing>6</facing>
+      <connectionname>inSona BLE DIMMER</connectionname>
+      <type>1</type>
+      <consumer>True</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>True</linelevel>
+      <classes>
+        <class>
+          <classname>inSona_BLE_Service</classname>
+          <autobind>True</autobind>
+        </class>
+      </classes>
+    </connection>
+    <connection proxybindingid="5001">
+      <id>5101</id>
+      <facing>6</facing>
+      <connectionname>Light</connectionname>
+      <type>2</type>
+      <consumer>False</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>False</linelevel>
+      <classes>
+        <class>
+          <classname>LIGHT_V2</classname>
+        </class>
+      </classes>
+    </connection>
+    <connection proxybindingid="5002">
+      <id>5102</id>
+      <facing>6</facing>
+      <connectionname>Light</connectionname>
+      <type>2</type>
+      <consumer>False</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>False</linelevel>
+      <classes>
+        <class>
+          <classname>LIGHT_V2</classname>
+        </class>
+      </classes>
+    </connection>
+    <connection>
+      <id>301</id>
+      <facing>6</facing>
+      <connectionname>Top Button Link</connectionname>
+      <type>1</type>
+      <consumer>False</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>True</linelevel>
+      <classes>
+        <class>
+          <classname>BUTTON_LINK</classname>
+        </class>
+      </classes>
+    </connection>
+    <connection>
+      <id>302</id>
+      <facing>6</facing>
+      <connectionname>Bottom Button Link</connectionname>
+      <type>1</type>
+      <consumer>False</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>True</linelevel>
+      <classes>
+        <class>
+          <classname>BUTTON_LINK</classname>
+        </class>
+      </classes>
+    </connection>
+    <connection>
+      <id>303</id>
+      <facing>6</facing>
+      <connectionname>Toggle Button Link</connectionname>
+      <type>1</type>
+      <consumer>False</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>True</linelevel>
+      <classes>
+        <class>
+          <classname>BUTTON_LINK</classname>
+        </class>
+      </classes>
+    </connection>
+    <connection>
+      <id>311</id>
+      <facing>6</facing>
+      <connectionname>TEMP Top Button Link</connectionname>
+      <type>1</type>
+      <consumer>False</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>True</linelevel>
+      <classes>
+        <class>
+          <classname>BUTTON_LINK</classname>
+        </class>
+      </classes>
+    </connection>
+    <connection>
+      <id>312</id>
+      <facing>6</facing>
+      <connectionname>TEMP Bottom Button Link</connectionname>
+      <type>1</type>
+      <consumer>False</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>True</linelevel>
+      <classes>
+        <class>
+          <classname>BUTTON_LINK</classname>
+        </class>
+      </classes>
+    </connection>
+    <connection>
+      <id>313</id>
+      <facing>6</facing>
+      <connectionname>TEMP Toggle Button Link</connectionname>
+      <type>1</type>
+      <consumer>False</consumer>
+      <audiosource>False</audiosource>
+      <videosource>False</videosource>
+      <linelevel>True</linelevel>
+      <classes>
+        <class>
+          <classname>BUTTON_LINK</classname>
+        </class>
+      </classes>
+    </connection>
+  </connections>
+  <events>
+    <event>
+      <id>1</id>
+      <name>Level Change</name>
+      <description>Light Level Changes</description>
+    </event>
+  </events>
+  <config>
+    <properties>
+      <property>
+        <name>Light Level</name>
+        <type>SCROLL</type>
+        <minimum>0</minimum>
+        <maximum>100</maximum>
+        <default>0</default>
+        <readonly>true</readonly>
+      </property>
+      <property>
+        <name>TEMP Level</name>
+        <type>SCROLL</type>
+        <minimum>0</minimum>
+        <maximum>100</maximum>
+        <default>0</default>
+        <readonly>true</readonly>
+      </property>
+      <property>
+        <name>Mac Addr</name>
+        <type>STRING</type>
+        <default>1</default>
+        <readonly>false</readonly>
+      </property>
+      <property>
+        <name>Driver Version</name>
+        <type>STRING</type>
+        <default />
+        <readonly>true</readonly>
+      </property>
+      <property>
+        <name>SceneData1</name>
+        <type>STRING</type>
+        <default />
+        <readonly>true</readonly>
+      </property>
+      <property>
+        <name>LastStatus</name>
+        <type>STRING</type>
+        <default>0</default>
+        <readonly>true</readonly>
+      </property>
+      <property>
+        <name>SceneData2</name>
+        <type>STRING</type>
+        <default></default>
+        <readonly>true</readonly>
+      </property>
+    </properties>
+    <actions>
+      <action>
+        <name>SyncID</name>
+        <command>SyncID</command>
+      </action>
+    </actions>
+    <commands>
+      <command>
+        <name>ON</name>
+        <description>Light ON</description>
+      </command>
+      <command>
+        <name>OFF</name>
+        <description>Light OFF</description>
+      </command>
+      <command>
+        <name>QueryState</name>
+        <description>QueryState</description>
+      </command>
+    </commands>
+    <script file="driver.lua" />
+    <documentation file="documentation.rtf" />
+  </config>
+</devicedata>
