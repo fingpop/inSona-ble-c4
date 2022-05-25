@@ -1,0 +1,7 @@
+﻿<Driver type="c4z" name="inSona_BLE_CCT" squishLua="true" manualsquish="false">
+ <Items>
+  <Item type="file" name="documentation.rtf" />
+  <Item type="file" name="driver.lua" />
+  <Item type="file" name="driver.xml" />
+ </Items>
+</Driver>

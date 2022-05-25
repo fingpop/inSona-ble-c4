@@ -108,7 +108,7 @@ function ReceivedFromProxy(idBinding, strCommand, tParams)
     if (idBinding == 1) then
         if (strCommand == "BLE_COMMAND") then
             CommandInterpreter(tParams.CmdType, tParams.Command, tParams.Level, tParams.MacAdd, tParams.time,
-                tParams.Temp)
+                tParams.Temp, tParams.Baohe)
         elseif (strCommand == "GET_ID") then -- 设置设备ID同步
 
             for k, v in pairs(devcesTable) do
@@ -128,7 +128,7 @@ function ReceivedFromProxy(idBinding, strCommand, tParams)
 end
 
 ---命令接口处理
-function CommandInterpreter(cmdType, command, level, id, time, temp)
+function CommandInterpreter(cmdType, command, level, id, time, temp, v)
     local macid = id
     local action = ''
     local set_level = level
@@ -169,7 +169,7 @@ function CommandInterpreter(cmdType, command, level, id, time, temp)
         set_temp = temp
 
         buf = '{"version": 1,"uuid": 1,"method": "c.control","did":"' .. id .. '",' .. '"action": "' .. action ..
-                  '","value":[' .. set_level .. ',' .. set_temp .. ',' .. 100 .. '],"transition":' .. 0 .. '}'
+                  '","value":[' .. set_level .. ',' .. set_temp .. ',' .. v .. '],"transition":' .. 0 .. '}'
 
     elseif (cmdType == "Blind") then
         if (tonumber(level) == 101) then
@@ -283,7 +283,7 @@ end
 -- 网络数据解析
 
 function ProcessReply(strData)
-    -- print(strData)
+    print(strData)
     local response = json:decode(strData)
     -- PrintTable(response)
 
@@ -314,27 +314,59 @@ function ProcessReply(strData)
                 local r_temp = 101
                 local r_level = 101
                 local r_rgb = 400
+                local r_baohe = 101
+                local func = r_response.func
                 local id = r_response.did
                 -- local n = 0
                 -- PrintTable(response)
 
                 --  print(response.value[1])
                 -- dbg("id is : " .. id)
+
+                -- 老的处理
+                -- if (r_response.func == 2) then
+                --     if (r_response.value[1] == 1) then
+                --         r_level = 101
+                --         r_temp = 101
+                --         r_rgb = 400
+                --     else
+                --         r_level = 0
+                --         r_temp = 101
+                --         r_rgb = 400
+
+                --     end
+                --     -- print("111111111" .. response.did)
+                -- elseif (r_response.func == 3) then
+                --     r_level = tonumber(r_response.value[1])
+                --     r_temp = 101
+                -- elseif (r_response.func == 4) then
+
+                --     r_level = tonumber(r_response.value[1])
+                --     r_temp = tonumber(r_response.value[2])
+                -- elseif (r_response.func == 5) then
+                --     r_level = tonumber(r_response.value[1])
+                --     r_rgb = tonumber(r_response.value[2])
+                --     r_temp = 101
+
+                -- end
+
                 if (r_response.func == 2) then
-                    if (r_response.value[1] == 1) then
-                        r_level = 101
-                        r_temp = 101
-                        r_rgb = 400
+                    print(r_response.status)
+
+                    if (r_response.status == nil) then
+                        if (r_response.value[1] == 1) then
+                            r_level = 100
+                        else
+                            r_level = 0
+                        end
                     else
-                        r_level = 0
-                        r_temp = 101
-                        r_rgb = 400
+
+                        r_level = r_response.status[2]
 
                     end
                     -- print("111111111" .. response.did)
                 elseif (r_response.func == 3) then
                     r_level = tonumber(r_response.value[1])
-                    r_temp = 101
                 elseif (r_response.func == 4) then
 
                     r_level = tonumber(r_response.value[1])
@@ -342,7 +374,7 @@ function ProcessReply(strData)
                 elseif (r_response.func == 5) then
                     r_level = tonumber(r_response.value[1])
                     r_rgb = tonumber(r_response.value[2])
-                    r_temp = 101
+                    r_baohe = tonumber(r_response.value[3])
 
                 end
 
@@ -351,7 +383,9 @@ function ProcessReply(strData)
                     ["ID"] = id,
                     ["LEVEL"] = r_level,
                     ["TEMP"] = r_temp,
-                    ["RGB"] = r_rgb
+                    ["RGB"] = r_rgb,
+                    ["baohe"] = r_baohe,
+                    ["func"] = func
                 }, "NOTIFY");
 
             end
