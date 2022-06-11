@@ -112,12 +112,12 @@ function ReceivedFromProxy(idBinding, strCommand, tParams)
         elseif (strCommand == "GET_ID") then -- 设置设备ID同步
 
             for k, v in pairs(devcesTable) do
-                if (tParams.name == v.name) then
+                if (tParams.name == v.did) then
                     C4:SendToProxy(1, "SetID", {
                         ["ID"] = v.did,
-                        ['deviceID'] = tParams.deviceID
+                        ['NAME'] = v.name
                     });
-                    devcesTable[k] = nil
+                    table.remove(devcesTable, k)
                     return
                 end
 
@@ -278,6 +278,7 @@ function OnDeviceAdded(deviceId, tDeviceInfo)
     dbg("Device Added")
     dbg(deviceId)
     dbg(tDeviceInfo)
+
 end
 
 -- 网络数据解析
@@ -293,15 +294,44 @@ function ProcessReply(strData)
         rooms = response.rooms
         devcesTable = response.devices
         for k, v in pairs(response.devices) do
-            if (v.type == 1984) then
-                print("=======灯光========：  " .. "设备ID： " .. v.did .. "      设备名称： " .. v.name)
-            elseif (v.type == 1218 or v.type == 0) then
-                print("=======面板========：  " .. "设备ID： " .. v.did .. "      设备名称： " .. v.name)
-            elseif (v.type == 1860) then
-                print("=======窗帘========：  " .. "设备ID： " .. v.did .. "      设备名称： " .. v.name)
+            if (v.alive == 1) then
+                if (v.type == 1984) then
+                    print(
+                        "=======灯光========：  " .. "设备ID： " .. v.did .. "      设备名称： " .. v.name ..
+                            "========在线=======")
+                elseif (v.type == 1218 or v.type == 0) then
+                    print(
+                        "=======面板========：  " .. "设备ID： " .. v.did .. "      设备名称： " .. v.name ..
+                            "========在线=======")
+                elseif (v.type == 1860) then
+                    print(
+                        "=======窗帘========：  " .. "设备ID： " .. v.did .. "      设备名称： " .. v.name ..
+                            "========在线=======")
 
-            elseif (v.type == 1344) then
-                print("=======传感器=======：  " .. "设备ID： " .. v.did .. "      设备名称： " .. v.name)
+                elseif (v.type == 1344) then
+                    print("=======传感器=======：  " .. "设备ID： " .. v.did .. "      设备名称： " ..
+                              v.name .. "========在线=======")
+
+                end
+            else
+                if (v.type == 1984) then
+                    print(
+                        "=======灯光========：  " .. "设备ID： " .. v.did .. "      设备名称： " .. v.name ..
+                            "========不在线=======")
+                elseif (v.type == 1218 or v.type == 0) then
+                    print(
+                        "=======面板========：  " .. "设备ID： " .. v.did .. "      设备名称： " .. v.name ..
+                            "========不在线=======")
+                elseif (v.type == 1860) then
+                    print(
+                        "=======窗帘========：  " .. "设备ID： " .. v.did .. "      设备名称： " .. v.name ..
+                            "========不在线=======")
+
+                elseif (v.type == 1344) then
+                    print("=======传感器=======：  " .. "设备ID： " .. v.did .. "      设备名称： " ..
+                              v.name .. "========不在线=======")
+
+                end
 
             end
         end
@@ -317,38 +347,6 @@ function ProcessReply(strData)
                 local r_baohe = 101
                 local func = r_response.func
                 local id = r_response.did
-                -- local n = 0
-                -- PrintTable(response)
-
-                --  print(response.value[1])
-                -- dbg("id is : " .. id)
-
-                -- 老的处理
-                -- if (r_response.func == 2) then
-                --     if (r_response.value[1] == 1) then
-                --         r_level = 101
-                --         r_temp = 101
-                --         r_rgb = 400
-                --     else
-                --         r_level = 0
-                --         r_temp = 101
-                --         r_rgb = 400
-
-                --     end
-                --     -- print("111111111" .. response.did)
-                -- elseif (r_response.func == 3) then
-                --     r_level = tonumber(r_response.value[1])
-                --     r_temp = 101
-                -- elseif (r_response.func == 4) then
-
-                --     r_level = tonumber(r_response.value[1])
-                --     r_temp = tonumber(r_response.value[2])
-                -- elseif (r_response.func == 5) then
-                --     r_level = tonumber(r_response.value[1])
-                --     r_rgb = tonumber(r_response.value[2])
-                --     r_temp = 101
-
-                -- end
 
                 if (r_response.func == 2) then
                     print(r_response.status)
@@ -677,27 +675,63 @@ function ExecuteCommand(strCommand, tParams)
                         -- end
 
                         if (v.type == 1984) then
-                            if (#v.funcs == 2) then
-                                C4:AddDevice("inSona_BLE_Switch.c4z", roomID, v.name, OnDeviceAdded)
-                            elseif (#v.funcs == 3) then
-                                C4:AddDevice("inSona_BLE_Single_Dimmer.c4z", roomID, v.name, OnDeviceAdded)
-                            elseif (#v.funcs == 4) then
-                                if (v.funcs[3] == 4) then
-                                    C4:AddDevice("inSona_BLE_Dimmer.c4z", roomID, v.name, OnDeviceAdded)
-                                else
-                                    -- C4:AddDevice("inSona_BLE_RGB.c4z", roomID, v.name, OnDeviceAdded)
-
+                            if (v.funcs[#v.funcs] == 15 and v.funcs[#v.funcs - 1] == 11) then
+                                if (#v.funcs == 3) then
+                                    C4:AddDevice("inSona_BLE_Switch.c4z", roomID, v.did, OnDeviceAdded)
+                                elseif (#v.funcs == 4) then
+                                    C4:AddDevice("inSona_BLE_Dimmer_Light.c4z", roomID, v.did, OnDeviceAdded)
+                                elseif (#v.funcs == 5) then
+                                    if (v.funcs[3] == 4) then
+                                        C4:AddDevice("inSona_BLE_CCT.c4z", roomID, v.did, OnDeviceAdded)
+                                    else
+                                        C4:AddDevice("inSona_BLE_RGB.c4z", roomID, v.did, OnDeviceAdded)
+                                    end
+                                elseif (#v.funcs == 6) then
+                                    -- print("rgbsdasdasdasda")
+                                    C4:AddDevice("inSona_BLE_RGBCW.c4z", roomID, v.did, OnDeviceAdded)
                                 end
-                            elseif (#v.funcs == 5) then
-                                -- print("rgbsdasdasdasda")
-                                C4:AddDevice("inSona_BLE_RGBCW.c4z", roomID, v.name, OnDeviceAdded)
+
+                            elseif (v.funcs[#v.funcs] == 11) then
+                                if (#v.funcs == 2) then
+                                    C4:AddDevice("inSona_BLE_Switch.c4z", roomID, v.did, OnDeviceAdded)
+                                elseif (#v.funcs == 3) then
+                                    C4:AddDevice("inSona_BLE_Dimmer_Light.c4z", roomID, v.did, OnDeviceAdded)
+                                elseif (#v.funcs == 4) then
+                                    if (v.funcs[3] == 4) then
+                                        C4:AddDevice("inSona_BLE_CCT.c4z", roomID, v.did, OnDeviceAdded)
+                                    else
+                                        C4:AddDevice("inSona_BLE_RGB.c4z", roomID, v.did, OnDeviceAdded)
+                                    end
+                                elseif (#v.funcs == 5) then
+                                    -- print("rgbsdasdasdasda")
+                                    C4:AddDevice("inSona_BLE_RGBCW.c4z", roomID, v.did, OnDeviceAdded)
+                                end
+
                             end
+
+                            -- if (#v.funcs == 2) then
+                            --     C4:AddDevice("inSona_BLE_Switch.c4z", roomID, v.name, OnDeviceAdded)
+                            -- elseif (#v.funcs == 3) then
+                            --     C4:AddDevice("inSona_BLE_Single_Dimmer.c4z", roomID, v.name, OnDeviceAdded)
+                            -- elseif (#v.funcs == 4) then
+                            --     if (v.funcs[3] == 4) then
+                            --         C4:AddDevice("inSona_BLE_Dimmer.c4z", roomID, v.name, OnDeviceAdded)
+                            --     else
+                            --         -- C4:AddDevice("inSona_BLE_RGB.c4z", roomID, v.name, OnDeviceAdded)
+
+                            --     end
+                            -- elseif (#v.funcs == 5) then
+                            --     -- print("rgbsdasdasdasda")
+                            --     C4:AddDevice("inSona_BLE_RGBCW.c4z", roomID, v.name, OnDeviceAdded)
+                            -- end
+                            -- C4:AddDevice("inSona_BLE_CCT.c4z", roomID, v.name, OnDeviceAdded)
+
                         elseif (v.type == 1860) then
-                            C4:AddDevice("inSona_BLE_BlindV2.c4z", roomID, v.name, OnDeviceAdded)
-                        elseif (v.type == 1218 or v.type == 0) then
-                            C4:AddDevice("inSona_BLE_KEYPAD.c4z", roomID, v.name, OnDeviceAdded)
+                            C4:AddDevice("inSona_BLE_BlindV2.c4z", roomID, v.did, OnDeviceAdded)
+                        elseif (v.type == 1218) then
+                            C4:AddDevice("inSona_BLE_KEYPAD.c4z", roomID, v.did, OnDeviceAdded)
                         elseif (v.type == 1344) then
-                            C4:AddDevice("inSona_BLE_Motion.c4z", roomID, v.name, OnDeviceAdded)
+                            C4:AddDevice("inSona_BLE_Motion.c4z", roomID, v.did, OnDeviceAdded)
                         end
 
                     end

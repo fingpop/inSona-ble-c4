@@ -1,40 +1,54 @@
 <devicedata>
-  <copyright>Copyright 2020  inSona Corporation.  All rights reserved.</copyright>
-  <manufacturer>inSona</manufacturer>
+  <copyright>Copyright 2022 inSona, LLC. All rights reserved.</copyright>
   <creator>inSona</creator>
-  <created>01/12/2021 10:11 AM</created>
-  <modified>01/12/2021 10:11 AM</modified>
+  <manufacturer>inSona</manufacturer>
   <name>inSona_BLE_Switch</name>
-  <model>inSona_BLE_Switch</model>
-  <proxies>
-    <proxy proxybindingid="5001" name="inSona BLE Switch">light_v2</proxy>
-  </proxies>
+  <model>Test</model>
+  <created>11/30/2021 12:00 AM</created>
+  <modified>03/09/2022 02:43 PM</modified>
+  <version>5</version>
   <control>lua_gen</control>
+  <controlmethod>other</controlmethod>
   <driver>DriverWorks</driver>
-  <composer_categories>
-    <category>Lighting</category>
-  </composer_categories>
-  <version>101</version>
-  <small>devices_sm/dimmer.gif</small>
-  <large>devices_lg/dimmer.gif</large>
+  <search_type />
+  <proxies qty="1">
+    <proxy proxybindingid="5000" name="inSona_BLE_Switch">light_v2</proxy>
+  </proxies>
   <capabilities>
-    <on_off>True</on_off>
-    <has_leds>True</has_leds>
-    <has_button_events>false</has_button_events>
-    <load_group_support>false</load_group_support>
-    <supports_broadcast_scenes>false</supports_broadcast_scenes>
-    <advanced_scene_support>True</advanced_scene_support>
-    <hide_proxy_events>false</hide_proxy_events>
-    <hide_proxy_properties>false</hide_proxy_properties>
-    <buttons_are_virtual>false</buttons_are_virtual>
+    <supports_target>true</supports_target>
+    <supports_default_on>True</supports_default_on>
+    <on_off>true</on_off>
+    <dimmer>true</dimmer>
+    <set_level>true</set_level>
+    <ramp_level>true</ramp_level>
+    <advanced_scene_support>true</advanced_scene_support>
+    <click_rates>True</click_rates>
+    <click_rate_min>250</click_rate_min>
+    <hold_rate_min>1000</hold_rate_min>
+    <hold_rates>True</hold_rates>
+    <has_extras>True</has_extras>
+    <color_rate_behavior>2</color_rate_behavior>
+    <color_rate_min>500</color_rate_min>
+    <color_rate_max>20000</color_rate_max>
+    <color_trace_tolerance>0.006</color_trace_tolerance>
   </capabilities>
-  <states />
-  <conditionals />
   <connections>
+    <connection>
+      <id>5000</id>
+      <facing>6</facing>
+      <connectionname>LIGHT_V2</connectionname>
+      <type>2</type>
+      <consumer>False</consumer>
+      <classes>
+        <class>
+          <classname>LIGHT_V2</classname>
+        </class>
+      </classes>
+    </connection>
     <connection>
       <id>1</id>
       <facing>6</facing>
-      <connectionname>inSona BLE Switch</connectionname>
+      <connectionname>inSona BLE DIMMER</connectionname>
       <type>1</type>
       <consumer>True</consumer>
       <audiosource>False</audiosource>
@@ -47,23 +61,8 @@
         </class>
       </classes>
     </connection>
-    <connection proxybindingid="5001">
-      <id>5101</id>
-      <facing>6</facing>
-      <connectionname>Light</connectionname>
-      <type>2</type>
-      <consumer>False</consumer>
-      <audiosource>False</audiosource>
-      <videosource>False</videosource>
-      <linelevel>False</linelevel>
-      <classes>
-        <class>
-          <classname>LIGHT_V2</classname>
-        </class>
-      </classes>
-    </connection>
     <connection>
-      <id>301</id>
+      <id>200</id>
       <facing>6</facing>
       <connectionname>Top Button Link</connectionname>
       <type>1</type>
@@ -78,7 +77,7 @@
       </classes>
     </connection>
     <connection>
-      <id>302</id>
+      <id>201</id>
       <facing>6</facing>
       <connectionname>Bottom Button Link</connectionname>
       <type>1</type>
@@ -93,7 +92,7 @@
       </classes>
     </connection>
     <connection>
-      <id>303</id>
+      <id>202</id>
       <facing>6</facing>
       <connectionname>Toggle Button Link</connectionname>
       <type>1</type>
@@ -108,75 +107,191 @@
       </classes>
     </connection>
   </connections>
-  <events>
-    <event>
-      <id>1</id>
-      <name>Level Change</name>
-      <description>Light Level Changes</description>
-    </event>
-  </events>
   <config>
     <properties>
       <property>
-        <name>Light Level</name>
-        <type>STRING</type>
-        <default>1</default>
-        <readonly>true</readonly>
-      </property>
-      <property>
-        <name>Mac Addr</name>
+        <name>Addr</name>
         <type>STRING</type>
         <default>1</default>
         <readonly>false</readonly>
       </property>
       <property>
-        <name>Driver Version</name>
-        <type>STRING</type>
-        <default />
-        <readonly>true</readonly>
+        <name>Dimmable</name>
+        <type>LIST</type>
+        <readonly>True</readonly>
+        <default>Switch</default>
+        <items>
+          <item>Dimmer</item>
+          <item>Switch</item>
+        </items>
+        <tooltip>Whether this driver behaves like the new (True) proxy behavior or the old (False) proxy functionality</tooltip>
       </property>
       <property>
-        <name>SceneData1</name>
-        <type>STRING</type>
-        <default />
-        <readonly>true</readonly>
+        <name>Supports Color</name>
+        <type>LIST</type>
+        <readonly>True</readonly>
+        <default>False</default>
+        <items>
+          <item>True</item>
+          <item>False</item>
+        </items>
+        <tooltip>Whether this driver supports color</tooltip>
       </property>
       <property>
-        <name>LastStatus</name>
-        <type>STRING</type>
-        <default></default>
-        <readonly>true</readonly>
+        <name>Color Space</name>
+        <type>LIST</type>
+        <readonly>false</readonly>
+        <default>XY</default>
+        <items>
+          <item>XY</item>
+          <item>RGB</item>
+          <item>HSV</item>
+        </items>
+        <tooltip>Emulated color space</tooltip>
+      </property>
+      <property>
+        <name>Supports CCT</name>
+        <type>LIST</type>
+        <readonly>True</readonly>
+        <default>False</default>
+        <items>
+          <item>True</item>
+          <item>False</item>
+        </items>
+        <tooltip>Whether this driver supports color correlated temperature</tooltip>
+      </property>
+      <property>
+        <name>CCT Min</name>
+        <type>RANGED_INTEGER</type>
+        <readonly>false</readonly>
+        <default>500</default>
+        <minimum>500</minimum>
+        <maximum>20000</maximum>
+        <tooltip>Minimum CCT (aka Kelvin)</tooltip>
+      </property>
+      <property>
+        <name>CCT Max</name>
+        <type>RANGED_INTEGER</type>
+        <readonly>false</readonly>
+        <default>4000</default>
+        <minimum>500</minimum>
+        <maximum>20000</maximum>
+        <tooltip>Maximum CCT (aka Kelvin)</tooltip>
+      </property>
+      <!-- <property>
+        <name>Color Rate</name>
+        <type>LIST</type>
+        <readonly>false</readonly>
+        <default>Color and Brightness each have their own rate</default>
+        <items>
+          <item>Cannot be changed</item>
+          <item>Single Rate for Color and Brightness</item>
+          <item>Color and Brightness each have their own rate</item>
+        </items>
+        <tooltip>Whether this driver supports color rates, and if it support different color and brightness rates</tooltip>
+      </property> -->
+      <!-- <property>
+        <name>Color Rate Min</name>
+        <type>RANGED_INTEGER</type>
+        <readonly>false</readonly>
+        <default>0</default>
+        <minimum>0</minimum>
+        <maximum>86400000</maximum>
+        <tooltip>Minimum Color Rate in milliseconds</tooltip>
+      </property>
+      <property>
+        <name>Color Rate Max</name>
+        <type>RANGED_INTEGER</type>
+        <readonly>false</readonly>
+        <default>3600000</default>
+        <minimum>0</minimum>
+        <maximum>86400000</maximum>
+        <tooltip>Maximum Color Rate in milliseconds</tooltip>
+      </property> -->
+      <!-- <property>
+        <name>Driver Specific Test Presets</name>
+        <type>LIST</type>
+        <readonly>false</readonly>
+        <default>False</default>
+        <items>
+          <item>True</item>
+          <item>False</item>
+        </items>
+        <tooltip>Whether the driver should create a driver specific preset for testing.</tooltip>
+      </property> -->
+      <property>
+        <name>Debug Mode</name>
+        <type>LIST</type>
+        <readonly>false</readonly>
+        <default>Off</default>
+        <items>
+          <item>Off</item>
+          <item>Print</item>
+          <item>Log</item>
+          <item>Print and Log</item>
+        </items>
+        <tooltip>Where debug logs will be sent</tooltip>
+      </property>
+      <property>
+        <name>Debug Level</name>
+        <type>LIST</type>
+        <readonly>false</readonly>
+        <default>Off</default>
+        <items>
+          <item>Off</item>
+          <item>Fatal</item>
+          <item>Error</item>
+          <item>Warn</item>
+          <item>Info</item>
+          <item>Debug</item>
+          <item>Trace</item>
+        </items>
+        <tooltip>Debug level, keep at off unless asked to set to debug.  Debug should be suffecient but if not sure what is being looked for then use trace</tooltip>
+      </property>
+      <property>
+        <name>Debug Duration Minutes</name>
+        <type>RANGED_INTEGER</type>
+        <readonly>false</readonly>
+        <default>15</default>
+        <minimum>0</minimum>
+        <maximum>1440</maximum>
+        <tooltip>How many minutes before debug mode will be auto-changed to Off</tooltip>
       </property>
     </properties>
     <actions>
       <action>
-        <name>Light ON</name>
-        <command>ON</command>
+        <name>Test Color RGB</name>
+        <command>TEST_COLOR_RGB</command>
+        <params>
+          <param>
+            <name>Color</name>
+            <type>COLOR_SELECTOR</type>
+          </param>
+        </params>
       </action>
       <action>
-        <name>Light OFF</name>
-        <command>OFF</command>
-      </action>
-      <action>
-        <name>QueryState</name>
-        <command>QueryState</command>
+        <name>Test Color HS</name>
+        <command>TEST_COLOR_HS</command>
+        <params>
+          <param>
+            <name>Hue</name>
+            <type>RANGED_INTEGER</type>
+            <minimum>0</minimum>
+            <maximum>360</maximum>
+          </param>
+          <param>
+            <name>Sat</name>
+            <type>RANGED_INTEGER</type>
+            <minimum>0</minimum>
+            <maximum>100</maximum>
+          </param>
+        </params>
       </action>
     </actions>
-    <commands>
-      <command>
-        <name>ON</name>
-        <description>Light ON</description>
-      </command>
-      <command>
-        <name>OFF</name>
-        <description>Light OFF</description>
-      </command>
-      <command>
-        <name>QueryState</name>
-        <description>QueryState</description>
-      </command>
-    </commands>
-    <script file="driver.lua" encryption="2" />
-    <documentation file="documentation.rtf" />
+    <documentation></documentation>
+    <script file="driver.lua" />
   </config>
+  <composer_categories>
+    <category>Lighting</category>
+  </composer_categories>
 </devicedata>

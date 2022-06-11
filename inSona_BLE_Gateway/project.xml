@@ -1,0 +1,1285 @@
+<systemitems>
+    <item majorversion="3" minorversion="3" buildnumber="0" buildrevision="627654">
+        <id>1</id>
+        <name>New Project</name>
+        <type>1</type>
+        <created_datetime>2022-05-20T02:40:15Z</created_datetime>
+        <itemdata>
+            <uuid>3452f429-d20d-464b-9775-4f086ae457e0</uuid>
+            <project_version>12</project_version>
+            <zipcode></zipcode>
+            <latitude>31.3</latitude>
+            <longitude>120.62</longitude>
+            <timezone>Asia/Shanghai</timezone>
+            <city_name>Suzhou, Jiangsu, CN</city_name>
+            <country_code>CN</country_code>
+            <country_name>People's Republic of China</country_name>
+            <cidr_rules></cidr_rules>
+            <use_24hour_clock>False</use_24hour_clock>
+            <push_settings>True</push_settings>
+            <sslonly>False</sslonly>
+            <scale>FAHRENHEIT</scale>
+            <custom_colors></custom_colors>
+            <din_rail_c4_panel>False</din_rail_c4_panel>
+            <din_rail_arc_fault>False</din_rail_arc_fault>
+            <nominal_voltage>120</nominal_voltage>
+            <keycap_finish>0</keycap_finish>
+            <text_size>0</text_size>
+            <text_alignment>0</text_alignment>
+            <backlight>000000</backlight>
+            <top_on>0000ff</top_on>
+            <top_off>000000</top_off>
+            <bottom_on>000000</bottom_on>
+            <bottom_off>0000ff</bottom_off>
+            <toggle_on>0000ff</toggle_on>
+            <toggle_off>000000</toggle_off>
+            <geo>
+                <country_code>CN</country_code>
+                <country_name>China</country_name>
+            </geo>
+        </itemdata>
+        <subitems>
+            <item>
+                <id>100100</id>
+                <name>Scheduler</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:16Z</created_datetime>
+                <itemdata>
+                    <config_data_file>control4_agent_scheduler.c4i</config_data_file>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state></state>
+                <state_values>
+                    <value name="current_id">4</value>
+                    <value name="entry_data">&lt;entries&gt;&lt;entry&gt;&lt;eventid&gt;1&lt;/eventid&gt;&lt;description&gt;Component Auto Update Event&lt;/description&gt;&lt;category&gt;&lt;/category&gt;&lt;enabled&gt;True&lt;/enabled&gt;&lt;locked&gt;False&lt;/locked&gt;&lt;creatorid&gt;100116&lt;/creatorid&gt;&lt;creatorstate&gt;&lt;/creatorstate&gt;&lt;hidden&gt;False&lt;/hidden&gt;&lt;user_hidden&gt;False&lt;/user_hidden&gt;&lt;start&gt;&lt;offset&gt;0&lt;/offset&gt;&lt;offset_minutes&gt;177&lt;/offset_minutes&gt;&lt;start_date&gt;&lt;start_day&gt;20&lt;/start_day&gt;&lt;start_month&gt;5&lt;/start_month&gt;&lt;start_year&gt;2022&lt;/start_year&gt;&lt;start_period&gt;0&lt;/start_period&gt;&lt;start_weekday&gt;0&lt;/start_weekday&gt;&lt;/start_date&gt;&lt;randomize&gt;0&lt;/randomize&gt;&lt;/start&gt;&lt;repeat&gt;&lt;frequency&gt;2&lt;/frequency&gt;&lt;rate&gt;1&lt;/rate&gt;&lt;daymask&gt;111&lt;/daymask&gt;&lt;/repeat&gt;&lt;/entry&gt;&lt;entry&gt;&lt;eventid&gt;2&lt;/eventid&gt;&lt;description&gt;Component Forced Auto Update Event&lt;/description&gt;&lt;category&gt;&lt;/category&gt;&lt;enabled&gt;True&lt;/enabled&gt;&lt;locked&gt;False&lt;/locked&gt;&lt;creatorid&gt;100116&lt;/creatorid&gt;&lt;creatorstate&gt;&lt;/creatorstate&gt;&lt;hidden&gt;False&lt;/hidden&gt;&lt;user_hidden&gt;False&lt;/user_hidden&gt;&lt;start&gt;&lt;offset&gt;0&lt;/offset&gt;&lt;offset_minutes&gt;177&lt;/offset_minutes&gt;&lt;start_date&gt;&lt;start_day&gt;20&lt;/start_day&gt;&lt;start_month&gt;5&lt;/start_month&gt;&lt;start_year&gt;2022&lt;/start_year&gt;&lt;start_period&gt;0&lt;/start_period&gt;&lt;start_weekday&gt;0&lt;/start_weekday&gt;&lt;/start_date&gt;&lt;randomize&gt;0&lt;/randomize&gt;&lt;/start&gt;&lt;repeat&gt;&lt;frequency&gt;2&lt;/frequency&gt;&lt;rate&gt;1&lt;/rate&gt;&lt;daymask&gt;16&lt;/daymask&gt;&lt;/repeat&gt;&lt;/entry&gt;&lt;entry&gt;&lt;eventid&gt;3&lt;/eventid&gt;&lt;description&gt;Driver and Agent Auto Update Event&lt;/description&gt;&lt;category&gt;&lt;/category&gt;&lt;enabled&gt;True&lt;/enabled&gt;&lt;locked&gt;False&lt;/locked&gt;&lt;creatorid&gt;100124&lt;/creatorid&gt;&lt;creatorstate&gt;&lt;/creatorstate&gt;&lt;hidden&gt;False&lt;/hidden&gt;&lt;user_hidden&gt;False&lt;/user_hidden&gt;&lt;start&gt;&lt;offset&gt;0&lt;/offset&gt;&lt;offset_minutes&gt;44&lt;/offset_minutes&gt;&lt;start_date&gt;&lt;start_day&gt;20&lt;/start_day&gt;&lt;start_month&gt;5&lt;/start_month&gt;&lt;start_year&gt;2022&lt;/start_year&gt;&lt;start_period&gt;0&lt;/start_period&gt;&lt;start_weekday&gt;0&lt;/start_weekday&gt;&lt;/start_date&gt;&lt;randomize&gt;0&lt;/randomize&gt;&lt;/start&gt;&lt;repeat&gt;&lt;frequency&gt;1&lt;/frequency&gt;&lt;rate&gt;1&lt;/rate&gt;&lt;daymask&gt;0&lt;/daymask&gt;&lt;/repeat&gt;&lt;/entry&gt;&lt;entry&gt;&lt;eventid&gt;4&lt;/eventid&gt;&lt;description&gt;Driver and Agent Forced Auto Update Event&lt;/description&gt;&lt;category&gt;&lt;/category&gt;&lt;enabled&gt;True&lt;/enabled&gt;&lt;locked&gt;False&lt;/locked&gt;&lt;creatorid&gt;100124&lt;/creatorid&gt;&lt;creatorstate&gt;&lt;/creatorstate&gt;&lt;hidden&gt;False&lt;/hidden&gt;&lt;user_hidden&gt;False&lt;/user_hidden&gt;&lt;start&gt;&lt;offset&gt;0&lt;/offset&gt;&lt;offset_minutes&gt;44&lt;/offset_minutes&gt;&lt;start_date&gt;&lt;start_day&gt;20&lt;/start_day&gt;&lt;start_month&gt;5&lt;/start_month&gt;&lt;start_year&gt;2022&lt;/start_year&gt;&lt;start_period&gt;0&lt;/start_period&gt;&lt;start_weekday&gt;0&lt;/start_weekday&gt;&lt;/start_date&gt;&lt;randomize&gt;0&lt;/randomize&gt;&lt;/start&gt;&lt;repeat&gt;&lt;frequency&gt;1&lt;/frequency&gt;&lt;rate&gt;1&lt;/rate&gt;&lt;daymask&gt;0&lt;/daymask&gt;&lt;/repeat&gt;&lt;/entry&gt;&lt;/entries&gt;</value>
+                </state_values>
+                <c4i>control4_agent_scheduler.c4i</c4i>
+            </item>
+            <item>
+                <id>100116</id>
+                <name>Update Manager</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:16Z</created_datetime>
+                <itemdata>
+                    <config_data_file>control4_agent_updatemanager.c4i</config_data_file>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state></state>
+                <state_values>
+                    <value name="target_version"></value>
+                    <value name="update_url"></value>
+                    <value name="email_address"></value>
+                    <value name="cancel_update">False</value>
+                    <value name="update_in_progress">False</value>
+                    <value name="update_manager_version">2.0.0.0</value>
+                </state_values>
+                <c4i>control4_agent_updatemanager.c4i</c4i>
+            </item>
+            <item>
+                <id>2</id>
+                <name>Backup</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:16Z</created_datetime>
+                <itemdata>
+                    <config_data_file>control4_agent_backup.c4i</config_data_file>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state>&lt;backup_agent&gt;&lt;backups_enabled&gt;True&lt;/backups_enabled&gt;&lt;backup_schedule&gt;&lt;days&gt;wed&lt;/days&gt;&lt;hour&gt;2&lt;/hour&gt;&lt;minute&gt;38&lt;/minute&gt;&lt;second&gt;0&lt;/second&gt;&lt;/backup_schedule&gt;&lt;backup_options&gt;&lt;INCLUDE_PROJECT_DATA&gt;True&lt;/INCLUDE_PROJECT_DATA&gt;&lt;INCLUDE_PERSONAL_INFO&gt;False&lt;/INCLUDE_PERSONAL_INFO&gt;&lt;INCLUDE_DRIVERS&gt;True&lt;/INCLUDE_DRIVERS&gt;&lt;INCLUDE_MEDIA&gt;False&lt;/INCLUDE_MEDIA&gt;&lt;INCLUDE_COVER_ART&gt;False&lt;/INCLUDE_COVER_ART&gt;&lt;INCLUDE_SCREEN_SAVER&gt;False&lt;/INCLUDE_SCREEN_SAVER&gt;&lt;INCLUDE_ANNOUNCEMENTS&gt;False&lt;/INCLUDE_ANNOUNCEMENTS&gt;&lt;INCLUDE_WALLPAPER&gt;False&lt;/INCLUDE_WALLPAPER&gt;&lt;/backup_options&gt;&lt;/backup_agent&gt;</state>
+                <c4i>control4_agent_backup.c4i</c4i>
+            </item>
+            <item>
+                <id>100117</id>
+                <name>Remote Access</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:16Z</created_datetime>
+                <itemdata>
+                    <config_data_file>control4_agent_remoteaccess.c4i</config_data_file>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state></state>
+                <c4i>control4_agent_remoteaccess.c4i</c4i>
+            </item>
+            <item>
+                <id>100115</id>
+                <name>System Diagnostics</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:16Z</created_datetime>
+                <itemdata>
+                    <config_data_file>control4_agent_diagnostics.c4i</config_data_file>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state>&lt;state&gt;&lt;is_trouble_reporting_enabled&gt;True&lt;/is_trouble_reporting_enabled&gt;&lt;/state&gt;</state>
+                <c4i>control4_agent_diagnostics.c4i</c4i>
+            </item>
+            <item>
+                <id>3</id>
+                <name>Advanced Lighting</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:16Z</created_datetime>
+                <itemdata>
+                    <config_data_file>control4_agent_adv_lighting.c4i</config_data_file>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state>&lt;State&gt;&lt;all_scenes&gt;&lt;AdvScene&gt;&lt;name&gt;1&lt;/name&gt;&lt;track_mode&gt;0&lt;/track_mode&gt;&lt;top_active_color&gt;0000ff&lt;/top_active_color&gt;&lt;top_inactive_color&gt;000000&lt;/top_inactive_color&gt;&lt;btm_active_color&gt;000000&lt;/btm_active_color&gt;&lt;btm_inactive_color&gt;0000ff&lt;/btm_inactive_color&gt;&lt;toggle_active_color&gt;0000ff&lt;/toggle_active_color&gt;&lt;toggle_inactive_color&gt;000000&lt;/toggle_inactive_color&gt;&lt;hold_rate_up&gt;5000&lt;/hold_rate_up&gt;&lt;hold_rate_down&gt;5000&lt;/hold_rate_down&gt;&lt;scene_id&gt;0&lt;/scene_id&gt;&lt;toggle_id&gt;65535&lt;/toggle_id&gt;&lt;all_members&gt;&lt;AdvSceneMember&gt;&lt;device_id&gt;66&lt;/device_id&gt;&lt;track_level_tracking&gt;2&lt;/track_level_tracking&gt;&lt;track_level&gt;100&lt;/track_level&gt;&lt;track_color_x&gt;0.3127&lt;/track_color_x&gt;&lt;track_color_y&gt;0.329&lt;/track_color_y&gt;&lt;track_color_mode&gt;0&lt;/track_color_mode&gt;&lt;track_color_tracking&gt;2&lt;/track_color_tracking&gt;&lt;flash&gt;False&lt;/flash&gt;&lt;ignore_ramp&gt;False&lt;/ignore_ramp&gt;&lt;all_elements&gt;&lt;element&gt;&lt;delay&gt;0&lt;/delay&gt;&lt;levelEnabled&gt;True&lt;/levelEnabled&gt;&lt;levelRate&gt;250&lt;/levelRate&gt;&lt;level&gt;100&lt;/level&gt;&lt;levelPresetName&gt;On&lt;/levelPresetName&gt;&lt;colorEnabled&gt;True&lt;/colorEnabled&gt;&lt;colorRate&gt;0&lt;/colorRate&gt;&lt;colorX&gt;0.352087&lt;/colorX&gt;&lt;colorY&gt;0.332194&lt;/colorY&gt;&lt;colorMode&gt;0&lt;/colorMode&gt;&lt;colorPresetID&gt;0&lt;/colorPresetID&gt;&lt;colorPresetOrigin&gt;0&lt;/colorPresetOrigin&gt;&lt;/element&gt;&lt;/all_elements&gt;&lt;/AdvSceneMember&gt;&lt;AdvSceneMember&gt;&lt;device_id&gt;68&lt;/device_id&gt;&lt;track_level_tracking&gt;4&lt;/track_level_tracking&gt;&lt;track_level&gt;100&lt;/track_level&gt;&lt;track_color_x&gt;0.3127&lt;/track_color_x&gt;&lt;track_color_y&gt;0.329&lt;/track_color_y&gt;&lt;track_color_mode&gt;0&lt;/track_color_mode&gt;&lt;track_color_tracking&gt;2&lt;/track_color_tracking&gt;&lt;flash&gt;False&lt;/flash&gt;&lt;ignore_ramp&gt;False&lt;/ignore_ramp&gt;&lt;all_elements&gt;&lt;element&gt;&lt;delay&gt;0&lt;/delay&gt;&lt;levelEnabled&gt;True&lt;/levelEnabled&gt;&lt;levelRate&gt;250&lt;/levelRate&gt;&lt;level&gt;100&lt;/level&gt;&lt;levelPresetName&gt;On&lt;/levelPresetName&gt;&lt;colorEnabled&gt;True&lt;/colorEnabled&gt;&lt;colorRate&gt;250&lt;/colorRate&gt;&lt;colorX&gt;0.460371&lt;/colorX&gt;&lt;colorY&gt;0.329439&lt;/colorY&gt;&lt;colorMode&gt;0&lt;/colorMode&gt;&lt;colorPresetID&gt;0&lt;/colorPresetID&gt;&lt;colorPresetOrigin&gt;0&lt;/colorPresetOrigin&gt;&lt;/element&gt;&lt;/all_elements&gt;&lt;/AdvSceneMember&gt;&lt;/all_members&gt;&lt;/AdvScene&gt;&lt;AdvScene&gt;&lt;name&gt;2&lt;/name&gt;&lt;track_mode&gt;0&lt;/track_mode&gt;&lt;top_active_color&gt;0000ff&lt;/top_active_color&gt;&lt;top_inactive_color&gt;000000&lt;/top_inactive_color&gt;&lt;btm_active_color&gt;000000&lt;/btm_active_color&gt;&lt;btm_inactive_color&gt;0000ff&lt;/btm_inactive_color&gt;&lt;toggle_active_color&gt;0000ff&lt;/toggle_active_color&gt;&lt;toggle_inactive_color&gt;000000&lt;/toggle_inactive_color&gt;&lt;hold_rate_up&gt;5000&lt;/hold_rate_up&gt;&lt;hold_rate_down&gt;5000&lt;/hold_rate_down&gt;&lt;scene_id&gt;1&lt;/scene_id&gt;&lt;toggle_id&gt;65535&lt;/toggle_id&gt;&lt;all_members&gt;&lt;AdvSceneMember&gt;&lt;device_id&gt;66&lt;/device_id&gt;&lt;track_level_tracking&gt;2&lt;/track_level_tracking&gt;&lt;track_level&gt;100&lt;/track_level&gt;&lt;track_color_x&gt;0.3127&lt;/track_color_x&gt;&lt;track_color_y&gt;0.329&lt;/track_color_y&gt;&lt;track_color_mode&gt;0&lt;/track_color_mode&gt;&lt;track_color_tracking&gt;2&lt;/track_color_tracking&gt;&lt;flash&gt;False&lt;/flash&gt;&lt;ignore_ramp&gt;False&lt;/ignore_ramp&gt;&lt;all_elements&gt;&lt;element&gt;&lt;delay&gt;0&lt;/delay&gt;&lt;levelEnabled&gt;True&lt;/levelEnabled&gt;&lt;levelRate&gt;250&lt;/levelRate&gt;&lt;level&gt;100&lt;/level&gt;&lt;levelPresetName&gt;On&lt;/levelPresetName&gt;&lt;colorEnabled&gt;True&lt;/colorEnabled&gt;&lt;colorRate&gt;0&lt;/colorRate&gt;&lt;colorX&gt;0.280633&lt;/colorX&gt;&lt;colorY&gt;0.288286&lt;/colorY&gt;&lt;colorMode&gt;1&lt;/colorMode&gt;&lt;colorPresetID&gt;0&lt;/colorPresetID&gt;&lt;colorPresetOrigin&gt;0&lt;/colorPresetOrigin&gt;&lt;/element&gt;&lt;/all_elements&gt;&lt;/AdvSceneMember&gt;&lt;AdvSceneMember&gt;&lt;device_id&gt;68&lt;/device_id&gt;&lt;track_level_tracking&gt;2&lt;/track_level_tracking&gt;&lt;track_level&gt;100&lt;/track_level&gt;&lt;track_color_x&gt;0.3127&lt;/track_color_x&gt;&lt;track_color_y&gt;0.329&lt;/track_color_y&gt;&lt;track_color_mode&gt;0&lt;/track_color_mode&gt;&lt;track_color_tracking&gt;2&lt;/track_color_tracking&gt;&lt;flash&gt;True&lt;/flash&gt;&lt;ignore_ramp&gt;False&lt;/ignore_ramp&gt;&lt;all_elements&gt;&lt;element&gt;&lt;delay&gt;0&lt;/delay&gt;&lt;levelEnabled&gt;True&lt;/levelEnabled&gt;&lt;levelRate&gt;250&lt;/levelRate&gt;&lt;level&gt;100&lt;/level&gt;&lt;levelPresetName&gt;On&lt;/levelPresetName&gt;&lt;colorEnabled&gt;True&lt;/colorEnabled&gt;&lt;colorRate&gt;0&lt;/colorRate&gt;&lt;colorX&gt;0.308016&lt;/colorX&gt;&lt;colorY&gt;0.321231&lt;/colorY&gt;&lt;colorMode&gt;0&lt;/colorMode&gt;&lt;colorPresetID&gt;0&lt;/colorPresetID&gt;&lt;colorPresetOrigin&gt;0&lt;/colorPresetOrigin&gt;&lt;/element&gt;&lt;element&gt;&lt;delay&gt;1000&lt;/delay&gt;&lt;levelEnabled&gt;True&lt;/levelEnabled&gt;&lt;levelRate&gt;250&lt;/levelRate&gt;&lt;level&gt;100&lt;/level&gt;&lt;levelPresetName&gt;On&lt;/levelPresetName&gt;&lt;colorEnabled&gt;True&lt;/colorEnabled&gt;&lt;colorRate&gt;0&lt;/colorRate&gt;&lt;colorX&gt;0.317848&lt;/colorX&gt;&lt;colorY&gt;0.329017&lt;/colorY&gt;&lt;colorMode&gt;0&lt;/colorMode&gt;&lt;colorPresetID&gt;0&lt;/colorPresetID&gt;&lt;colorPresetOrigin&gt;0&lt;/colorPresetOrigin&gt;&lt;/element&gt;&lt;/all_elements&gt;&lt;/AdvSceneMember&gt;&lt;/all_members&gt;&lt;/AdvScene&gt;&lt;/all_scenes&gt;&lt;/State&gt;</state>
+                <c4i>control4_agent_adv_lighting.c4i</c4i>
+            </item>
+            <item>
+                <id>100123</id>
+                <name>Z-Wave</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:16Z</created_datetime>
+                <itemdata>
+                    <config_data_file>control4_agent_zwave.c4i</config_data_file>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state>&lt;zwave&gt;&lt;controllers&gt;&lt;controller&gt;&lt;device&gt;15&lt;/device&gt;&lt;module_uuid&gt;zwave:00000000:00&lt;/module_uuid&gt;&lt;selected&gt;False&lt;/selected&gt;&lt;/controller&gt;&lt;/controllers&gt;&lt;/zwave&gt;</state>
+                <c4i>control4_agent_zwave.c4i</c4i>
+            </item>
+            <item>
+                <id>4</id>
+                <name>Z-Wave Scenes</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:16Z</created_datetime>
+                <itemdata>
+                    <config_data_file>control4_agent_zwave_scenes.c4i</config_data_file>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state>&lt;state&gt;&lt;zwave_scene_agent/&gt;&lt;/state&gt;</state>
+                <c4i>control4_agent_zwave_scenes.c4i</c4i>
+            </item>
+            <item>
+                <id>100124</id>
+                <name>Driver Update</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:16Z</created_datetime>
+                <itemdata>
+                    <config_data_file>control4_agent_driverupdate.c4i</config_data_file>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state>&lt;persist_data&gt;&lt;auto_update_enabled&gt;True&lt;/auto_update_enabled&gt;&lt;auto_update_set_by_dealer&gt;False&lt;/auto_update_set_by_dealer&gt;&lt;excluded_files/&gt;&lt;/persist_data&gt;</state>
+                <c4i>control4_agent_driverupdate.c4i</c4i>
+            </item>
+            <item>
+                <id>5</id>
+                <name>History</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:16Z</created_datetime>
+                <itemdata>
+                    <config_data_file>control4_agent_history.c4i</config_data_file>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state>&lt;state&gt;&lt;storage_days&gt;14&lt;/storage_days&gt;&lt;storage_max_records&gt;100000&lt;/storage_max_records&gt;&lt;max_result_set_size&gt;2000&lt;/max_result_set_size&gt;&lt;max_concurrent_queries&gt;10&lt;/max_concurrent_queries&gt;&lt;record_system_events&gt;False&lt;/record_system_events&gt;&lt;/state&gt;</state>
+                <c4i>control4_agent_history.c4i</c4i>
+            </item>
+            <item>
+                <id>6</id>
+                <name>Identity</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:16Z</created_datetime>
+                <itemdata>
+                    <config_data_file>control4_agent_identity.c4i</config_data_file>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state>&lt;state/&gt;</state>
+                <c4i>control4_agent_identity.c4i</c4i>
+            </item>
+            <item>
+                <id>7</id>
+                <name>UI Configuration</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:19Z</created_datetime>
+                <itemdata>
+                    <config_data_file>control4_agent_uiconfiguration.c4i</config_data_file>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state>&lt;state&gt;&lt;display_logo&gt;False&lt;/display_logo&gt;&lt;show_history&gt;False&lt;/show_history&gt;&lt;touch_panel&gt;&lt;custom_wallpaper/&gt;&lt;/touch_panel&gt;&lt;on_screen&gt;&lt;custom_wallpaper/&gt;&lt;/on_screen&gt;&lt;/state&gt;</state>
+                <c4i>control4_agent_uiconfiguration.c4i</c4i>
+            </item>
+            <item>
+                <id>100113</id>
+                <name>Email Notification</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:19Z</created_datetime>
+                <itemdata>
+                    <config_data_file>control4_agent_emailnotification.c4i</config_data_file>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state>&lt;emailnotification/&gt;</state>
+                <c4i>control4_agent_emailnotification.c4i</c4i>
+            </item>
+            <item>
+                <id>8</id>
+                <name>Push Notification</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:19Z</created_datetime>
+                <itemdata>
+                    <config_data_file>control4_agent_notification.c4i</config_data_file>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state>&lt;notification_data&gt;&lt;categories&gt;&lt;category&gt;&lt;id&gt;1&lt;/id&gt;&lt;name&gt;Lighting&lt;/name&gt;&lt;description&gt;These are events caused by changes by, or malfunctions in, a lighting component.&lt;/description&gt;&lt;enabled&gt;True&lt;/enabled&gt;&lt;/category&gt;&lt;category&gt;&lt;id&gt;2&lt;/id&gt;&lt;name&gt;Security&lt;/name&gt;&lt;description&gt;These are events caused by changes by, or malfunctions in, a security component.&lt;/description&gt;&lt;enabled&gt;True&lt;/enabled&gt;&lt;/category&gt;&lt;category&gt;&lt;id&gt;8&lt;/id&gt;&lt;name&gt;Listen and Watch&lt;/name&gt;&lt;description&gt;These are events caused by changes by, or malfunctions in, a ??? component.&lt;/description&gt;&lt;enabled&gt;True&lt;/enabled&gt;&lt;/category&gt;&lt;category&gt;&lt;id&gt;9&lt;/id&gt;&lt;name&gt;Comfort&lt;/name&gt;&lt;description&gt;These are events caused by changes by, or malfunctions in, a ??? component.&lt;/description&gt;&lt;enabled&gt;True&lt;/enabled&gt;&lt;/category&gt;&lt;/categories&gt;&lt;severities&gt;&lt;severity&gt;&lt;id&gt;2&lt;/id&gt;&lt;name&gt;Alarms&lt;/name&gt;&lt;description&gt;These are serious events that you probably will want to investigate or act on.&lt;/description&gt;&lt;enabled&gt;True&lt;/enabled&gt;&lt;/severity&gt;&lt;severity&gt;&lt;id&gt;3&lt;/id&gt;&lt;name&gt;Alerts&lt;/name&gt;&lt;description&gt;These are less serious events that you may want to know about. Some parts of your system may not work correctly.&lt;/description&gt;&lt;enabled&gt;True&lt;/enabled&gt;&lt;/severity&gt;&lt;severity&gt;&lt;id&gt;4&lt;/id&gt;&lt;name&gt;Informational&lt;/name&gt;&lt;description&gt;These are events that you may want to know about, but do not indicate a serious problem with your system.&lt;/description&gt;&lt;enabled&gt;True&lt;/enabled&gt;&lt;/severity&gt;&lt;/severities&gt;&lt;current_id&gt;1&lt;/current_id&gt;&lt;/notification_data&gt;</state>
+                <c4i>control4_agent_notification.c4i</c4i>
+            </item>
+            <item>
+                <id>9</id>
+                <name>Media Sessions</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:19Z</created_datetime>
+                <itemdata>
+                    <config_data_file>control4_agent_media_sessions.c4i</config_data_file>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state>&lt;media_sessions_agent&gt;&lt;media_sessions_agent_info&gt;&lt;upper_volume_threshold&gt;75&lt;/upper_volume_threshold&gt;&lt;min_upper_volume_threshold&gt;10&lt;/min_upper_volume_threshold&gt;&lt;max_upper_volume_threshold&gt;100&lt;/max_upper_volume_threshold&gt;&lt;/media_sessions_agent_info&gt;&lt;groups/&gt;&lt;/media_sessions_agent&gt;</state>
+                <c4i>control4_agent_media_sessions.c4i</c4i>
+            </item>
+            <item>
+                <id>10</id>
+                <name>Color</name>
+                <type>9</type>
+                <created_datetime>2022-05-20T02:40:21Z</created_datetime>
+                <itemdata>
+                    <large_image>devices_lg\c4.gif</large_image>
+                    <small_image>devices_sm\c4.gif</small_image>
+                </itemdata>
+                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Agent Version&lt;/name&gt;&lt;value&gt;27&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Device ID&lt;/name&gt;&lt;value&gt;10&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;LABEL_General_Information&lt;/name&gt;&lt;value&gt;General Information&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;LABEL_Log_Settings&lt;/name&gt;&lt;value&gt;Log Settings&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Log Level&lt;/name&gt;&lt;value&gt;5 - Trace&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Log Mode&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;OS Version Status&lt;/name&gt;&lt;value&gt;3.3.0.627654-res (OK)&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                <state_values>
+                    <value name="ColorPresets" value="binary">T3dqQTZTS2lUNHBGYjVrVXE3SkYwNlhtT1Y1b2xoNEV6UDZpNndKYkNiVExEMWR4SWlQM1ByaUY3ejVyRndMQwpaNUdJMkEvbDA1V0ZLaktla1pBZ3FzNHVuN1VBcDA0OTM2RTMyZktBRkdrdEQ4bGpOTzZGY3NXazF2ZDFYdlI3CkRycHpBME0rL2o5TG42MFF6dHh1REwxUm1mcmhSRjc4aDA2Zmh1VEEvc3pjUE1CWVJjSFBQOFByajN1UGNscngKc3FZWk12TU9BUXJ3SDQxRWFDOXp6TG95VGFXdFNjRzVoSTZGWWJWSWtaVys2SW1wMDVZa1RGZEcyMTlXb3dPVAo3SXQxSzhUdXRZY01wMUtQeERFR2xFaGtudVJ0VUVqY09VQ3dsRE9UTjI0enpJU1FOS05JRkpOM3VjTFhzdmhmCmVid0Y5SjN6aXRpS1FUcllpZzhja0FTQng0NUhNRks3dDRqTWlxODc1SXlidFhHVFVzU3dZSVhicURtbUJ6enIKZE5DVE10Uk1teUt4MFVWMFJaS3RDNCtjeHh2anZmTjExb3Q5anUvU1RuNkNENmtudGFwL2R5cjVieUx0MXYyNwo4SmFCaTM4MXFYM3BLemljZjNHVHBjMlhrRzBmaE1EeUIzVjdCWTducUFPTDFkM2xtZjJWUmhrTmJleWd1SFJRCllIUkR1Rmt6SUh0QVFZSmp5aERmOS9OTzM4MlF5amwzVHdKdlV1R2ZycXdVZnU3RVMvTzRIT0UyYVArOFpKTkEKMkdQSmtIQlJtb2pWVS84RjFoWmpGMi9JajRVMkE5ejhLZ1pYNm1JaFlQcmVoejRkSDNoVUtIUEFEV0tsRDhQZApibWJvQ3ZBWGdrakxXMHJFbTRnazhyRWg2SjdnZXEwMVZhVVFnQWR5S3BZekQrWU5xR1dlbS9UcHlYQTJQNUZJCkU3SnN4bmlWUDZzNXZOZ3FlVVUyd2ZoaGtseFB4anpOclNoWXJ5OUVGL1JMb2lWdzFWYmxLNUpVV0pUUjZPaTYKZjJXM3FJUEZmL3NXMFMzZ3M4cll3eEg2NjA5R1NvZkNsTW41blExb0NTckZCUnVvMGRFTVV4aTlUcUVqenorZApkT0JUMzNJQmdaUm5MWm9qVWRGeVh3djd3VXh0dkxLUHRLbWU0OUpFaS9vbFYvaTM4TGxybzRuS0hNR0dxcFJUCkVqOXhHcXNZNmFGWDhaK3Zva0piTzNyaUViK29aRkZkUHJYUGNiem12RVBJYXBzV1A2SmVtakVmZ3FsV2hTUVYKbUlVeGNZNkM4NlZhb0VmUFBsMmxrTUF5NG9wNmRqL0xhaHZnTnBpT1o3R3A0OG5TejRSaDZadk9tc3BOdGNtRwpGYy9xNFp2d0srditZNm9TQ0ZlQVNybHdCcjNJd3VGdVhpMVlYcFJvRkNiMXBlZ2plcUdzKzE2QWV2K0kySnJZCm5lOGhBY2JrSjFDQTRsdXZPOFQ1YTZTQSsyNWREeGE5WFpCZ2dheXorQ0gzMG5kOTU1eE5BbmI5QUFpanAzOEQKUmdxSWpRSnB3VysrTUxaQWx5d3FTVnBFaWJheEgwTEJjaFk0RzdWUmZRUW9uaG1Hem9MdEhRSXdpQTVxeW5pcgpKelJLbXExdEgvaFNtY09Wa1pZYlJ1TDdPYnZLM3Y2cjFzM2lOV05pN1NYUEVmU3E3b0cxV2FYV1dFUDhLWkd5ClQ2UldqTEpXMEJwRkxhWk4zSXIrZFBuMEpXREEzZ2VqU0Z2VzhJWnh1a25CdmVJRW1VNi9mT2tNQ0NVTlNmYnoKUU1HY1haNURvbnFFZ3FSUVM0YVNaTkpQVDdFeTRVaXgyZ2lxVVl3VFNmZzVVZHdHbWFIZlo1c3A2bUpOYXNtbgp3bkgydDRUaWZlWW5UZ3BNL05CMkhjNGdBa09OaHFDMDBLc3Q2SkEwZVZSdnJWUjF6K0hwbEZyMWhQMSszK2hDCi9mbkoxOVpCZ3NyOWhrbmFnTXVIU1BDam96RHJoOUJKVTI1TDdzbmxBN1FrbzBoSUdQbFVJclBnWCtSelh1VDcKWHFOazdtd0c5UjYydmhNcjNFb0lpTXM4TnVoRkd6Vnd0TzErTVVuRWdqaG9iY3h2Y01rbFo3WDlMa01MaFJjSwppdlpxS0Z6cW53Zm03V3FJOC82TE5jSXdJY1RlVS9SYWE1VVRhelV0UW9raVhmUHBHVXk4NjB6eXpRaVJEU0VRCkV4Z095V0t4K1hNbTdQVys3cGprWEdDUTZhV1BBNXc1YlJ4SWxvRVoyUTFZbGhnUDRsRjNMWUg4NGZtQmNjU0sKQjE1c2NpcEpzamJuazByTVphRVpvNytMOWwwTVBNbGVRb0RRQ0lIRHFPVGxiN0JJM3NOU2M2NTgycTAwTDYwbgoxWGcwWTZQV3ZsZktBejZqS3JRTFdQVTY1KzllQkljNkpTSzF2YXUyNDJMYStYeXNPT2dkdStkbUd5SGMyNVVZCmxSQmJxd09PTEw2VnNDMytyeHNhaWlUVUNEeDFaUUV1eGxabm1TMXJ3TkpUTGxrdzVxNGowTGRYamN5RUhnUk8KR1UwVjJpcWV1VUE4MWo1Yjl4enlCQ2lIMmx1LzdlUUVCWFFJUUJrcm1EcmFENHhlSEZZMlJRaGdCaGYzdTJBYQplbm15OEtnOFVybjh6UlMveHJSQTR6emd1MitrNGhSNHJDMTNMVVg1MFRmRVBSMDdXc0J3dlhHc3NLeGRnZlFPCmtWek1TTVVLYWtqMVNwbjZ6ekhGL2Fzc2ZPb2p4V3FoeEY4TUplVUcvVk02c0NUeDdTWFdFd1o1dmtCMDVGNGcKYUdFWlNXK0JSUjI1MlFtcmt1S1oyUTRINnpGNG5OUVZSMGtCNGR5TDJBY1pjVmd1Y3dyN0FzcjZXYiswUDVycwpLOWRxVkt6UWtJSzJoVml3QlRTSlpWM0NDcHFSdEdWMnJiK2JWTXpIZmJRa0FSUldzK1N3VCtoU0xMMjBRTlo3CkQ4UjlsSmY4WENrUnlUNzY1dWYySzRkTjZXQ2d0ZThVMkZjdW56VHFuR2pYdXJSbGJ1N2dOYmUrUzhnUVR4Y3MKVkM3VGFVakh0ZWIwZ25SL3A4a3FXdlFmVE5TZjhkWi8rSkk1SGxJRE1NQ2ZrMnpDc01hbkVuY3R0aWlSbG15YwphV0hsSWlQNzJZM29pT3I3WDJEaWQyMmlUOUprL3RvcXZCczVxQUFKcnluQzdDQ0R5em9JUHA0VlU3bDE3NTRwCkl5S3dHVEFSeGsrd2tXWHpvTFhTbUN5OTkrd3hSeDlRQlJYdEFlZ29CcHBSSjM2UXUvMmhGQmppTlpwZ0Y4dmUKT1ZRWW85Z2Z3b0J4Zm1heDJxbkRZN0hrSlQyZWZXdHZ6ejZNUFRhVk9xTDkrR3pHSWhPWXAwS2c0STdOeFA0Sgp6V3VVUlU4N0IyU2V5U0k5ZEdUSjNPS3FqbDYzVThmYTJLK0NvNVdpS0hFK0VMeDNQYzBzVkYwWWFGQ0hnY3BCCmgybUFjaUgrVDgxMkJLeU1iWi9sbUNaNkxSaUtoRmV6eUhPV05rQjI5WUZsT2hMREU4QWVpUVVyRm5QMHdMNGIKZnNETE42c3NFVlVoSHZnZ3g3QkVRUFVOejZEUnNwWmtVUXo0ajd0TUkxTkxrSm9XY1NBRzEzVllBODhGMWM4QwpzZDVIeXBBVnA3VXVNNlZvWDZza25McFU4QXphQnB3VFE4RFZLc1QzSWRuQ1Z2NjBYRU5Ib0FZMFc2SjJJY0h6CnlJbHh4ak9DZDQzbVZYYnJLVk1Rb0QyTG5UM3dPRXY5ZGFJLzBKaGJPbmdzNzdkNWtwZUt5ZklNZlY2ZVJyckgKY003QXFzRGZubC90a2VzcVo4MHJUdjR5eDlZKzVBaWtNSWFLVWt5OTg4WXhPTHp0SVdhUENSUHFwcGZIYlZoYwpxK2NkY1NYOTJMZE1xUDlXc0dQSFFVNjlQYlBtL3U0TGhiMklSemd2SUhYdDdpait6RStqZFU4UjZab3Y0OEtXCm8yalU2RTZKUXVXUmxUanNja1IzU2h5My9nZ2hncTB6N0hOclYyR3FHWEkvZG8xS1g4aEJVNTZXaFBReTJxU0QKR253bVcrTFB6cng0Y2R5YzVvOW1lU3k5WHN6dS8weTNlcWwxQ09FTm1mU29XWUV5WWhtOEZTR1NIN3FvbHhVYgp6OVBvUCswUVlqcE05Z2hBYTkrSy9MSWM5MENPLytOc0RxVkZtUUxqUlNGUEhuUDZqckhlZitRMUl4aWNXcVhRCnhOeDZ0VG1xdXBxeG9HNDFwYmJJb3lXSzROelFzYzY2OUlubGs3RzN6WG03c2tZVXd6TGdRRVN5c0p6WDRxd0wKMThQM0VvWjRWM2p5NFBKbWVWelRMb0J1QXR2d1c1WXRrVjNhYUZjS0VPRHF4MU80SkxuSExDTTQ0UVJmVHh0QgpWT1lvSUlYME5KUERrSnl1L1ZaRnlJcE5vb3JDRGZNV2hyaXFDRFh3eEx2cUFIM0daZDhBMjRWazZMK256RXdpClJhV1BRWXhjTW4vcWZLSDRpeDBWZG8vTVlpajFwT1Z0WUt5L3E5d1pSZE1NcTRoaVo0WkRoUmd6d3UxQ2xkc0wKUWw2UnllYld4YmNRWmRmTU5oeW1yM0VZTjk3NlRkNXg2dUk3NmZ2eEc2Qjh0a1liYkd6N1BHenVsSGFwbjJzbgo4YWdBb2dFK3ZveXhGdG1xNlZIWEIxZFdYb3NIYXUxYmZSb2VnYnZQekVGQ1hEcnpGenlta0JRNnNHN1pIdlBhCnRXZy9GamtiOE4wRGxPL3RiOGo0bmt3VUtHYzJXeUgvYjF4K2pScVBoSlA2d05pYUh1ZWR3Z0VYQ3hyV0U5T2sKUjJad3o1V0x5VUhzdjZ1c01UOG4vVXBNSHgxN3g5dzZGSitINklTdERIVDdzVGxmTGtFSlRmK0VIU1B1Uzh2UQp6NkJjTU56bTRVWkFuVzcyaUhOSWdGSUpkYktEb1JFdEZDTDR4Q0VGeVZySTY2R09nRXFhcVJrS1JKSkV2eFc4Cmt5M1lJRFFWOVpjM3VZREIrS0xOL2RQUndJK3BxUDFwY1JFZEdSN080bXR1Vk40eWtXOU5kSUQ5c0dRWG9NQkcKdFZsZVBxNjN6MWtKWVFsbzFpOEZEMkM5cE55QlJOcitpYXdwVzNudVB1SkZMTXZuKy9PZk11TUJLR1hiblczUwo1S1JGZzRPWUF6QWNkL2xmdWQvN0J5UzBEeFpKMXpiVGlqeUMxVlpVbnNTamdDOXhCRzF1eTRkVm9pRzR5M0tnCnZPWVhZUDQxanZsS21XMytJTUoxaUNnbE84WEI2azMxNDZvUkZVYWt6M3hFbVYxZHBkUVAvbzl4NHJJZVdzWnUKdTAvQzFkYXY2bE5uSktnSm9DTGJwYzFwOUhJcWpLOGNLaXdSOVpLZ25ub0h0d3VEdUZCZ01LSHpYcUEvKzhzMApBaXY4SlRtRXN4Tko5OG5NNk9peldWN1VRSWRFTDJyTkdtYWx4Tk9LRW9TdUIza1JGVnJFdGFCT2Vadz0=</value>
+                    <value name="PresetsCount">OwjA7jmrSJcNZJkU4aJb</value>
+                    <value name="LastPresetId">OwjA7jmrSJcNZJkU4aJb</value>
+                    <value name="AgentVersion">OwjA7jmrSJcNZJkU4qdb</value>
+                </state_values>
+                <c4i>control4_agent_color.c4z</c4i>
+            </item>
+            <item>
+                <id>11</id>
+                <name>Home</name>
+                <type>2</type>
+                <created_datetime>2022-05-20T02:40:28Z</created_datetime>
+                <itemdata>
+                    <large_image>locations_lg\site3.gif</large_image>
+                    <small_image>locations_sm\site3.gif</small_image>
+                    <tag>3bfb6700_af93_4ed1_896b_79966018429f</tag>
+                </itemdata>
+                <subitems>
+                    <item>
+                        <id>12</id>
+                        <name>House</name>
+                        <type>3</type>
+                        <created_datetime>2022-05-20T02:40:29Z</created_datetime>
+                        <itemdata>
+                            <large_image>locations_lg\house.gif</large_image>
+                            <small_image>locations_sm\house.gif</small_image>
+                            <tag>3bfb6700_af93_4ed1_896b_79966018429f</tag>
+                        </itemdata>
+                        <subitems>
+                            <item>
+                                <id>13</id>
+                                <name>Main</name>
+                                <type>4</type>
+                                <created_datetime>2022-05-20T02:40:29Z</created_datetime>
+                                <itemdata>
+                                    <large_image>locations_lg\main_first_floor.gif</large_image>
+                                    <small_image>locations_sm\main_first_floor.gif</small_image>
+                                    <tag>3bfb6700_af93_4ed1_896b_79966018429f</tag>
+                                </itemdata>
+                                <subitems>
+                                    <item>
+                                        <id>14</id>
+                                        <name>Room</name>
+                                        <type>8</type>
+                                        <created_datetime>2022-05-20T02:40:29Z</created_datetime>
+                                        <itemdata>
+                                            <config_data_file>roomdevice.c4i</config_data_file>
+                                            <large_image>locations_lg\room.gif</large_image>
+                                            <small_image>locations_sm\room.gif</small_image>
+                                            <tag>3bfb6700_af93_4ed1_896b_79966018429f</tag>
+                                        </itemdata>
+                                        <state>&lt;RoomDeviceData&gt;&lt;RoomDeviceDataVersion&gt;1.0.0.3&lt;/RoomDeviceDataVersion&gt;&lt;DefaultAudioVolume&gt;0&lt;/DefaultAudioVolume&gt;&lt;DefaultVideoVolume&gt;0&lt;/DefaultVideoVolume&gt;&lt;UseDefaultVolumes&gt;False&lt;/UseDefaultVolumes&gt;&lt;MuteWhenPaused&gt;False&lt;/MuteWhenPaused&gt;&lt;UnmuteWhenPowerOn&gt;False&lt;/UnmuteWhenPowerOn&gt;&lt;MaxBoundWallVideoEP&gt;0&lt;/MaxBoundWallVideoEP&gt;&lt;IRMask&gt;0&lt;/IRMask&gt;&lt;RoomHidden&gt;False&lt;/RoomHidden&gt;&lt;TempHidden&gt;False&lt;/TempHidden&gt;&lt;EqHidden&gt;True&lt;/EqHidden&gt;&lt;AnnouncementDisabled&gt;False&lt;/AnnouncementDisabled&gt;&lt;OrderedMovieList/&gt;&lt;OrderedTVList/&gt;&lt;OrderedRadioList/&gt;&lt;OrderedMusicList/&gt;&lt;OrderedLightList/&gt;&lt;OrderedLightSceneList&gt;&lt;device&gt;&lt;deviceid&gt;0&lt;/deviceid&gt;&lt;order&gt;1&lt;/order&gt;&lt;hidden&gt;0&lt;/hidden&gt;&lt;/device&gt;&lt;device&gt;&lt;deviceid&gt;1&lt;/deviceid&gt;&lt;order&gt;2&lt;/order&gt;&lt;hidden&gt;0&lt;/hidden&gt;&lt;/device&gt;&lt;/OrderedLightSceneList&gt;&lt;OrderedCameraList/&gt;&lt;OrderedPoolList/&gt;&lt;OrderedWatchList&gt;&lt;device&gt;&lt;deviceid&gt;4294966295&lt;/deviceid&gt;&lt;order&gt;1&lt;/order&gt;&lt;hidden&gt;0&lt;/hidden&gt;&lt;/device&gt;&lt;device&gt;&lt;deviceid&gt;4294966296&lt;/deviceid&gt;&lt;order&gt;2&lt;/order&gt;&lt;hidden&gt;0&lt;/hidden&gt;&lt;/device&gt;&lt;device&gt;&lt;deviceid&gt;4294966308&lt;/deviceid&gt;&lt;order&gt;3&lt;/order&gt;&lt;hidden&gt;0&lt;/hidden&gt;&lt;/device&gt;&lt;/OrderedWatchList&gt;&lt;OrderedListenList&gt;&lt;device&gt;&lt;deviceid&gt;4294966297&lt;/deviceid&gt;&lt;order&gt;5&lt;/order&gt;&lt;hidden&gt;0&lt;/hidden&gt;&lt;/device&gt;&lt;device&gt;&lt;deviceid&gt;4294966298&lt;/deviceid&gt;&lt;order&gt;3&lt;/order&gt;&lt;hidden&gt;0&lt;/hidden&gt;&lt;/device&gt;&lt;device&gt;&lt;deviceid&gt;4294966299&lt;/deviceid&gt;&lt;order&gt;4&lt;/order&gt;&lt;hidden&gt;0&lt;/hidden&gt;&lt;/device&gt;&lt;device&gt;&lt;deviceid&gt;4294966300&lt;/deviceid&gt;&lt;order&gt;2&lt;/order&gt;&lt;hidden&gt;0&lt;/hidden&gt;&lt;/device&gt;&lt;/OrderedListenList&gt;&lt;OrderedBlindList/&gt;&lt;OrderedContactRelayList/&gt;&lt;OrderedComfortList&gt;&lt;device&gt;&lt;deviceid&gt;4294966306&lt;/deviceid&gt;&lt;order&gt;4&lt;/order&gt;&lt;hidden&gt;0&lt;/hidden&gt;&lt;/device&gt;&lt;/OrderedComfortList&gt;&lt;OrderedSecurityList&gt;&lt;device&gt;&lt;deviceid&gt;4294966302&lt;/deviceid&gt;&lt;order&gt;4294967294&lt;/order&gt;&lt;hidden&gt;0&lt;/hidden&gt;&lt;/device&gt;&lt;/OrderedSecurityList&gt;&lt;OrderedSecurityList&gt;&lt;device&gt;&lt;deviceid&gt;4294966302&lt;/deviceid&gt;&lt;order&gt;4294967294&lt;/order&gt;&lt;hidden&gt;0&lt;/hidden&gt;&lt;/device&gt;&lt;/OrderedSecurityList&gt;&lt;OrderedMediaWallDeviceList/&gt;&lt;SpecialDevicesAdded&gt;True&lt;/SpecialDevicesAdded&gt;&lt;/RoomDeviceData&gt;</state>
+                                        <c4i>roomdevice.c4i</c4i>
+                                        <subitems>
+                                            <item>
+                                                <id>15</id>
+                                                <name>Control4 EA-1</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-20T02:40:31Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>control4_ea1.c4i</config_data_file>
+                                                    <large_image>devices_lg/control4_ea1_lg.png</large_image>
+                                                    <small_image>devices_sm/control4_ea1_sm.png</small_image>
+                                                </itemdata>
+                                                <state>&lt;ControllerWithOverlay&gt;&lt;UIDeviceState&gt;&lt;UIDevice&gt;&lt;backlight_brightness&gt;100&lt;/backlight_brightness&gt;&lt;adaptive_brightness&gt;True&lt;/adaptive_brightness&gt;&lt;NAV_STATE/&gt;&lt;cameraEnabled&gt;True&lt;/cameraEnabled&gt;&lt;proximity_sensor_enabled&gt;True&lt;/proximity_sensor_enabled&gt;&lt;default_ui_user/&gt;&lt;navigator_room_favorites/&gt;&lt;/UIDevice&gt;&lt;/UIDeviceState&gt;&lt;ControllerModuleState&gt;&lt;ControllerModule&gt;&lt;DISABLE_HDMI_AUDIO&gt;False&lt;/DISABLE_HDMI_AUDIO&gt;&lt;DISABLE_FRONT_LED&gt;False&lt;/DISABLE_FRONT_LED&gt;&lt;VIDEO_MODE&gt;auto&lt;/VIDEO_MODE&gt;&lt;VIDEO_OUTPUT&gt;hdmi&lt;/VIDEO_OUTPUT&gt;&lt;PRIORITIZE_COAX_OVER_HDMI&gt;False&lt;/PRIORITIZE_COAX_OVER_HDMI&gt;&lt;AUDIO_DELAY/&gt;&lt;zigbee&gt;&lt;zserver enabled="1" channel="19"/&gt;&lt;zap enabled="1" coordinator="1" owner="15"&gt;&lt;meshinfo&gt;&amp;lt;mesh_info class_id="0" tracking_level="0" version="182"&amp;gt;&amp;lt;status_&amp;gt;1&amp;lt;/status_&amp;gt;&amp;lt;xpanid_ class_id="0" tracking_level="0" version="182"&amp;gt;&amp;lt;addr&amp;gt;711d4692f716f661&amp;lt;/addr&amp;gt;&amp;lt;/xpanid_&amp;gt;&amp;lt;panid_&amp;gt;4728&amp;lt;/panid_&amp;gt;&amp;lt;channel_&amp;gt;19&amp;lt;/channel_&amp;gt;&amp;lt;preconfiguredKey_&amp;gt;&amp;lt;count&amp;gt;16&amp;lt;/count&amp;gt;&amp;lt;item_version&amp;gt;0&amp;lt;/item_version&amp;gt;&amp;lt;item&amp;gt;90&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;105&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;103&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;66&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;101&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;101&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;65&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;108&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;108&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;105&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;97&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;110&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;99&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;101&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;48&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;57&amp;lt;/item&amp;gt;&amp;lt;/preconfiguredKey_&amp;gt;&amp;lt;networkKey_&amp;gt;&amp;lt;count&amp;gt;16&amp;lt;/count&amp;gt;&amp;lt;item_version&amp;gt;0&amp;lt;/item_version&amp;gt;&amp;lt;item&amp;gt;104&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;32&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;51&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;95&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;39&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;63&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;97&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;57&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;33&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;106&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;60&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;53&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;111&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;69&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;32&amp;lt;/item&amp;gt;&amp;lt;item&amp;gt;124&amp;lt;/item&amp;gt;&amp;lt;/networkKey_&amp;gt;&amp;lt;/mesh_info&amp;gt;&lt;/meshinfo&gt;&lt;/zap&gt;&lt;/zigbee&gt;&lt;serial_cross_over_state&gt;&lt;serial0&gt;straight&lt;/serial0&gt;&lt;serial1&gt;straight&lt;/serial1&gt;&lt;/serial_cross_over_state&gt;&lt;/ControllerModule&gt;&lt;/ControllerModuleState&gt;&lt;/ControllerWithOverlay&gt;</state>
+                                                <c4i>control4_ea1.c4i</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>16</id>
+                                                        <name>EA-1</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-20T02:40:31Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>controller.c4i</config_data_file>
+                                                            <large_image>devices_lg/control4_ea1_lg.png</large_image>
+                                                            <small_image>devices_sm/control4_ea1_sm.png</small_image>
+                                                        </itemdata>
+                                                        <state>&lt;controller_save/&gt;</state>
+                                                        <c4i>controller.c4i</c4i>
+                                                    </item>
+                                                    <item>
+                                                        <id>17</id>
+                                                        <name>UIDevice</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-20T02:40:31Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>uidevice.c4i</config_data_file>
+                                                            <large_image>devices_lg/control4_touchpad_32.gif</large_image>
+                                                            <small_image>devices_sm/control4_touchpad_16.gif</small_image>
+                                                        </itemdata>
+                                                        <state>&lt;uidevice_save&gt;&lt;has_virtual_buttons&gt;False&lt;/has_virtual_buttons&gt;&lt;virtual_button_count&gt;0&lt;/virtual_button_count&gt;&lt;virtual_buttons_save&gt;&lt;buttons/&gt;&lt;/virtual_buttons_save&gt;&lt;all_bookmarks&gt;&lt;bookmarks/&gt;&lt;/all_bookmarks&gt;&lt;home_layout_mode&gt;2&lt;/home_layout_mode&gt;&lt;current_wallpaper/&gt;&lt;adaptive_brightness&gt;True&lt;/adaptive_brightness&gt;&lt;screensaver_mode/&gt;&lt;screensaver_starttime/&gt;&lt;return_home_starttime/&gt;&lt;navigator_room_favorites/&gt;&lt;/uidevice_save&gt;</state>
+                                                        <c4i>uidevice.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>100002</id>
+                                                <name>Digital Media</name>
+                                                <type>7</type>
+                                                <created_datetime>2022-05-20T02:40:31Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>control4_digitalaudio.c4i</config_data_file>
+                                                    <large_image>devices_lg/cd.gif</large_image>
+                                                    <small_image>devices_sm/cd.gif</small_image>
+                                                </itemdata>
+                                                <state>&lt;control4_digital_audio&gt;&lt;lastserverid&gt;3005&lt;/lastserverid&gt;&lt;lastmediaid&gt;3501&lt;/lastmediaid&gt;&lt;ClearPlayList&gt;True&lt;/ClearPlayList&gt;&lt;ClearPlayListDelay&gt;5&lt;/ClearPlayListDelay&gt;&lt;AudioLatency3&gt;0&lt;/AudioLatency3&gt;&lt;PlayPreference&gt;0&lt;/PlayPreference&gt;&lt;MaxQuality&gt;1&lt;/MaxQuality&gt;&lt;DistributedAudioExclusionList&gt;&lt;/DistributedAudioExclusionList&gt;&lt;room_queue_settings/&gt;&lt;/control4_digital_audio&gt;</state>
+                                                <c4i>control4_digitalaudio.c4i</c4i>
+                                            </item>
+                                            <item>
+                                                <id>18</id>
+                                                <name>Manage Music</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-20T02:40:32Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>AddMusic.c4z</config_data_file>
+                                                    <large_image>c4z:AddMusic/icons/device_lg.png</large_image>
+                                                    <small_image>c4z:AddMusic/icons/device_sm.png</small_image>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Driver Version&lt;/name&gt;&lt;value&gt;78&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{"AuthSettings":{},"LastRefreshNavTime":1653531390,"Search":{},"VERSION":"78"}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>AddMusic.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>19</id>
+                                                        <name>Manage Music</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-20T02:40:32Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>media_service.c4i</config_data_file>
+                                                            <large_image>c4z:AddMusic/icons/device_lg.png</large_image>
+                                                            <small_image>c4z:AddMusic/icons/device_sm.png</small_image>
+                                                        </itemdata>
+                                                        <state></state>
+                                                        <c4i>media_service.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>20</id>
+                                                <name>TuneIn</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-20T02:40:32Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>TuneIn.c4z</config_data_file>
+                                                    <large_image>c4z:TuneIn/composer/ico_32_tunein.gif</large_image>
+                                                    <small_image>c4z:TuneIn/composer/ico_16_tunein.gif</small_image>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Allow Browse Settings&lt;/name&gt;&lt;value&gt;True&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Disabled&lt;/name&gt;&lt;value&gt;False&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Fade-in&lt;/name&gt;&lt;value&gt;True&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Now Playing History Length&lt;/name&gt;&lt;value&gt;25&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Password&lt;/name&gt;&lt;value/&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Search History Length&lt;/name&gt;&lt;value&gt;200&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Status&lt;/name&gt;&lt;value&gt;Error querying account status: Error 28: Timeout was reached&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Supported Controller&lt;/name&gt;&lt;value&gt;True&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;TuneIn Account Group&lt;/name&gt;&lt;value&gt;0&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Username&lt;/name&gt;&lt;value/&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>TuneIn.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>21</id>
+                                                        <name>TuneIn</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-20T02:40:32Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>media_service.c4i</config_data_file>
+                                                            <large_image>c4z:TuneIn/composer/ico_32_tunein.gif</large_image>
+                                                            <small_image>c4z:TuneIn/composer/ico_16_tunein.gif</small_image>
+                                                        </itemdata>
+                                                        <state></state>
+                                                        <c4i>media_service.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>22</id>
+                                                <name>My Music</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-20T02:40:33Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>MyMusic.c4z</config_data_file>
+                                                    <large_image>c4z:MyMusic/composer/ico_32_mymusic.gif</large_image>
+                                                    <small_image>c4z:MyMusic/composer/ico_16_mymusic.gif</small_image>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Debug Level&lt;/name&gt;&lt;value&gt;2 - Warning&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>MyMusic.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>23</id>
+                                                        <name>My Music</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-20T02:40:33Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>media_service.c4i</config_data_file>
+                                                            <large_image>c4z:MyMusic/composer/ico_32_mymusic.gif</large_image>
+                                                            <small_image>c4z:MyMusic/composer/ico_16_mymusic.gif</small_image>
+                                                        </itemdata>
+                                                        <state></state>
+                                                        <c4i>media_service.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>24</id>
+                                                <name>My Movies</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-20T02:40:33Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>MyMovies.c4z</config_data_file>
+                                                    <large_image>c4z:MyMovies/composer/ico_32_mymovies.gif</large_image>
+                                                    <small_image>c4z:MyMovies/composer/ico_16_mymovies.gif</small_image>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Debug Level&lt;/name&gt;&lt;value&gt;2 - Warning&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>MyMovies.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>25</id>
+                                                        <name>My Movies</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-20T02:40:33Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>media_service.c4i</config_data_file>
+                                                            <large_image>c4z:MyMovies/composer/ico_32_mymovies.gif</large_image>
+                                                            <small_image>c4z:MyMovies/composer/ico_16_mymovies.gif</small_image>
+                                                        </itemdata>
+                                                        <state></state>
+                                                        <c4i>media_service.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>26</id>
+                                                <name>Stations</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-20T02:40:34Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>Stations.c4z</config_data_file>
+                                                    <large_image>c4z:Stations/composer/ico_32_stations.gif</large_image>
+                                                    <small_image>c4z:Stations/composer/ico_16_stations.gif</small_image>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Debug Level&lt;/name&gt;&lt;value&gt;2 - Warning&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>Stations.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>27</id>
+                                                        <name>Stations</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-20T02:40:34Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>media_service.c4i</config_data_file>
+                                                            <large_image>c4z:Stations/composer/ico_32_stations.gif</large_image>
+                                                            <small_image>c4z:Stations/composer/ico_16_stations.gif</small_image>
+                                                        </itemdata>
+                                                        <state></state>
+                                                        <c4i>media_service.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>28</id>
+                                                <name>Channels</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-20T02:40:34Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>Channels.c4z</config_data_file>
+                                                    <large_image>c4z:Channels/composer/ico_32_channels.gif</large_image>
+                                                    <small_image>c4z:Channels/composer/ico_16_channels.gif</small_image>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Channel Select goes Home&lt;/name&gt;&lt;value&gt;Yes&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Level&lt;/name&gt;&lt;value&gt;2 - Warning&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>Channels.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>29</id>
+                                                        <name>Channels</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-20T02:40:34Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>media_service.c4i</config_data_file>
+                                                            <large_image>c4z:Channels/composer/ico_32_channels.gif</large_image>
+                                                            <small_image>c4z:Channels/composer/ico_16_channels.gif</small_image>
+                                                        </itemdata>
+                                                        <state></state>
+                                                        <c4i>media_service.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>30</id>
+                                                <name>T3 10" Tabletop Touch Screen</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-20T02:40:58Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>uidevice_glassedge10p.c4i</config_data_file>
+                                                    <large_image>devices_lg/control4_touchpad_32.gif</large_image>
+                                                    <small_image>devices_sm/control4_touchpad_16.gif</small_image>
+                                                </itemdata>
+                                                <state>&lt;UIDeviceGlassedge&gt;&lt;UIDeviceState&gt;&lt;UIDevice&gt;&lt;backlight_brightness&gt;90&lt;/backlight_brightness&gt;&lt;adaptive_brightness&gt;True&lt;/adaptive_brightness&gt;&lt;NAV_STATE/&gt;&lt;cameraEnabled&gt;True&lt;/cameraEnabled&gt;&lt;proximity_sensor_enabled&gt;True&lt;/proximity_sensor_enabled&gt;&lt;default_ui_user/&gt;&lt;navigator_room_favorites&gt;'{"component_type":"navigator","component_id":"room.favorites","properties":[{"property_key":"favorites","current_value":"","property_data_type":"string"}]}'&lt;/navigator_room_favorites&gt;&lt;/UIDevice&gt;&lt;/UIDeviceState&gt;&lt;IntercomState&gt;&lt;IntercomDevice/&gt;&lt;/IntercomState&gt;&lt;/UIDeviceGlassedge&gt;</state>
+                                                <c4i>uidevice_glassedge10p.c4i</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>31</id>
+                                                        <name>T3 10" Tabletop Touch Screen</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-20T02:40:58Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>uidevice.c4i</config_data_file>
+                                                            <large_image>devices_lg/control4_touchpad_32.gif</large_image>
+                                                            <small_image>devices_sm/control4_touchpad_16.gif</small_image>
+                                                        </itemdata>
+                                                        <state>&lt;uidevice_save&gt;&lt;has_virtual_buttons&gt;False&lt;/has_virtual_buttons&gt;&lt;virtual_button_count&gt;0&lt;/virtual_button_count&gt;&lt;virtual_buttons_save&gt;&lt;buttons/&gt;&lt;/virtual_buttons_save&gt;&lt;all_bookmarks&gt;&lt;bookmarks/&gt;&lt;/all_bookmarks&gt;&lt;home_layout_mode&gt;1&lt;/home_layout_mode&gt;&lt;current_wallpaper/&gt;&lt;adaptive_brightness&gt;True&lt;/adaptive_brightness&gt;&lt;screensaver_mode/&gt;&lt;screensaver_starttime/&gt;&lt;return_home_starttime/&gt;&lt;navigator_room_favorites&gt;'{"component_type":"navigator","component_id":"room.favorites","properties":[{"property_key":"favorites","current_value":"","property_data_type":"string"}]}'&lt;/navigator_room_favorites&gt;&lt;/uidevice_save&gt;</state>
+                                                        <c4i>uidevice.c4i</c4i>
+                                                    </item>
+                                                    <item>
+                                                        <id>32</id>
+                                                        <name>Intercom</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-20T02:40:59Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>intercomproxy.c4i</config_data_file>
+                                                            <large_image>devices_lg/control4_touchpad_32.gif</large_image>
+                                                            <small_image>devices_sm/control4_touchpad_16.gif</small_image>
+                                                        </itemdata>
+                                                        <state>&lt;state&gt;&lt;excludeFromNav&gt;False&lt;/excludeFromNav&gt;&lt;dndSetting&gt;False&lt;/dndSetting&gt;&lt;autoAnswer&gt;False&lt;/autoAnswer&gt;&lt;sendVideo&gt;True&lt;/sendVideo&gt;&lt;currentState&gt;0&lt;/currentState&gt;&lt;monitorMode&gt;False&lt;/monitorMode&gt;&lt;echoCalibration&gt;False&lt;/echoCalibration&gt;&lt;disableEchoCancellation&gt;False&lt;/disableEchoCancellation&gt;&lt;ringerVol&gt;50&lt;/ringerVol&gt;&lt;speakerVol&gt;50&lt;/speakerVol&gt;&lt;microphoneGain&gt;50&lt;/microphoneGain&gt;&lt;useAltCamera&gt;False&lt;/useAltCamera&gt;&lt;altCameraName/&gt;&lt;altCameraDevId&gt;0&lt;/altCameraDevId&gt;&lt;altCameraProxyId&gt;0&lt;/altCameraProxyId&gt;&lt;cameraEnabled&gt;False&lt;/cameraEnabled&gt;&lt;playDoorChime&gt;True&lt;/playDoorChime&gt;&lt;highDefinition&gt;False&lt;/highDefinition&gt;&lt;dialPadUI&gt;False&lt;/dialPadUI&gt;&lt;manualAnswerTimeout&gt;0&lt;/manualAnswerTimeout&gt;&lt;hardwareVersion&gt;2&lt;/hardwareVersion&gt;&lt;custom_buttons&gt;&lt;custom_button&gt;&lt;buttonId&gt;1&lt;/buttonId&gt;&lt;useCustomButton&gt;False&lt;/useCustomButton&gt;&lt;customButtonLabel&gt;Button One&lt;/customButtonLabel&gt;&lt;/custom_button&gt;&lt;custom_button&gt;&lt;buttonId&gt;2&lt;/buttonId&gt;&lt;useCustomButton&gt;False&lt;/useCustomButton&gt;&lt;customButtonLabel&gt;Button Two&lt;/customButtonLabel&gt;&lt;/custom_button&gt;&lt;/custom_buttons&gt;&lt;/state&gt;</state>
+                                                        <c4i>intercomproxy.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>33</id>
+                                                <name>Remote Hub</name>
+                                                <type>7</type>
+                                                <created_datetime>2022-05-20T02:41:02Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>control4_remote_hub.c4z</config_data_file>
+                                                    <large_image>c4z:control4_remote_hub/device_lg.png</large_image>
+                                                    <small_image>c4z:control4_remote_hub/device_sm.png</small_image>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Add Remote&lt;/name&gt;&lt;value&gt;Unlocked&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>control4_remote_hub.c4z</c4i>
+                                            </item>
+                                            <item>
+                                                <id>36</id>
+                                                <name>Bus BLE Ethernet Gateway V2</name>
+                                                <type>7</type>
+                                                <created_datetime>2022-05-20T03:05:04Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>inSona_BLE_GATEWAY_V2.c4z</config_data_file>
+                                                    <small_image>devices_sm\C4.gif</small_image>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Active Status&lt;/name&gt;&lt;value&gt;Actived&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;BindList&lt;/name&gt;&lt;value/&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Connected Status&lt;/name&gt;&lt;value&gt;ONLINE&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;true&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Driver Version&lt;/name&gt;&lt;value&gt;1.03&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;License&lt;/name&gt;&lt;value&gt;A6KI3-QMOQW-JFYMS-GVL1I-BFTOY&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;SceneData&lt;/name&gt;&lt;value/&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;SendTimer&lt;/name&gt;&lt;value&gt;50&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>inSona_BLE_GATEWAY_V2.c4z</c4i>
+                                            </item>
+                                            <item>
+                                                <id>49</id>
+                                                <name>inSona_BLE_CCT_Light</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-20T05:01:41Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>inSona_BLE_CCT.c4z</config_data_file>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Addr&lt;/name&gt;&lt;value&gt;ECC57F104A7F00&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;CCT Max&lt;/name&gt;&lt;value&gt;6500&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;CCT Min&lt;/name&gt;&lt;value&gt;2700&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate&lt;/name&gt;&lt;value&gt;Cannot be changed&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate Max&lt;/name&gt;&lt;value&gt;3600000&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate Min&lt;/name&gt;&lt;value&gt;0&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Space&lt;/name&gt;&lt;value&gt;XY&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Duration Minutes&lt;/name&gt;&lt;value&gt;15&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Level&lt;/name&gt;&lt;value&gt;Trace&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Dimmable&lt;/name&gt;&lt;value&gt;Dimmer&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Driver Specific Test Presets&lt;/name&gt;&lt;value&gt;False&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Mac Addr&lt;/name&gt;&lt;value&gt;1&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Supports CCT&lt;/name&gt;&lt;value&gt;True&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Supports Color&lt;/name&gt;&lt;value&gt;False&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <state_values>
+                                                    <value name="OnColor">{"X":"0.313525","Y":"0.323627","mode":1}</value>
+                                                    <value name="OffColor">{"X":"0.313525","Y":"0.323627","mode":1}</value>
+                                                </state_values>
+                                                <c4i>inSona_BLE_CCT.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>50</id>
+                                                        <name>蓝牙双色温</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-20T05:01:41Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>light_v2.c4i</config_data_file>
+                                                            <large_image>devices_lg/dimmer.gif</large_image>
+                                                            <small_image>devices_sm/dimmer.gif</small_image>
+                                                        </itemdata>
+                                                        <state>&lt;State&gt;&lt;MIN_ON_LEVEL&gt;1&lt;/MIN_ON_LEVEL&gt;&lt;MAX_ON_LEVEL&gt;100&lt;/MAX_ON_LEVEL&gt;&lt;COLD_START_LEVEL&gt;0&lt;/COLD_START_LEVEL&gt;&lt;COLD_START_TIME&gt;0&lt;/COLD_START_TIME&gt;&lt;NUMBER_BUTTONS&gt;3&lt;/NUMBER_BUTTONS&gt;&lt;BUTTON_LIST_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Top (Ramp Up)&lt;/NAME&gt;&lt;BUTTON_ID&gt;0&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Bottom (Ramp Down)&lt;/NAME&gt;&lt;BUTTON_ID&gt;1&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;000000&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;0000ff&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Toggle&lt;/NAME&gt;&lt;BUTTON_ID&gt;2&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;/BUTTON_LIST_INFO&gt;&lt;SceneMap/&gt;&lt;/State&gt;</state>
+                                                        <state_values>
+                                                            <value name="c4type::Light Level::status">0</value>
+                                                            <value name="c4type::Light Level::lastUpdated">-1306257388</value>
+                                                            <value name="c4type::Light Level::level">0</value>
+                                                            <value name="c4type::Light Level::levelTargetVariableEnabled">False</value>
+                                                            <value name="c4type::Light Level::levelTarget">0</value>
+                                                            <value name="c4type::Light Level::levelPrevious">20</value>
+                                                            <value name="c4type::Light Level::min">0</value>
+                                                            <value name="c4type::Light Level::max">100</value>
+                                                            <value name="c4type::Light Level::resolution">1</value>
+                                                            <value name="c4type::Light Level::resolutionStart">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMax">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMax">0</value>
+                                                            <value name="c4type::Light Level::presetsEnabled">True</value>
+                                                            <value name="c4type::Light Level::levelStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::levelToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::presetNextID">1000</value>
+                                                            <value name="c4type::Light Color::status">0</value>
+                                                            <value name="c4type::Light Color::lastUpdated">-1219076131</value>
+                                                            <value name="c4type::Light Color::colorVariableEnabled">False</value>
+                                                            <value name="c4type::Light Color::colorMode">1</value>
+                                                            <value name="c4type::Light Color::colorX">0.313525</value>
+                                                            <value name="c4type::Light Color::colorY">0.323627</value>
+                                                            <value name="c4type::Light Color::colorTargetMode">1</value>
+                                                            <value name="c4type::Light Color::colorTargetX">0.313525</value>
+                                                            <value name="c4type::Light Color::colorTargetY">0.323627</value>
+                                                            <value name="c4type::Light Color::colorPreviousMode">1</value>
+                                                            <value name="c4type::Light Color::colorPreviousX">0.442732</value>
+                                                            <value name="c4type::Light Color::colorPreviousY">0.40598</value>
+                                                            <value name="c4type::Light Color::rateMin">0</value>
+                                                            <value name="c4type::Light Color::rateMax">0</value>
+                                                            <value name="c4type::Light Color::presetsEnabled">true</value>
+                                                            <value name="c4type::Light Color::colorStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::colorToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::presetNextID">1000</value>
+                                                            <value name="c4type::Light Level::preset::Light Levelpresets">{"Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":2,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":750.0},"On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":1,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":250.0},"Slow Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":4,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":5000.0},"Slow On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":3,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":5000.0}}</value>
+                                                            <value name="c4type::Light Color::preset::Light Colorpresets">{"Dim Color":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"colorMode":1,"colorX":0.31352494931153801,"colorY":0.32362695398077101,"id":2,"inactiveColor":"000000","rate":750.0},"On Color":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"colorMode":1,"colorX":0.31352494931153801,"colorY":0.32362695398077101,"id":1,"inactiveColor":"000000","rate":250.0}}</value>
+                                                        </state_values>
+                                                        <c4i>light_v2.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>51</id>
+                                                <name>web event</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-20T07:21:26Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>web_event.c4z</config_data_file>
+                                                    <large_image>devices_lg/C4.gif</large_image>
+                                                    <small_image>devices_sm/C4.gif</small_image>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Code&lt;/name&gt;&lt;value&gt;tfb/JiK1sUMQIvhY&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug&lt;/name&gt;&lt;value&gt;true&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;MAC&lt;/name&gt;&lt;value&gt;000FFF1E1B64&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>web_event.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>52</id>
+                                                        <name>webevent</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-20T07:21:27Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>tv.c4i</config_data_file>
+                                                            <large_image>devices_lg/tv.gif</large_image>
+                                                            <small_image>devices_sm/tv.gif</small_image>
+                                                        </itemdata>
+                                                        <state></state>
+                                                        <c4i>tv.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>53</id>
+                                                <name>inSona Keypad Switch S4</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-21T02:14:11Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>inSona_keypad_Switch_S4.c4z</config_data_file>
+                                                    <large_image>devices_lg/dimmer.gif</large_image>
+                                                    <small_image>devices_sm/dimmer.gif</small_image>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;BackLight Brightness&lt;/name&gt;&lt;value&gt;40&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;BackLight Colour&lt;/name&gt;&lt;value&gt;255,255,0&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;CurrentVersion&lt;/name&gt;&lt;value&gt;9235&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;false&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Driver Version&lt;/name&gt;&lt;value&gt;1.10&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Firmware Update&lt;/name&gt;&lt;value&gt;Firmware is updated.&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Firmware Version&lt;/name&gt;&lt;value&gt;2.4.1.3&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Hardware Version&lt;/name&gt;&lt;value&gt;2.7&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Light 1 Default Status&lt;/name&gt;&lt;value&gt;LIGHT OFF&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Light 1 Status&lt;/name&gt;&lt;value&gt;LIGHT OFF&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Light 2 Default Status&lt;/name&gt;&lt;value&gt;LIGHT OFF&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Light 2 Status&lt;/name&gt;&lt;value&gt;LIGHT OFF&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Log Level&lt;/name&gt;&lt;value&gt;1 - Warning&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Refresh Time&lt;/name&gt;&lt;value&gt;2022-05-21 05:21:23 PM&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Status LED Brightness&lt;/name&gt;&lt;value&gt;40&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Zigbee Online Status&lt;/name&gt;&lt;value&gt;false&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;bound&lt;/name&gt;&lt;value&gt;{}&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;keypad&lt;/name&gt;&lt;value&gt;[{"BUTTON_BEHAVIOR":1,"LED_BEHAVIOR":2,"LOCK_COLORS":true,"Name":"Button 1","OFF_COLOR":"000000","ON_COLOR":"0000ff"},{"BUTTON_BEHAVIOR":4,"LED_BEHAVIOR":3,"LOCK_COLORS":true,"Name":"Button 2","OFF_COLOR":"000000","ON_COLOR":"0000ff"},{"BUTTON_BEHAVIOR":1,"LED_BEHAVIOR":2,"LOCK_COLORS":true,"Name":"Invalid/无效","OFF_COLOR":"000000","ON_COLOR":"0000ff"},{"BUTTON_BEHAVIOR":4,"LED_BEHAVIOR":3,"LOCK_COLORS":true,"Name":"Invalid/无效","OFF_COLOR":"000000","ON_COLOR":"0000ff"},{"BUTTON_BEHAVIOR":1,"LED_BEHAVIOR":2,"LOCK_COLORS":true,"Name":"Button 3","OFF_COLOR":"000000","ON_COLOR":"0000ff"},{"BUTTON_BEHAVIOR":4,"LED_BEHAVIOR":3,"LOCK_COLORS":true,"Name":"Button 4","OFF_COLOR":"000000","ON_COLOR":"0000ff"}]&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>inSona_keypad_Switch_S4.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>54</id>
+                                                        <name>inSona Keypad Switch S4</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-21T02:14:11Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>keypad_proxy.c4i</config_data_file>
+                                                            <large_image>devices_lg/ThreeButtonKeypad.GIF</large_image>
+                                                            <small_image>devices_sm/ThreeButtonKeypad.GIF</small_image>
+                                                        </itemdata>
+                                                        <state>&lt;State&gt;&lt;FINISH&gt;0&lt;/FINISH&gt;&lt;ENGRAVING_ALIGNMENT&gt;0&lt;/ENGRAVING_ALIGNMENT&gt;&lt;TEXT_SIZE&gt;0&lt;/TEXT_SIZE&gt;&lt;UP_DOWN_BEHAVIOR&gt;0&lt;/UP_DOWN_BEHAVIOR&gt;&lt;BUTTON_LIST_INFO&gt;&lt;KEYPAD_BUTTON_INFO&gt;&lt;BUTTON_ID&gt;0&lt;/BUTTON_ID&gt;&lt;NAME&gt;Button 1&lt;/NAME&gt;&lt;ENGRAVING/&gt;&lt;LED_BEHAVIOR&gt;2&lt;/LED_BEHAVIOR&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;CURRENT_COLOR&gt;000000&lt;/CURRENT_COLOR&gt;&lt;BUTTON_BEHAVIOR&gt;1&lt;/BUTTON_BEHAVIOR&gt;&lt;SLOTS&gt;3&lt;/SLOTS&gt;&lt;BINDING&gt;False&lt;/BINDING&gt;&lt;LOCK_COLORS&gt;True&lt;/LOCK_COLORS&gt;&lt;/KEYPAD_BUTTON_INFO&gt;&lt;KEYPAD_BUTTON_INFO&gt;&lt;BUTTON_ID&gt;3&lt;/BUTTON_ID&gt;&lt;NAME&gt;Button 2&lt;/NAME&gt;&lt;ENGRAVING/&gt;&lt;LED_BEHAVIOR&gt;3&lt;/LED_BEHAVIOR&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;CURRENT_COLOR&gt;000000&lt;/CURRENT_COLOR&gt;&lt;BUTTON_BEHAVIOR&gt;4&lt;/BUTTON_BEHAVIOR&gt;&lt;SLOTS&gt;3&lt;/SLOTS&gt;&lt;BINDING&gt;False&lt;/BINDING&gt;&lt;LOCK_COLORS&gt;True&lt;/LOCK_COLORS&gt;&lt;/KEYPAD_BUTTON_INFO&gt;&lt;KEYPAD_BUTTON_INFO&gt;&lt;BUTTON_ID&gt;12&lt;/BUTTON_ID&gt;&lt;NAME&gt;Button 3&lt;/NAME&gt;&lt;ENGRAVING/&gt;&lt;LED_BEHAVIOR&gt;2&lt;/LED_BEHAVIOR&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;CURRENT_COLOR&gt;000000&lt;/CURRENT_COLOR&gt;&lt;BUTTON_BEHAVIOR&gt;1&lt;/BUTTON_BEHAVIOR&gt;&lt;SLOTS&gt;3&lt;/SLOTS&gt;&lt;BINDING&gt;False&lt;/BINDING&gt;&lt;LOCK_COLORS&gt;True&lt;/LOCK_COLORS&gt;&lt;/KEYPAD_BUTTON_INFO&gt;&lt;KEYPAD_BUTTON_INFO&gt;&lt;BUTTON_ID&gt;15&lt;/BUTTON_ID&gt;&lt;NAME&gt;Button 4&lt;/NAME&gt;&lt;ENGRAVING/&gt;&lt;LED_BEHAVIOR&gt;3&lt;/LED_BEHAVIOR&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;CURRENT_COLOR&gt;000000&lt;/CURRENT_COLOR&gt;&lt;BUTTON_BEHAVIOR&gt;4&lt;/BUTTON_BEHAVIOR&gt;&lt;SLOTS&gt;3&lt;/SLOTS&gt;&lt;BINDING&gt;False&lt;/BINDING&gt;&lt;LOCK_COLORS&gt;True&lt;/LOCK_COLORS&gt;&lt;/KEYPAD_BUTTON_INFO&gt;&lt;/BUTTON_LIST_INFO&gt;&lt;BUTTON_BEHAVIORS&gt;&lt;BTN_BEHAVIOR&gt;&lt;BUTTON_ID&gt;0&lt;/BUTTON_ID&gt;&lt;NAME&gt;Keypad&lt;/NAME&gt;&lt;/BTN_BEHAVIOR&gt;&lt;BTN_BEHAVIOR&gt;&lt;BUTTON_ID&gt;1&lt;/BUTTON_ID&gt;&lt;NAME&gt;Toggle Load 1&lt;/NAME&gt;&lt;/BTN_BEHAVIOR&gt;&lt;BTN_BEHAVIOR&gt;&lt;BUTTON_ID&gt;2&lt;/BUTTON_ID&gt;&lt;NAME&gt;Load 1 ON&lt;/NAME&gt;&lt;/BTN_BEHAVIOR&gt;&lt;BTN_BEHAVIOR&gt;&lt;BUTTON_ID&gt;3&lt;/BUTTON_ID&gt;&lt;NAME&gt;Load 1 OFF&lt;/NAME&gt;&lt;/BTN_BEHAVIOR&gt;&lt;BTN_BEHAVIOR&gt;&lt;BUTTON_ID&gt;4&lt;/BUTTON_ID&gt;&lt;NAME&gt;Toggle Load 2&lt;/NAME&gt;&lt;/BTN_BEHAVIOR&gt;&lt;BTN_BEHAVIOR&gt;&lt;BUTTON_ID&gt;5&lt;/BUTTON_ID&gt;&lt;NAME&gt;Load 2 ON&lt;/NAME&gt;&lt;/BTN_BEHAVIOR&gt;&lt;BTN_BEHAVIOR&gt;&lt;BUTTON_ID&gt;6&lt;/BUTTON_ID&gt;&lt;NAME&gt;Load 2 OFF&lt;/NAME&gt;&lt;/BTN_BEHAVIOR&gt;&lt;/BUTTON_BEHAVIORS&gt;&lt;LED_BEHAVIORS&gt;&lt;LED_BEHAVIOR&gt;&lt;BUTTON_ID&gt;0&lt;/BUTTON_ID&gt;&lt;NAME&gt;Follow Connection&lt;/NAME&gt;&lt;/LED_BEHAVIOR&gt;&lt;LED_BEHAVIOR&gt;&lt;BUTTON_ID&gt;1&lt;/BUTTON_ID&gt;&lt;NAME&gt;Programmed&lt;/NAME&gt;&lt;/LED_BEHAVIOR&gt;&lt;LED_BEHAVIOR&gt;&lt;BUTTON_ID&gt;2&lt;/BUTTON_ID&gt;&lt;NAME&gt;Follow Load 1&lt;/NAME&gt;&lt;/LED_BEHAVIOR&gt;&lt;LED_BEHAVIOR&gt;&lt;BUTTON_ID&gt;3&lt;/BUTTON_ID&gt;&lt;NAME&gt;Follow Load 2&lt;/NAME&gt;&lt;/LED_BEHAVIOR&gt;&lt;LED_BEHAVIOR&gt;&lt;BUTTON_ID&gt;4&lt;/BUTTON_ID&gt;&lt;NAME&gt;Push/Release&lt;/NAME&gt;&lt;/LED_BEHAVIOR&gt;&lt;/LED_BEHAVIORS&gt;&lt;/State&gt;</state>
+                                                        <c4i>keypad_proxy.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>55</id>
+                                                <name>inSona_NonDimmable_Light</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-21T02:14:45Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>inSona_NonDimmable_Light.c4z</config_data_file>
+                                                    <large_image>devices_lg/dimmer.gif</large_image>
+                                                    <small_image>devices_sm/dimmer.gif</small_image>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;false&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Driver Version&lt;/name&gt;&lt;value&gt;1.0.8&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Light Level&lt;/name&gt;&lt;value&gt;0&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;SceneData&lt;/name&gt;&lt;value/&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>inSona_NonDimmable_Light.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>56</id>
+                                                        <name>inSona Non-Dimmable Light</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-21T02:14:45Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>light_v2.c4i</config_data_file>
+                                                            <large_image>devices_lg/dimmer.gif</large_image>
+                                                            <small_image>devices_sm/dimmer.gif</small_image>
+                                                        </itemdata>
+                                                        <state>&lt;State&gt;&lt;MIN_ON_LEVEL&gt;1&lt;/MIN_ON_LEVEL&gt;&lt;MAX_ON_LEVEL&gt;100&lt;/MAX_ON_LEVEL&gt;&lt;COLD_START_LEVEL&gt;0&lt;/COLD_START_LEVEL&gt;&lt;COLD_START_TIME&gt;0&lt;/COLD_START_TIME&gt;&lt;NUMBER_BUTTONS&gt;3&lt;/NUMBER_BUTTONS&gt;&lt;BUTTON_LIST_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Top (Ramp Up)&lt;/NAME&gt;&lt;BUTTON_ID&gt;0&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Bottom (Ramp Down)&lt;/NAME&gt;&lt;BUTTON_ID&gt;1&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;000000&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;0000ff&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Toggle&lt;/NAME&gt;&lt;BUTTON_ID&gt;2&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;/BUTTON_LIST_INFO&gt;&lt;SceneMap/&gt;&lt;/State&gt;</state>
+                                                        <state_values>
+                                                            <value name="c4type::Light Level::status">0</value>
+                                                            <value name="c4type::Light Level::lastUpdated">-1252511756</value>
+                                                            <value name="c4type::Light Level::level">0</value>
+                                                            <value name="c4type::Light Level::levelTargetVariableEnabled">False</value>
+                                                            <value name="c4type::Light Level::levelTarget">0</value>
+                                                            <value name="c4type::Light Level::levelPrevious">100</value>
+                                                            <value name="c4type::Light Level::min">0</value>
+                                                            <value name="c4type::Light Level::max">100</value>
+                                                            <value name="c4type::Light Level::resolution">1</value>
+                                                            <value name="c4type::Light Level::resolutionStart">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMax">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMax">0</value>
+                                                            <value name="c4type::Light Level::presetsEnabled">True</value>
+                                                            <value name="c4type::Light Level::levelStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::levelToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::presetNextID">1000</value>
+                                                            <value name="c4type::Light Color::status">0</value>
+                                                            <value name="c4type::Light Color::lastUpdated">-1219076131</value>
+                                                            <value name="c4type::Light Color::colorVariableEnabled">False</value>
+                                                            <value name="c4type::Light Color::colorMode">0</value>
+                                                            <value name="c4type::Light Color::colorX">0.3127</value>
+                                                            <value name="c4type::Light Color::colorY">0.329</value>
+                                                            <value name="c4type::Light Color::colorTargetMode">0</value>
+                                                            <value name="c4type::Light Color::colorTargetX">0.3127</value>
+                                                            <value name="c4type::Light Color::colorTargetY">0.329</value>
+                                                            <value name="c4type::Light Color::colorPreviousMode">0</value>
+                                                            <value name="c4type::Light Color::colorPreviousX">0.3127</value>
+                                                            <value name="c4type::Light Color::colorPreviousY">0.329</value>
+                                                            <value name="c4type::Light Color::rateMin">0</value>
+                                                            <value name="c4type::Light Color::rateMax">0</value>
+                                                            <value name="c4type::Light Color::presetsEnabled">False</value>
+                                                            <value name="c4type::Light Color::colorStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::colorToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::presetNextID">1000</value>
+                                                            <value name="c4type::Light Level::preset::Light Levelpresets">{"Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":2,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":750.0},"On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":1,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":250.0},"Slow Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":4,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":5000.0},"Slow On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":3,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":5000.0}}</value>
+                                                        </state_values>
+                                                        <c4i>light_v2.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>57</id>
+                                                <name>inSona_NonDimmable_Light</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-21T02:14:48Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>inSona_NonDimmable_Light.c4z</config_data_file>
+                                                    <large_image>devices_lg/dimmer.gif</large_image>
+                                                    <small_image>devices_sm/dimmer.gif</small_image>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;false&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Driver Version&lt;/name&gt;&lt;value&gt;1.0.8&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Light Level&lt;/name&gt;&lt;value&gt;0&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;SceneData&lt;/name&gt;&lt;value/&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>inSona_NonDimmable_Light.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>58</id>
+                                                        <name>inSona Non-Dimmable Light 2</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-21T02:14:48Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>light_v2.c4i</config_data_file>
+                                                            <large_image>devices_lg/dimmer.gif</large_image>
+                                                            <small_image>devices_sm/dimmer.gif</small_image>
+                                                        </itemdata>
+                                                        <state>&lt;State&gt;&lt;MIN_ON_LEVEL&gt;1&lt;/MIN_ON_LEVEL&gt;&lt;MAX_ON_LEVEL&gt;100&lt;/MAX_ON_LEVEL&gt;&lt;COLD_START_LEVEL&gt;0&lt;/COLD_START_LEVEL&gt;&lt;COLD_START_TIME&gt;0&lt;/COLD_START_TIME&gt;&lt;NUMBER_BUTTONS&gt;3&lt;/NUMBER_BUTTONS&gt;&lt;BUTTON_LIST_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Top (Ramp Up)&lt;/NAME&gt;&lt;BUTTON_ID&gt;0&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Bottom (Ramp Down)&lt;/NAME&gt;&lt;BUTTON_ID&gt;1&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;000000&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;0000ff&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Toggle&lt;/NAME&gt;&lt;BUTTON_ID&gt;2&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;/BUTTON_LIST_INFO&gt;&lt;SceneMap/&gt;&lt;/State&gt;</state>
+                                                        <state_values>
+                                                            <value name="c4type::Light Level::status">0</value>
+                                                            <value name="c4type::Light Level::lastUpdated">-1252511756</value>
+                                                            <value name="c4type::Light Level::level">0</value>
+                                                            <value name="c4type::Light Level::levelTargetVariableEnabled">False</value>
+                                                            <value name="c4type::Light Level::levelTarget">0</value>
+                                                            <value name="c4type::Light Level::levelPrevious">100</value>
+                                                            <value name="c4type::Light Level::min">0</value>
+                                                            <value name="c4type::Light Level::max">100</value>
+                                                            <value name="c4type::Light Level::resolution">1</value>
+                                                            <value name="c4type::Light Level::resolutionStart">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMax">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMax">0</value>
+                                                            <value name="c4type::Light Level::presetsEnabled">True</value>
+                                                            <value name="c4type::Light Level::levelStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::levelToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::presetNextID">1000</value>
+                                                            <value name="c4type::Light Color::status">0</value>
+                                                            <value name="c4type::Light Color::lastUpdated">-1219076131</value>
+                                                            <value name="c4type::Light Color::colorVariableEnabled">False</value>
+                                                            <value name="c4type::Light Color::colorMode">0</value>
+                                                            <value name="c4type::Light Color::colorX">0.3127</value>
+                                                            <value name="c4type::Light Color::colorY">0.329</value>
+                                                            <value name="c4type::Light Color::colorTargetMode">0</value>
+                                                            <value name="c4type::Light Color::colorTargetX">0.3127</value>
+                                                            <value name="c4type::Light Color::colorTargetY">0.329</value>
+                                                            <value name="c4type::Light Color::colorPreviousMode">0</value>
+                                                            <value name="c4type::Light Color::colorPreviousX">0.3127</value>
+                                                            <value name="c4type::Light Color::colorPreviousY">0.329</value>
+                                                            <value name="c4type::Light Color::rateMin">0</value>
+                                                            <value name="c4type::Light Color::rateMax">0</value>
+                                                            <value name="c4type::Light Color::presetsEnabled">False</value>
+                                                            <value name="c4type::Light Color::colorStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::colorToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::presetNextID">1000</value>
+                                                            <value name="c4type::Light Level::preset::Light Levelpresets">{"Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":2,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":750.0},"On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":1,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":250.0},"Slow Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":4,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":5000.0},"Slow On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":3,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":5000.0}}</value>
+                                                        </state_values>
+                                                        <c4i>light_v2.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>59</id>
+                                                <name>inSona_BLE_CCT_Light</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-21T02:18:55Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>inSona_BLE_CCT.c4z</config_data_file>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Addr&lt;/name&gt;&lt;value&gt;1&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;CCT Max&lt;/name&gt;&lt;value&gt;4000&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;CCT Min&lt;/name&gt;&lt;value&gt;500&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate&lt;/name&gt;&lt;value&gt;Color and Brightness each have their own rate&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate Max&lt;/name&gt;&lt;value&gt;3600000&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate Min&lt;/name&gt;&lt;value&gt;0&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Space&lt;/name&gt;&lt;value&gt;XY&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Duration Minutes&lt;/name&gt;&lt;value&gt;15&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Level&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Dimmable&lt;/name&gt;&lt;value&gt;Dimmer&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Driver Specific Test Presets&lt;/name&gt;&lt;value&gt;False&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Supports CCT&lt;/name&gt;&lt;value&gt;False&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Supports Color&lt;/name&gt;&lt;value&gt;False&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>inSona_BLE_CCT.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>60</id>
+                                                        <name>蓝牙只调光</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-21T02:18:55Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>light_v2.c4i</config_data_file>
+                                                            <large_image>devices_lg/dimmer.gif</large_image>
+                                                            <small_image>devices_sm/dimmer.gif</small_image>
+                                                        </itemdata>
+                                                        <state>&lt;State&gt;&lt;MIN_ON_LEVEL&gt;1&lt;/MIN_ON_LEVEL&gt;&lt;MAX_ON_LEVEL&gt;100&lt;/MAX_ON_LEVEL&gt;&lt;COLD_START_LEVEL&gt;0&lt;/COLD_START_LEVEL&gt;&lt;COLD_START_TIME&gt;0&lt;/COLD_START_TIME&gt;&lt;NUMBER_BUTTONS&gt;3&lt;/NUMBER_BUTTONS&gt;&lt;BUTTON_LIST_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Top (Ramp Up)&lt;/NAME&gt;&lt;BUTTON_ID&gt;0&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Bottom (Ramp Down)&lt;/NAME&gt;&lt;BUTTON_ID&gt;1&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;000000&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;0000ff&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Toggle&lt;/NAME&gt;&lt;BUTTON_ID&gt;2&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;/BUTTON_LIST_INFO&gt;&lt;SceneMap/&gt;&lt;/State&gt;</state>
+                                                        <state_values>
+                                                            <value name="c4type::Light Level::status">0</value>
+                                                            <value name="c4type::Light Level::lastUpdated">-1252511756</value>
+                                                            <value name="c4type::Light Level::level">0</value>
+                                                            <value name="c4type::Light Level::levelTargetVariableEnabled">False</value>
+                                                            <value name="c4type::Light Level::levelTarget">0</value>
+                                                            <value name="c4type::Light Level::levelPrevious">89</value>
+                                                            <value name="c4type::Light Level::min">0</value>
+                                                            <value name="c4type::Light Level::max">100</value>
+                                                            <value name="c4type::Light Level::resolution">1</value>
+                                                            <value name="c4type::Light Level::resolutionStart">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMax">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMax">0</value>
+                                                            <value name="c4type::Light Level::presetsEnabled">True</value>
+                                                            <value name="c4type::Light Level::levelStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::levelToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::presetNextID">1000</value>
+                                                            <value name="c4type::Light Color::status">0</value>
+                                                            <value name="c4type::Light Color::lastUpdated">-1219076131</value>
+                                                            <value name="c4type::Light Color::colorVariableEnabled">False</value>
+                                                            <value name="c4type::Light Color::colorMode">0</value>
+                                                            <value name="c4type::Light Color::colorX">0.640074</value>
+                                                            <value name="c4type::Light Color::colorY">0.329971</value>
+                                                            <value name="c4type::Light Color::colorTargetMode">0</value>
+                                                            <value name="c4type::Light Color::colorTargetX">0.640074</value>
+                                                            <value name="c4type::Light Color::colorTargetY">0.329971</value>
+                                                            <value name="c4type::Light Color::colorPreviousMode">0</value>
+                                                            <value name="c4type::Light Color::colorPreviousX">0.3127</value>
+                                                            <value name="c4type::Light Color::colorPreviousY">0.329</value>
+                                                            <value name="c4type::Light Color::rateMin">0</value>
+                                                            <value name="c4type::Light Color::rateMax">0</value>
+                                                            <value name="c4type::Light Color::presetsEnabled">False</value>
+                                                            <value name="c4type::Light Color::colorStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::colorToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::presetNextID">1000</value>
+                                                            <value name="c4type::Light Level::preset::Light Levelpresets">{"Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":2,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":750.0},"On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":1,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":250.0},"Slow Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":4,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":5000.0},"Slow On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":3,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":5000.0}}</value>
+                                                        </state_values>
+                                                        <c4i>light_v2.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>61</id>
+                                                <name>inSona_BLE_CCT_Light</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-21T02:19:06Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>inSona_BLE_CCT.c4z</config_data_file>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Addr&lt;/name&gt;&lt;value&gt;ECC57F13A28400&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;CCT Max&lt;/name&gt;&lt;value&gt;4000&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;CCT Min&lt;/name&gt;&lt;value&gt;500&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate&lt;/name&gt;&lt;value&gt;Cannot be changed&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate Max&lt;/name&gt;&lt;value&gt;3600000&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate Min&lt;/name&gt;&lt;value&gt;0&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Space&lt;/name&gt;&lt;value&gt;XY&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Duration Minutes&lt;/name&gt;&lt;value&gt;15&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Level&lt;/name&gt;&lt;value&gt;Trace&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Dimmable&lt;/name&gt;&lt;value&gt;Switch&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Driver Specific Test Presets&lt;/name&gt;&lt;value&gt;False&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Supports CCT&lt;/name&gt;&lt;value&gt;False&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Supports Color&lt;/name&gt;&lt;value&gt;False&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>inSona_BLE_CCT.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>62</id>
+                                                        <name>蓝牙继电器</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-21T02:19:06Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>light_v2.c4i</config_data_file>
+                                                            <large_image>devices_lg/dimmer.gif</large_image>
+                                                            <small_image>devices_sm/dimmer.gif</small_image>
+                                                        </itemdata>
+                                                        <state>&lt;State&gt;&lt;MIN_ON_LEVEL&gt;1&lt;/MIN_ON_LEVEL&gt;&lt;MAX_ON_LEVEL&gt;100&lt;/MAX_ON_LEVEL&gt;&lt;COLD_START_LEVEL&gt;0&lt;/COLD_START_LEVEL&gt;&lt;COLD_START_TIME&gt;0&lt;/COLD_START_TIME&gt;&lt;NUMBER_BUTTONS&gt;3&lt;/NUMBER_BUTTONS&gt;&lt;BUTTON_LIST_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Top (Ramp Up)&lt;/NAME&gt;&lt;BUTTON_ID&gt;0&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Bottom (Ramp Down)&lt;/NAME&gt;&lt;BUTTON_ID&gt;1&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;000000&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;0000ff&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Toggle&lt;/NAME&gt;&lt;BUTTON_ID&gt;2&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;/BUTTON_LIST_INFO&gt;&lt;SceneMap/&gt;&lt;/State&gt;</state>
+                                                        <state_values>
+                                                            <value name="c4type::Light Level::status">0</value>
+                                                            <value name="c4type::Light Level::lastUpdated">-1252511756</value>
+                                                            <value name="c4type::Light Level::level">100</value>
+                                                            <value name="c4type::Light Level::levelTargetVariableEnabled">False</value>
+                                                            <value name="c4type::Light Level::levelTarget">100</value>
+                                                            <value name="c4type::Light Level::levelPrevious">0</value>
+                                                            <value name="c4type::Light Level::min">0</value>
+                                                            <value name="c4type::Light Level::max">100</value>
+                                                            <value name="c4type::Light Level::resolution">1</value>
+                                                            <value name="c4type::Light Level::resolutionStart">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMax">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMax">0</value>
+                                                            <value name="c4type::Light Level::presetsEnabled">True</value>
+                                                            <value name="c4type::Light Level::levelStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::levelToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::presetNextID">1000</value>
+                                                            <value name="c4type::Light Color::status">0</value>
+                                                            <value name="c4type::Light Color::lastUpdated">-1219076131</value>
+                                                            <value name="c4type::Light Color::colorVariableEnabled">False</value>
+                                                            <value name="c4type::Light Color::colorMode">0</value>
+                                                            <value name="c4type::Light Color::colorX">0.640074</value>
+                                                            <value name="c4type::Light Color::colorY">0.329971</value>
+                                                            <value name="c4type::Light Color::colorTargetMode">0</value>
+                                                            <value name="c4type::Light Color::colorTargetX">0.640074</value>
+                                                            <value name="c4type::Light Color::colorTargetY">0.329971</value>
+                                                            <value name="c4type::Light Color::colorPreviousMode">0</value>
+                                                            <value name="c4type::Light Color::colorPreviousX">0.3127</value>
+                                                            <value name="c4type::Light Color::colorPreviousY">0.329</value>
+                                                            <value name="c4type::Light Color::rateMin">0</value>
+                                                            <value name="c4type::Light Color::rateMax">0</value>
+                                                            <value name="c4type::Light Color::presetsEnabled">False</value>
+                                                            <value name="c4type::Light Color::colorStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::colorToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::presetNextID">1000</value>
+                                                            <value name="c4type::Light Level::preset::Light Levelpresets">{"Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":2,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":750.0},"On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":1,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":250.0},"Slow Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":4,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":5000.0},"Slow On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":3,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":5000.0}}</value>
+                                                        </state_values>
+                                                        <c4i>light_v2.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>63</id>
+                                                <name>inSona_BLE_CCT_Light</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-21T02:19:17Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>inSona_BLE_CCT.c4z</config_data_file>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Addr&lt;/name&gt;&lt;value&gt;1&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;CCT Max&lt;/name&gt;&lt;value&gt;4000&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;CCT Min&lt;/name&gt;&lt;value&gt;500&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate&lt;/name&gt;&lt;value&gt;Cannot be changed&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate Max&lt;/name&gt;&lt;value&gt;3600000&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate Min&lt;/name&gt;&lt;value&gt;0&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Space&lt;/name&gt;&lt;value&gt;XY&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Duration Minutes&lt;/name&gt;&lt;value&gt;15&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Level&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Dimmable&lt;/name&gt;&lt;value&gt;Dimmer&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Driver Specific Test Presets&lt;/name&gt;&lt;value&gt;False&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Supports CCT&lt;/name&gt;&lt;value&gt;False&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Supports Color&lt;/name&gt;&lt;value&gt;True&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <state_values>
+                                                    <value name="OnColor">{"X":"0.313525","Y":"0.323627","mode":0}</value>
+                                                    <value name="OffColor">{"X":"0.313525","Y":"0.323627","mode":0}</value>
+                                                </state_values>
+                                                <c4i>inSona_BLE_CCT.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>64</id>
+                                                        <name>蓝牙RGB</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-21T02:19:17Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>light_v2.c4i</config_data_file>
+                                                            <large_image>devices_lg/dimmer.gif</large_image>
+                                                            <small_image>devices_sm/dimmer.gif</small_image>
+                                                        </itemdata>
+                                                        <state>&lt;State&gt;&lt;MIN_ON_LEVEL&gt;1&lt;/MIN_ON_LEVEL&gt;&lt;MAX_ON_LEVEL&gt;100&lt;/MAX_ON_LEVEL&gt;&lt;COLD_START_LEVEL&gt;0&lt;/COLD_START_LEVEL&gt;&lt;COLD_START_TIME&gt;0&lt;/COLD_START_TIME&gt;&lt;NUMBER_BUTTONS&gt;3&lt;/NUMBER_BUTTONS&gt;&lt;BUTTON_LIST_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Top (Ramp Up)&lt;/NAME&gt;&lt;BUTTON_ID&gt;0&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Bottom (Ramp Down)&lt;/NAME&gt;&lt;BUTTON_ID&gt;1&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;000000&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;0000ff&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Toggle&lt;/NAME&gt;&lt;BUTTON_ID&gt;2&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;/BUTTON_LIST_INFO&gt;&lt;SceneMap/&gt;&lt;/State&gt;</state>
+                                                        <state_values>
+                                                            <value name="c4type::Light Level::status">0</value>
+                                                            <value name="c4type::Light Level::lastUpdated">-1252511756</value>
+                                                            <value name="c4type::Light Level::level">16</value>
+                                                            <value name="c4type::Light Level::levelTargetVariableEnabled">False</value>
+                                                            <value name="c4type::Light Level::levelTarget">16</value>
+                                                            <value name="c4type::Light Level::levelPrevious">95</value>
+                                                            <value name="c4type::Light Level::min">0</value>
+                                                            <value name="c4type::Light Level::max">100</value>
+                                                            <value name="c4type::Light Level::resolution">1</value>
+                                                            <value name="c4type::Light Level::resolutionStart">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMax">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMax">0</value>
+                                                            <value name="c4type::Light Level::presetsEnabled">True</value>
+                                                            <value name="c4type::Light Level::levelStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::levelToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::presetNextID">1000</value>
+                                                            <value name="c4type::Light Color::status">0</value>
+                                                            <value name="c4type::Light Color::lastUpdated">-1219076131</value>
+                                                            <value name="c4type::Light Color::colorVariableEnabled">False</value>
+                                                            <value name="c4type::Light Color::colorMode">0</value>
+                                                            <value name="c4type::Light Color::colorX">0.640074</value>
+                                                            <value name="c4type::Light Color::colorY">0.329971</value>
+                                                            <value name="c4type::Light Color::colorTargetMode">0</value>
+                                                            <value name="c4type::Light Color::colorTargetX">0.640074</value>
+                                                            <value name="c4type::Light Color::colorTargetY">0.329971</value>
+                                                            <value name="c4type::Light Color::colorPreviousMode">0</value>
+                                                            <value name="c4type::Light Color::colorPreviousX">0.313525</value>
+                                                            <value name="c4type::Light Color::colorPreviousY">0.323627</value>
+                                                            <value name="c4type::Light Color::rateMin">0</value>
+                                                            <value name="c4type::Light Color::rateMax">0</value>
+                                                            <value name="c4type::Light Color::presetsEnabled">true</value>
+                                                            <value name="c4type::Light Color::colorStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::colorToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::presetNextID">1000</value>
+                                                            <value name="c4type::Light Level::preset::Light Levelpresets">{"Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":2,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":750.0},"On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":1,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":250.0},"Slow Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":4,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":5000.0},"Slow On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":3,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":5000.0}}</value>
+                                                            <value name="c4type::Light Color::preset::Light Colorpresets">{"Dim Color":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"colorMode":0,"colorX":0.31352494931153801,"colorY":0.32362695398077101,"id":2,"inactiveColor":"000000","rate":750.0},"On Color":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"colorMode":0,"colorX":0.31352494931153801,"colorY":0.32362695398077101,"id":1,"inactiveColor":"000000","rate":250.0}}</value>
+                                                        </state_values>
+                                                        <c4i>light_v2.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>65</id>
+                                                <name>inSona_BLE_CCT_Light</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-21T02:19:22Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>inSona_BLE_CCT.c4z</config_data_file>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Addr&lt;/name&gt;&lt;value&gt;ECC57F80C94300&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;CCT Max&lt;/name&gt;&lt;value&gt;10000&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;CCT Min&lt;/name&gt;&lt;value&gt;1000&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate&lt;/name&gt;&lt;value&gt;Cannot be changed&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate Max&lt;/name&gt;&lt;value&gt;3600000&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate Min&lt;/name&gt;&lt;value&gt;0&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Space&lt;/name&gt;&lt;value&gt;HSV&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Duration Minutes&lt;/name&gt;&lt;value&gt;15&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Level&lt;/name&gt;&lt;value&gt;Trace&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Dimmable&lt;/name&gt;&lt;value&gt;Dimmer&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Driver Specific Test Presets&lt;/name&gt;&lt;value&gt;True&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Supports CCT&lt;/name&gt;&lt;value&gt;True&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Supports Color&lt;/name&gt;&lt;value&gt;True&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <state_values>
+                                                    <value name="OnColor">{"X":"0.313525","Y":"0.323627","mode":1}</value>
+                                                    <value name="OffColor">{"X":"0.313525","Y":"0.323627","mode":1}</value>
+                                                </state_values>
+                                                <c4i>inSona_BLE_CCT.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>66</id>
+                                                        <name>蓝牙RGB+CCT</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-21T02:19:23Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>light_v2.c4i</config_data_file>
+                                                            <large_image>devices_lg/dimmer.gif</large_image>
+                                                            <small_image>devices_sm/dimmer.gif</small_image>
+                                                        </itemdata>
+                                                        <state>&lt;State&gt;&lt;MIN_ON_LEVEL&gt;1&lt;/MIN_ON_LEVEL&gt;&lt;MAX_ON_LEVEL&gt;100&lt;/MAX_ON_LEVEL&gt;&lt;COLD_START_LEVEL&gt;0&lt;/COLD_START_LEVEL&gt;&lt;COLD_START_TIME&gt;0&lt;/COLD_START_TIME&gt;&lt;NUMBER_BUTTONS&gt;3&lt;/NUMBER_BUTTONS&gt;&lt;BUTTON_LIST_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Top (Ramp Up)&lt;/NAME&gt;&lt;BUTTON_ID&gt;0&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Bottom (Ramp Down)&lt;/NAME&gt;&lt;BUTTON_ID&gt;1&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;000000&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;0000ff&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Toggle&lt;/NAME&gt;&lt;BUTTON_ID&gt;2&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;/BUTTON_LIST_INFO&gt;&lt;SceneMap/&gt;&lt;/State&gt;</state>
+                                                        <state_values>
+                                                            <value name="c4type::Light Level::status">0</value>
+                                                            <value name="c4type::Light Level::lastUpdated">-1252511756</value>
+                                                            <value name="c4type::Light Level::level">0</value>
+                                                            <value name="c4type::Light Level::levelTargetVariableEnabled">False</value>
+                                                            <value name="c4type::Light Level::levelTarget">0</value>
+                                                            <value name="c4type::Light Level::levelPrevious">46</value>
+                                                            <value name="c4type::Light Level::min">0</value>
+                                                            <value name="c4type::Light Level::max">100</value>
+                                                            <value name="c4type::Light Level::resolution">1</value>
+                                                            <value name="c4type::Light Level::resolutionStart">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMax">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMax">0</value>
+                                                            <value name="c4type::Light Level::presetsEnabled">True</value>
+                                                            <value name="c4type::Light Level::levelStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::levelToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::presetNextID">1000</value>
+                                                            <value name="c4type::Light Color::status">0</value>
+                                                            <value name="c4type::Light Color::lastUpdated">-1219076131</value>
+                                                            <value name="c4type::Light Color::colorVariableEnabled">False</value>
+                                                            <value name="c4type::Light Color::colorMode">1</value>
+                                                            <value name="c4type::Light Color::colorX">0.280633</value>
+                                                            <value name="c4type::Light Color::colorY">0.288286</value>
+                                                            <value name="c4type::Light Color::colorTargetMode">1</value>
+                                                            <value name="c4type::Light Color::colorTargetX">0.280633</value>
+                                                            <value name="c4type::Light Color::colorTargetY">0.288286</value>
+                                                            <value name="c4type::Light Color::colorPreviousMode">0</value>
+                                                            <value name="c4type::Light Color::colorPreviousX">0.640074</value>
+                                                            <value name="c4type::Light Color::colorPreviousY">0.329971</value>
+                                                            <value name="c4type::Light Color::rateMin">0</value>
+                                                            <value name="c4type::Light Color::rateMax">0</value>
+                                                            <value name="c4type::Light Color::presetsEnabled">true</value>
+                                                            <value name="c4type::Light Color::colorStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::colorToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::presetNextID">1005</value>
+                                                            <value name="c4type::Light Level::preset::Light Levelpresets">{"Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":2,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":750.0},"On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":1,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":250.0},"Slow Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":4,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":5000.0},"Slow On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":3,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":5000.0}}</value>
+                                                            <value name="c4type::Light Color::preset::Light Colorpresets">{"Dim Color":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"colorMode":1,"colorX":0.31352494931153801,"colorY":0.32362695398077101,"id":2,"inactiveColor":"000000","rate":750.0},"Driver Specific Preset":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"colorMode":1,"colorX":0.14999999999999999,"colorY":0.0722,"id":1000,"inactiveColor":"000000","rate":0.0},"On Color":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"colorMode":1,"colorX":0.31352494931153801,"colorY":0.32362695398077101,"id":1,"inactiveColor":"000000","rate":250.0}}</value>
+                                                        </state_values>
+                                                        <c4i>light_v2.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>67</id>
+                                                <name>inSona_BLE_CCT_Light</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-21T07:21:48Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>inSona_BLE_CCT.c4z</config_data_file>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Addr&lt;/name&gt;&lt;value&gt;ECC57F80E91900&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;CCT Max&lt;/name&gt;&lt;value&gt;6500&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;CCT Min&lt;/name&gt;&lt;value&gt;2700&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate&lt;/name&gt;&lt;value&gt;Cannot be changed&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate Max&lt;/name&gt;&lt;value&gt;3600000&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Rate Min&lt;/name&gt;&lt;value&gt;0&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Color Space&lt;/name&gt;&lt;value&gt;HSV&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Duration Minutes&lt;/name&gt;&lt;value&gt;15&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Level&lt;/name&gt;&lt;value&gt;Trace&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;Off&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Dimmable&lt;/name&gt;&lt;value&gt;Dimmer&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Driver Specific Test Presets&lt;/name&gt;&lt;value&gt;False&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Supports CCT&lt;/name&gt;&lt;value&gt;True&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Supports Color&lt;/name&gt;&lt;value&gt;True&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <state_values>
+                                                    <value name="OnColor">{"X":"0.313525","Y":"0.323627","mode":0}</value>
+                                                    <value name="OffColor">{"X":"0.313525","Y":"0.323627","mode":0}</value>
+                                                </state_values>
+                                                <c4i>inSona_BLE_CCT.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>68</id>
+                                                        <name>RGBCW灯带</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-21T07:21:48Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>light_v2.c4i</config_data_file>
+                                                            <large_image>devices_lg/dimmer.gif</large_image>
+                                                            <small_image>devices_sm/dimmer.gif</small_image>
+                                                        </itemdata>
+                                                        <state>&lt;State&gt;&lt;MIN_ON_LEVEL&gt;1&lt;/MIN_ON_LEVEL&gt;&lt;MAX_ON_LEVEL&gt;100&lt;/MAX_ON_LEVEL&gt;&lt;COLD_START_LEVEL&gt;0&lt;/COLD_START_LEVEL&gt;&lt;COLD_START_TIME&gt;0&lt;/COLD_START_TIME&gt;&lt;NUMBER_BUTTONS&gt;3&lt;/NUMBER_BUTTONS&gt;&lt;BUTTON_LIST_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Top (Ramp Up)&lt;/NAME&gt;&lt;BUTTON_ID&gt;0&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Bottom (Ramp Down)&lt;/NAME&gt;&lt;BUTTON_ID&gt;1&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;000000&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;0000ff&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;BUTTON_INFO&gt;&lt;NAME&gt;Toggle&lt;/NAME&gt;&lt;BUTTON_ID&gt;2&lt;/BUTTON_ID&gt;&lt;ON_COLOR&gt;0000ff&lt;/ON_COLOR&gt;&lt;OFF_COLOR&gt;000000&lt;/OFF_COLOR&gt;&lt;/BUTTON_INFO&gt;&lt;/BUTTON_LIST_INFO&gt;&lt;SceneMap/&gt;&lt;/State&gt;</state>
+                                                        <state_values>
+                                                            <value name="c4type::Light Level::status">0</value>
+                                                            <value name="c4type::Light Level::lastUpdated">-1252511756</value>
+                                                            <value name="c4type::Light Level::level">0</value>
+                                                            <value name="c4type::Light Level::levelTargetVariableEnabled">False</value>
+                                                            <value name="c4type::Light Level::levelTarget">0</value>
+                                                            <value name="c4type::Light Level::levelPrevious">41</value>
+                                                            <value name="c4type::Light Level::min">0</value>
+                                                            <value name="c4type::Light Level::max">100</value>
+                                                            <value name="c4type::Light Level::resolution">1</value>
+                                                            <value name="c4type::Light Level::resolutionStart">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateIncreaseMax">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMin">0</value>
+                                                            <value name="c4type::Light Level::rateDecreaseMax">0</value>
+                                                            <value name="c4type::Light Level::presetsEnabled">True</value>
+                                                            <value name="c4type::Light Level::levelStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::levelToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Level::levelToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Level::presetNextID">1000</value>
+                                                            <value name="c4type::Light Color::status">0</value>
+                                                            <value name="c4type::Light Color::lastUpdated">-1219076131</value>
+                                                            <value name="c4type::Light Color::colorVariableEnabled">False</value>
+                                                            <value name="c4type::Light Color::colorMode">0</value>
+                                                            <value name="c4type::Light Color::colorX">0.640074</value>
+                                                            <value name="c4type::Light Color::colorY">0.329971</value>
+                                                            <value name="c4type::Light Color::colorTargetMode">0</value>
+                                                            <value name="c4type::Light Color::colorTargetX">0.640074</value>
+                                                            <value name="c4type::Light Color::colorTargetY">0.329971</value>
+                                                            <value name="c4type::Light Color::colorPreviousMode">0</value>
+                                                            <value name="c4type::Light Color::colorPreviousX">0.199067</value>
+                                                            <value name="c4type::Light Color::colorPreviousY">0.0870275</value>
+                                                            <value name="c4type::Light Color::rateMin">0</value>
+                                                            <value name="c4type::Light Color::rateMax">0</value>
+                                                            <value name="c4type::Light Color::presetsEnabled">true</value>
+                                                            <value name="c4type::Light Color::colorStopColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorStopColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::colorToggleColorActive">0000ff</value>
+                                                            <value name="c4type::Light Color::colorToggleColorInactive">000000</value>
+                                                            <value name="c4type::Light Color::presetNextID">1000</value>
+                                                            <value name="c4type::Light Level::preset::Light Levelpresets">{"Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":2,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":750.0},"On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":1,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":250.0},"Slow Off":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":4,"inactiveColor":"000000","level":0.0,"levelType":2,"rate":5000.0},"Slow On":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"id":3,"inactiveColor":"000000","level":100.0,"levelType":2,"rate":5000.0}}</value>
+                                                            <value name="c4type::Light Color::preset::Light Colorpresets">{"Dim Color":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"colorMode":0,"colorX":0.31352494931153801,"colorY":0.32362695398077101,"id":2,"inactiveColor":"000000","rate":750.0},"On Color":{"activeColor":"0000ff","bindingAction":0,"bindingID":0,"colorMode":0,"colorX":0.31352494931153801,"colorY":0.32362695398077101,"id":1,"inactiveColor":"000000","rate":250.0}}</value>
+                                                        </state_values>
+                                                        <c4i>light_v2.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>69</id>
+                                                <name>inSona BLE Sensor</name>
+                                                <type>6</type>
+                                                <created_datetime>2022-05-24T03:40:23Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>inSona_BLE_Motion.c4z</config_data_file>
+                                                    <large_image>devices_lg/contactsingle_motionsensor_close.gif</large_image>
+                                                    <small_image>devices_sm/contactsingle_motionsensor_close.gif</small_image>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;false&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Driver Version&lt;/name&gt;&lt;value&gt;1.1&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Mac Addr&lt;/name&gt;&lt;value&gt;1&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;getid&lt;/name&gt;&lt;value&gt;false&lt;/value&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>inSona_BLE_Motion.c4z</c4i>
+                                                <subitems>
+                                                    <item>
+                                                        <id>70</id>
+                                                        <name>Lutron LEAP Occupancy Sensor</name>
+                                                        <type>7</type>
+                                                        <created_datetime>2022-05-24T03:40:23Z</created_datetime>
+                                                        <itemdata>
+                                                            <config_data_file>contactsingle_motionsensor.c4i</config_data_file>
+                                                            <large_image>devices_lg/contactsingle_motionsensor_close.gif</large_image>
+                                                            <small_image>devices_sm/contactsingle_motionsensor_close.gif</small_image>
+                                                        </itemdata>
+                                                        <state>&lt;properties&gt;&lt;invertsensor&gt;False&lt;/invertsensor&gt;&lt;debounce&gt;False&lt;/debounce&gt;&lt;debouncetime&gt;100&lt;/debouncetime&gt;&lt;last_known_state&gt;OPENED&lt;/last_known_state&gt;&lt;/properties&gt;</state>
+                                                        <c4i>contactsingle_motionsensor.c4i</c4i>
+                                                    </item>
+                                                </subitems>
+                                            </item>
+                                            <item>
+                                                <id>71</id>
+                                                <name>inSona Homebridge</name>
+                                                <type>7</type>
+                                                <created_datetime>2022-05-25T04:55:58Z</created_datetime>
+                                                <itemdata>
+                                                    <config_data_file>inSona_Homebridge.c4z</config_data_file>
+                                                    <large_image>devices_lg\C4.gif</large_image>
+                                                    <small_image>devices_sm\C4.gif</small_image>
+                                                </itemdata>
+                                                <state>&lt;lua_gen_persisting&gt;&lt;properties&gt;&lt;property&gt;&lt;name&gt;Active Status&lt;/name&gt;&lt;value&gt;Actived&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Auto Sync Project&lt;/name&gt;&lt;value&gt;true&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Auto Update&lt;/name&gt;&lt;value&gt;true&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Blinds&lt;/name&gt;&lt;value/&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Customize Scene&lt;/name&gt;&lt;value/&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Debug Mode&lt;/name&gt;&lt;value&gt;false&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Display Advance Lighting Scene&lt;/name&gt;&lt;value&gt;true&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Driver Version&lt;/name&gt;&lt;value&gt;1.08&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Fan&lt;/name&gt;&lt;value/&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;License&lt;/name&gt;&lt;value&gt;O22S6-NE6GW-AW80K-HKZ5S-WE9IU&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Light&lt;/name&gt;&lt;value/&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Log Level&lt;/name&gt;&lt;value&gt;1 - Warning&lt;/value&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Pin&lt;/name&gt;&lt;value/&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Relay&lt;/name&gt;&lt;value/&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Sensor&lt;/name&gt;&lt;value/&gt;&lt;/property&gt;&lt;property&gt;&lt;name&gt;Thermostat&lt;/name&gt;&lt;value/&gt;&lt;/property&gt;&lt;/properties&gt;&lt;JSONPersistentData&gt;{}&lt;/JSONPersistentData&gt;&lt;LicensedDeviceGuid/&gt;&lt;/lua_gen_persisting&gt;</state>
+                                                <c4i>inSona_Homebridge.c4z</c4i>
+                                            </item>
+                                        </subitems>
+                                    </item>
+                                </subitems>
+                            </item>
+                        </subitems>
+                    </item>
+                </subitems>
+            </item>
+        </subitems>
+    </item>
+</systemitems>

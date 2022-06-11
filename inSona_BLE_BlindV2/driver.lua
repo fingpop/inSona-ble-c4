@@ -98,11 +98,16 @@ function ReceivedFromProxy(idBinding, strCommand, tParams)
             }, "NOTIFY")
         end
     elseif (strCommand == "SetID") then
-        if (tonumber(tParams['deviceID']) == DeviceID) then
-            print(tParams['ID'])
-            C4:UpdateProperty("Device ID", tParams['ID'])
-            gAddr = tParams['ID']
+        local id = tParams.ID
+        local name = tParams.NAME
+        local displayname = C4:GetDeviceDisplayName(C4:GetDeviceID())
+
+        if (id == displayname) then
+            C4:UpdateProperty("Addr", tParams.ID)
+		  OnPropertyChanged("Addr")
+            C4:RenameDevice(C4:GetProxyDevices(), name)
         end
+
         -- C4:UpdateProperty("Blind ID Status", tParams.Content)
     end
 end
@@ -191,20 +196,16 @@ function DriverHelper.KillTimer(timer) -- 杀掉计时器
     end
 end
 
-function OnDriverLateInit()
-    DeviceID = C4:GetDeviceID()
-    tFilter = {
-        DeviceIds = DeviceID
-    }
-    local c = C4:GetDevices(tFilter)
-    for k, v in pairs(c) do
-        DeviceName = v.deviceName
-    end
+function UpdateDeviceInfo()
 
+    local displayname = C4:GetDeviceDisplayName(C4:GetDeviceID())
     C4:SendToProxy(1, "GET_ID", {
-        ["deviceID"] = DeviceID,
-        ["name"] = DeviceName
-    }, "NOTIFY");
+        name = displayname
+    })
+end
+
+function OnDriverLateInit()
+    UpdateDeviceInfo()
 
 end
 

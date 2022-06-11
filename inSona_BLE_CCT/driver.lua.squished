@@ -273,7 +273,7 @@ function ON_PROPERTY_CHANGED.SupportsColor(propertyValue)
     local x, y = C4:ColorRGBtoXY(255, 0, 0)
     LightColorChanged(x, y, COLOR_MODE_FULL_COLOR)
 
-    UpdateColorRates()
+    -- UpdateColorRates()
 end
 
 function ON_PROPERTY_CHANGED.SupportsCCT(propertyValue)
@@ -291,7 +291,7 @@ function ON_PROPERTY_CHANGED.SupportsCCT(propertyValue)
         ON_PROPERTY_CHANGED.CCTMax(Properties['CCT Max'])
     end
 
-    UpdateColorRates()
+    -- UpdateColorRates()
 end
 
 function SupportsColor()
@@ -412,33 +412,6 @@ function GetPresetIdFromName(presetName)
     return 0
 end
 
-function ON_PROPERTY_CHANGED.ColorRateMin(propertyValue)
-    Dbg:Debug("New minimum color rate: " .. propertyValue)
-    NotifyProxy('DYNAMIC_CAPABILITIES_CHANGED', {
-        color_rate_min = propertyValue
-    })
-end
-
-function ON_PROPERTY_CHANGED.ColorRateMax(propertyValue)
-    Dbg:Debug("New maximum color rate: " .. propertyValue)
-    NotifyProxy('DYNAMIC_CAPABILITIES_CHANGED', {
-        color_rate_max = propertyValue
-    })
-end
-
-function UpdateColorRates()
-    local enabled = Properties['Supports Color'] == 'True' or Properties['Supports CCT'] == 'True'
-    local hiddenPropAttrib = enabled and 0 or 1
-
-    if enabled then
-        ON_PROPERTY_CHANGED.ColorRateMin(Properties['Color Rate Min'])
-        ON_PROPERTY_CHANGED.ColorRateMax(Properties['Color Rate Max'])
-    end
-
-    C4:SetPropertyAttribs('Color Rate Min', hiddenPropAttrib)
-    C4:SetPropertyAttribs('Color Rate Max', hiddenPropAttrib)
-end
-
 function ON_PROPERTY_CHANGED.Addr(propertyValue)
     g_MacAdd = propertyValue
 end
@@ -534,6 +507,19 @@ function PRX_CMD.BLE_STATE(tParams)
         print("ReceivedFromProxy: Unhandled ID ");
 
     end
+end
+
+function PRX_CMD.SetID(tParams)
+    local id = tParams.ID
+    local name = tParams.NAME
+    local displayname = C4:GetDeviceDisplayName(C4:GetDeviceID())
+
+    if (id == displayname) then
+        C4:UpdateProperty("Addr", tParams.ID)
+        OnPropertyChanged("Addr")
+        C4:RenameDevice(C4:GetProxyDevices(), name)
+    end
+
 end
 
 function PRX_CMD.SET_LEVEL(tParams)
@@ -1248,9 +1234,17 @@ function Round(value)
     return math.floor(value + 0.5)
 end
 
+function UpdateDeviceInfo()
+
+    local displayname = C4:GetDeviceDisplayName(C4:GetDeviceID())
+    C4:SendToProxy(1, "GET_ID", {
+        name = displayname
+    })
+end
+
 function ON_DRIVER_INIT.Startup()
     Dbg = Log.Create()
-    Dbg:SetLogName("Control4_C4-LightV2_Test_Driver")
+    Dbg:SetLogName("inSona CCT Light")
 
     gBrightness = 0
     gRampTimerInterval = 500 -- ms between when we send to updates to the proxy for old(pre 3.0) notification method
@@ -1268,17 +1262,20 @@ end
 function ON_DRIVER_LATE_INIT.Startup()
 
     ON_PROPERTY_CHANGED.Dimmable(Properties["Dimmable"])
-    ON_PROPERTY_CHANGED.SupportsColor(Properties['Supports Color'])
+    -- ON_PROPERTY_CHANGED.SupportsColor(Properties['Supports Color'])
     ON_PROPERTY_CHANGED.SupportsCCT(Properties['Supports CCT'])
     ON_PROPERTY_CHANGED.CCTMin(Properties['CCT Min'])
     ON_PROPERTY_CHANGED.CCTMax(Properties['CCT Max'])
 
-    ON_PROPERTY_CHANGED.ColorRate(Properties['Color Rate'])
+    -- ON_PROPERTY_CHANGED.ColorRate(Properties['Color Rate'])
 
     ON_PROPERTY_CHANGED.DebugLevel(Properties["Debug Level"])
     ON_PROPERTY_CHANGED.DebugMode(Properties["Debug Mode"])
     ON_PROPERTY_CHANGED.DebugDurationMinutes(Properties["Debug Duration Minutes"])
-    ON_PROPERTY_CHANGED.DriverSpecificTestPresets(Properties["Driver Specific Test Presets"])
+    -- ON_PROPERTY_CHANGED.DriverSpecificTestPresets(Properties["Driver Specific Test Presets"])
+    -- C4:SetPropertyAttribs("Supports CCT", 1)
+    C4:SetPropertyAttribs("Supports Color", 1)
+    -- C4:SetPropertyAttribs("Dimmable", 1)
 
     NotifyProxy('ONLINE_CHANGED', {
         STATE = "false"
@@ -1289,6 +1286,8 @@ function ON_DRIVER_LATE_INIT.Startup()
 
     SendExtrasSetupToProxy()
     ExtrasStateChanged()
+    UpdateDeviceInfo()
+
 end
 
 function NotifyProxy(Notification, tParams)

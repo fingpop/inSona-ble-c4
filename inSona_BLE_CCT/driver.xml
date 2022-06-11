@@ -118,7 +118,7 @@
       <property>
         <name>Dimmable</name>
         <type>LIST</type>
-        <readonly>false</readonly>
+        <readonly>True</readonly>
         <default>Dimmer</default>
         <items>
           <item>Dimmer</item>
@@ -127,33 +127,10 @@
         <tooltip>Whether this driver behaves like the new (True) proxy behavior or the old (False) proxy functionality</tooltip>
       </property>
       <property>
-        <name>Supports Color</name>
-        <type>LIST</type>
-        <readonly>false</readonly>
-        <default>False</default>
-        <items>
-          <item>True</item>
-          <item>False</item>
-        </items>
-        <tooltip>Whether this driver supports color</tooltip>
-      </property>
-      <property>
-        <name>Color Space</name>
-        <type>LIST</type>
-        <readonly>false</readonly>
-        <default>XY</default>
-        <items>
-          <item>XY</item>
-          <item>RGB</item>
-          <item>HSV</item>
-        </items>
-        <tooltip>Emulated color space</tooltip>
-      </property>
-      <property>
         <name>Supports CCT</name>
         <type>LIST</type>
-        <readonly>false</readonly>
-        <default>False</default>
+        <readonly>True</readonly>
+        <default>True</default>
         <items>
           <item>True</item>
           <item>False</item>
@@ -164,7 +141,7 @@
         <name>CCT Min</name>
         <type>RANGED_INTEGER</type>
         <readonly>false</readonly>
-        <default>500</default>
+        <default>2700</default>
         <minimum>500</minimum>
         <maximum>20000</maximum>
         <tooltip>Minimum CCT (aka Kelvin)</tooltip>
@@ -173,7 +150,7 @@
         <name>CCT Max</name>
         <type>RANGED_INTEGER</type>
         <readonly>false</readonly>
-        <default>4000</default>
+        <default>6500</default>
         <minimum>500</minimum>
         <maximum>20000</maximum>
         <tooltip>Maximum CCT (aka Kelvin)</tooltip>
@@ -258,38 +235,8 @@
         <tooltip>How many minutes before debug mode will be auto-changed to Off</tooltip>
       </property>
     </properties>
-    <actions>
-      <action>
-        <name>Test Color RGB</name>
-        <command>TEST_COLOR_RGB</command>
-        <params>
-          <param>
-            <name>Color</name>
-            <type>COLOR_SELECTOR</type>
-          </param>
-        </params>
-      </action>
-      <action>
-        <name>Test Color HS</name>
-        <command>TEST_COLOR_HS</command>
-        <params>
-          <param>
-            <name>Hue</name>
-            <type>RANGED_INTEGER</type>
-            <minimum>0</minimum>
-            <maximum>360</maximum>
-          </param>
-          <param>
-            <name>Sat</name>
-            <type>RANGED_INTEGER</type>
-            <minimum>0</minimum>
-            <maximum>100</maximum>
-          </param>
-        </params>
-      </action>
-    </actions>
-    <documentation>
-    </documentation>
+    <actions></actions>
+    <documentation></documentation>
     <script file="driver.lua" />
   </config>
   <composer_categories>
