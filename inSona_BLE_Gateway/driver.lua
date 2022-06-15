@@ -358,7 +358,7 @@ function ProcessReply(strData)
         elseif (response.evt == "switch.key") then
             for str in string.gmatch(strData, "{.-}") do
                 local r_response = json:decode(str)
-                print(r_response.value[2] .. "type : " .. type(r_response.value[2]))
+                -- print(r_response.value[2] .. "type : " .. type(r_response.value[2]))
                 if (r_response.value[2] == 0 or r_response.value[2] == 2) then
                     C4:SendToProxy(1, "KEYPAD_BUTTON_ACTION", {
                         ["DeviceID"] = r_response.did,
