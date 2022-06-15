@@ -176,8 +176,8 @@ function ReceivedFromProxy(idBinding, strCommand, tParams)
         local displayname = C4:GetDeviceDisplayName(C4:GetDeviceID())
 
         if (id == displayname) then
-            C4:UpdateProperty("Addr", tParams.ID)
-		  OnPropertyChanged("Addr")
+            C4:UpdateProperty("ID", tParams.ID)
+            OnPropertyChanged("ID")
             C4:RenameDevice(C4:GetProxyDevices(), name)
         end
 

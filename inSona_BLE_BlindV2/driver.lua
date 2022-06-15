@@ -84,7 +84,7 @@ function ReceivedFromProxy(idBinding, strCommand, tParams)
         }, "NOTIFY")
     elseif (strCommand == "BLE_STATE") then
         if (tParams["ID"] == string.upper(gAddr)) then
-            local level = tParams.LEVEL
+            local level = tonumber(tParams.LEVEL)
             if (level < 5) then
                 level = 0
             end
@@ -103,8 +103,8 @@ function ReceivedFromProxy(idBinding, strCommand, tParams)
         local displayname = C4:GetDeviceDisplayName(C4:GetDeviceID())
 
         if (id == displayname) then
-            C4:UpdateProperty("Addr", tParams.ID)
-		  OnPropertyChanged("Addr")
+            C4:UpdateProperty("Device ID", tParams.ID)
+            OnPropertyChanged("Device ID")
             C4:RenameDevice(C4:GetProxyDevices(), name)
         end
 

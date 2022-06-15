@@ -12,7 +12,7 @@
   <large>devices_lg/contactsingle_motionsensor_close.gif</large>
   <control>lua_gen</control>
   <proxies qty="1">
-    <proxy proxy="5001" name="Lutron LEAP Occupancy Sensor">contactsingle_motionsensor</proxy>
+    <proxy proxy="5001" name="inSona BLE Sensor">contactsingle_motionsensor</proxy>
   </proxies>
   <driver>DriverWorks</driver>
   <connections>

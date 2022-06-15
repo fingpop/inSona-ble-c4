@@ -1310,8 +1310,8 @@ function ON_DRIVER_LATE_INIT.Startup()
         STATE = "true"
     })
 
-    SendExtrasSetupToProxy()
-    ExtrasStateChanged()
+    -- SendExtrasSetupToProxy()
+    -- ExtrasStateChanged()
     UpdateDeviceInfo()
 
 end

@@ -273,7 +273,7 @@ function ON_PROPERTY_CHANGED.SupportsColor(propertyValue)
     local x, y = C4:ColorRGBtoXY(255, 0, 0)
     LightColorChanged(x, y, COLOR_MODE_FULL_COLOR)
 
-    --UpdateColorRates()
+    -- UpdateColorRates()
 end
 
 function ON_PROPERTY_CHANGED.SupportsCCT(propertyValue)
@@ -291,7 +291,7 @@ function ON_PROPERTY_CHANGED.SupportsCCT(propertyValue)
         ON_PROPERTY_CHANGED.CCTMax(Properties['CCT Max'])
     end
 
-    --UpdateColorRates()
+    -- UpdateColorRates()
 end
 
 function SupportsColor()
@@ -543,7 +543,7 @@ function PRX_CMD.SetID(tParams)
 
     if (id == displayname) then
         C4:UpdateProperty("Addr", tParams.ID)
-	   OnPropertyChanged("Addr")
+        OnPropertyChanged("Addr")
         C4:RenameDevice(C4:GetProxyDevices(), name)
     end
 
@@ -1311,8 +1311,8 @@ function ON_DRIVER_LATE_INIT.Startup()
         STATE = "true"
     })
 
-    SendExtrasSetupToProxy()
-    ExtrasStateChanged()
+    -- SendExtrasSetupToProxy()
+    -- ExtrasStateChanged()
     UpdateDeviceInfo()
 
 end

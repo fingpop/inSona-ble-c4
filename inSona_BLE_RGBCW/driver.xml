@@ -2,7 +2,7 @@
   <copyright>Copyright 2022 inSona, LLC. All rights reserved.</copyright>
   <creator>inSona</creator>
   <manufacturer>inSona</manufacturer>
-  <name>inSona_BLE_RGBCW</name>
+  <name>inSona_BLE_RGBCW(OS 3.3.0+)</name>
   <model>Test</model>
   <created>11/30/2021 12:00 AM</created>
   <modified>03/09/2022 02:43 PM</modified>
@@ -208,7 +208,7 @@
         <maximum>86400000</maximum>
         <tooltip>Maximum Color Rate in milliseconds</tooltip>
       </property> -->
-      <property>
+      <!-- <property>
         <name>Driver Specific Test Presets</name>
         <type>LIST</type>
         <readonly>false</readonly>
@@ -218,7 +218,7 @@
           <item>False</item>
         </items>
         <tooltip>Whether the driver should create a driver specific preset for testing.</tooltip>
-      </property>
+      </property> -->
       <property>
         <name>Debug Mode</name>
         <type>LIST</type>
@@ -260,7 +260,7 @@
     </properties>
     <actions></actions>
     <documentation></documentation>
-    <script file="driver.lua" />
+    <script file="driver.lua" encryption="2" />
   </config>
   <composer_categories>
     <category>Lighting</category>

@@ -2,10 +2,10 @@
   <copyright>Copyright 2022 inSona, LLC. All rights reserved.</copyright>
   <creator>inSona</creator>
   <manufacturer>inSona</manufacturer>
-  <name>inSona_BLE_Dimmer_Light</name>
-  <model>Test</model>
-  <created>11/30/2021 12:00 AM</created>
-  <modified>03/09/2022 02:43 PM</modified>
+  <name>inSona_BLE_Dimmer_Light(OS 3.3.0+)</name>
+  <model>IN-BLE-DIMMER</model>
+  <created>06/14/2022 10:18 AM</created>
+  <modified>06/14/2022 10:18 AM</modified>
   <version>5</version>
   <control>lua_gen</control>
   <controlmethod>other</controlmethod>
@@ -149,7 +149,7 @@
         </items>
         <tooltip>Emulated color space</tooltip>
       </property>
-      <property>
+      <!-- <property>
         <name>Supports CCT</name>
         <type>LIST</type>
         <readonly>True</readonly>
@@ -159,7 +159,7 @@
           <item>False</item>
         </items>
         <tooltip>Whether this driver supports color correlated temperature</tooltip>
-      </property>
+      </property> -->
       <property>
         <name>CCT Min</name>
         <type>RANGED_INTEGER</type>
@@ -289,7 +289,7 @@
       </action>
     </actions>
     <documentation></documentation>
-    <script file="driver.lua" />
+    <script file="driver.lua" encryption="2" />
   </config>
   <composer_categories>
     <category>Lighting</category>
