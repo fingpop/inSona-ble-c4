@@ -1,5 +1,5 @@
 ProxyHelper = {};
-ProxyHelper.DriverVersion = "1.03";
+ProxyHelper.DriverVersion = "1.05";
 ProxyHelper.CommandList = {};
 -- g_ServerIPAddress = Properties["IP Address"]
 -- g_Port = tonumber(Properties["Port"])
@@ -173,9 +173,9 @@ function CommandInterpreter(cmdType, command, level, id, time, temp, v)
 
     elseif (cmdType == "Blind") then
         if (tonumber(level) == 101) then
-            action = 'onoff'
+            action = 'curtainstop'
             buf = '{"version": 1,"uuid": 1,"method": "c.control","did":"' .. id .. '",' .. '"action": "' .. action ..
-                      '","value":[' .. 2 .. ']}'
+                      '","value":[]}'
 
         else
             action = 'level'
@@ -347,38 +347,6 @@ function ProcessReply(strData)
                 local r_baohe = 101
                 local func = r_response.func
                 local id = r_response.did
-                -- local n = 0
-                -- PrintTable(response)
-
-                --  print(response.value[1])
-                -- dbg("id is : " .. id)
-
-                -- 老的处理
-                -- if (r_response.func == 2) then
-                --     if (r_response.value[1] == 1) then
-                --         r_level = 101
-                --         r_temp = 101
-                --         r_rgb = 400
-                --     else
-                --         r_level = 0
-                --         r_temp = 101
-                --         r_rgb = 400
-
-                --     end
-                --     -- print("111111111" .. response.did)
-                -- elseif (r_response.func == 3) then
-                --     r_level = tonumber(r_response.value[1])
-                --     r_temp = 101
-                -- elseif (r_response.func == 4) then
-
-                --     r_level = tonumber(r_response.value[1])
-                --     r_temp = tonumber(r_response.value[2])
-                -- elseif (r_response.func == 5) then
-                --     r_level = tonumber(r_response.value[1])
-                --     r_rgb = tonumber(r_response.value[2])
-                --     r_temp = 101
-
-                -- end
 
                 if (r_response.func == 2) then
                     print(r_response.status)
@@ -1014,8 +982,9 @@ function inSonaLicHelper.ParseURLBase64(urlCode, liceKey)
 end
 
 function inSonaLicHelper.HasActivedLicense()
-    local status = Properties["Active Status"];
-    return inSonaLicHelper.HasLicense and (status == "Actived" or status == "Trial");
+    -- local status = Properties["Active Status"];
+    -- return inSonaLicHelper.HasLicense and (status == "Actived" or status == "Trial");
+    return true
 end
 
 inSonaLicHelper.CheckLocalLicense();
@@ -1025,3 +994,7 @@ C4:UpdateProperty("Driver Version", ProxyHelper.DriverVersion)
 for k, v in pairs(Properties) do
     OnPropertyChanged(k)
 end
+
+C4:SetPropertyAttribs("License", 1)
+C4:SetPropertyAttribs("Active Status", 1)
+

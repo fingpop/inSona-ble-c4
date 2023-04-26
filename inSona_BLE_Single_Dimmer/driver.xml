@@ -149,7 +149,7 @@
         </items>
         <tooltip>Emulated color space</tooltip>
       </property>
-      <!-- <property>
+      <property>
         <name>Supports CCT</name>
         <type>LIST</type>
         <readonly>True</readonly>
@@ -159,7 +159,7 @@
           <item>False</item>
         </items>
         <tooltip>Whether this driver supports color correlated temperature</tooltip>
-      </property> -->
+      </property>
       <property>
         <name>CCT Min</name>
         <type>RANGED_INTEGER</type>

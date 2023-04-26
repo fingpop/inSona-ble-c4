@@ -1,5 +1,5 @@
 ProxyHelper = {};
-ProxyHelper.DriverVersion = "1.03";
+ProxyHelper.DriverVersion = "1.05";
 ProxyHelper.CommandList = {};
 -- g_ServerIPAddress = Properties["IP Address"]
 -- g_Port = tonumber(Properties["Port"])
@@ -173,9 +173,9 @@ function CommandInterpreter(cmdType, command, level, id, time, temp, v)
 
     elseif (cmdType == "Blind") then
         if (tonumber(level) == 101) then
-            action = 'onoff'
+            action = 'curtainstop'
             buf = '{"version": 1,"uuid": 1,"method": "c.control","did":"' .. id .. '",' .. '"action": "' .. action ..
-                      '","value":[' .. 2 .. ']}'
+                      '","value":[]}'
 
         else
             action = 'level'
@@ -982,8 +982,9 @@ function inSonaLicHelper.ParseURLBase64(urlCode, liceKey)
 end
 
 function inSonaLicHelper.HasActivedLicense()
-    local status = Properties["Active Status"];
-    return inSonaLicHelper.HasLicense and (status == "Actived" or status == "Trial");
+    -- local status = Properties["Active Status"];
+    -- return inSonaLicHelper.HasLicense and (status == "Actived" or status == "Trial");
+    return true
 end
 
 inSonaLicHelper.CheckLocalLicense();
@@ -993,3 +994,7 @@ C4:UpdateProperty("Driver Version", ProxyHelper.DriverVersion)
 for k, v in pairs(Properties) do
     OnPropertyChanged(k)
 end
+
+C4:SetPropertyAttribs("License", 1)
+C4:SetPropertyAttribs("Active Status", 1)
+

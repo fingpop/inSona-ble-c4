@@ -6,7 +6,7 @@
   <model>IN-BLE-CCT</model>
   <created>06/14/2022 10:17 AM</created>
   <modified>06/14/2022 10:17 AM</modified>
-  <version>5</version>
+  <version>6</version>
   <control>lua_gen</control>
   <controlmethod>other</controlmethod>
   <driver>DriverWorks</driver>
@@ -31,6 +31,8 @@
     <color_rate_min>500</color_rate_min>
     <color_rate_max>20000</color_rate_max>
     <color_trace_tolerance>0.006</color_trace_tolerance>
+    <brightness_on_mode_preset>True</brightness_on_mode_preset>
+    <color_on_mode_preset>True</color_on_mode_preset>
   </capabilities>
   <connections>
     <connection>

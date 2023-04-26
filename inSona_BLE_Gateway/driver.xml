@@ -12,7 +12,7 @@
   </proxies>
   <control>lua_gen</control>
   <driver>DriverWorks</driver>
-  <version>101</version>
+  <version>104</version>
   <events />
   <capabilities />
   <connections>
@@ -67,7 +67,7 @@
       <property>
         <name>Active Status</name>
         <type>STRING</type>
-        <default>Not actived</default>
+        <default>Actived</default>
         <readonly>true</readonly>
       </property>
       <property>

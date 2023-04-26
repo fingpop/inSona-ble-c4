@@ -587,10 +587,15 @@ function RampToBrightness(level, rate)
         return
     end
     if rate ~= nil then
+        if rate < 0 then
+            rate = 0
+        end
+
         Dbg:Trace("RampToBrightness, rate: " .. rate)
     else
         Dbg:Trace("RampToBrightness, rate: Invalid")
-        return
+        -- return
+        rate = 0
     end
 
     if gIsDimmable == false and level > 0 then
@@ -598,9 +603,6 @@ function RampToBrightness(level, rate)
     end
 
     -- Rate < 0 means it is up to the driver to select a rate. Use 0 as instant change.
-    if rate < 0 then
-        rate = 0
-    end
 
     gBrightnessTarget = tonumber(level)
     gRampTimeLeft = tonumber(rate)
@@ -690,13 +692,14 @@ function RampToColor(X, Y, colorMode, rate)
     end
 
     if rate then
+        if rate < 0 then
+            rate = 0
+        end
+
         Dbg:Trace("RampToColor, rate: " .. rate)
     else
         Dbg:Trace("RampToColor, Rate Invalid")
-        return
-    end
-
-    if rate < 0 then
+        -- return
         rate = 0
     end
 

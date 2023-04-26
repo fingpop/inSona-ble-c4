@@ -588,9 +588,14 @@ function RampToBrightness(level, rate)
     end
     if rate ~= nil then
         Dbg:Trace("RampToBrightness, rate: " .. rate)
+        if rate < 0 then
+            rate = 0
+        end
+
     else
+        rate = 0
         Dbg:Trace("RampToBrightness, rate: Invalid")
-        return
+        -- return
     end
 
     if gIsDimmable == false and level > 0 then
@@ -598,9 +603,6 @@ function RampToBrightness(level, rate)
     end
 
     -- Rate < 0 means it is up to the driver to select a rate. Use 0 as instant change.
-    if rate < 0 then
-        rate = 0
-    end
 
     gBrightnessTarget = tonumber(level)
     gRampTimeLeft = tonumber(rate)
@@ -690,13 +692,13 @@ function RampToColor(X, Y, colorMode, rate)
     end
 
     if rate then
+        if rate < 0 then
+            rate = 0
+        end
+
         Dbg:Trace("RampToColor, rate: " .. rate)
     else
         Dbg:Trace("RampToColor, Rate Invalid")
-        return
-    end
-
-    if rate < 0 then
         rate = 0
     end
 
@@ -725,7 +727,7 @@ function RampToColor(X, Y, colorMode, rate)
     end
 
     if (colorMode == 1) then
-        local cct = C4:ColorXYtoCCT(X, Y)
+        local cct = C4:ColorXYtoCCT(tonumber(X), tonumber(Y))
         g_temp = math.floor(((cct - gCCTMin) / (gCCTMax - gCCTMin)) * 100)
 
         C4:SendToProxy(1, "BLE_COMMAND", {
@@ -737,7 +739,7 @@ function RampToColor(X, Y, colorMode, rate)
         }, "NOTIFY");
 
     elseif (colorMode == 0) then
-        local h, s, v = C4:ColorXYtoHSV(X, Y)
+        local h, s, v = C4:ColorXYtoHSV(tonumber(X), tonumber(Y))
         Dbg:Trace(string.format("GetSimulatedColor, HSV: H = %d, S = %d, V = %d]", h, s, v))
 
         C4:SendToProxy(1, "BLE_COMMAND", {

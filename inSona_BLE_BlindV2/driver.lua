@@ -4,7 +4,7 @@ DriverHelper.DebugTime = 45
 currentLevel = 0
 PROTOCAL_BINDING = 1
 PROXY_BINDING = 5001
-gDriverVersion = 1.01
+gDriverVersion = 1.05
 level_target = tonumber(Properties["Blind Level"])
 
 gDbgPrint = false
@@ -54,7 +54,10 @@ function ReceivedFromProxy(idBinding, strCommand, tParams)
         end
     end
     if (idBinding == 5001) then
-        local level = tonumber(tParams.LEVEL_TARGET)
+        local level = 0
+        if (tParams ~= nil) then
+            level = tonumber(tParams.LEVEL_TARGET)
+        end
         if (strCommand == "SET_LEVEL_TARGET") then
 
             SetLevel(tonumber(tParams.LEVEL_TARGET))
