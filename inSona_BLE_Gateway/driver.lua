@@ -1,5 +1,5 @@
 ProxyHelper = {};
-ProxyHelper.DriverVersion = "1.05";
+ProxyHelper.DriverVersion = "1.06";
 ProxyHelper.CommandList = {};
 -- g_ServerIPAddress = Properties["IP Address"]
 -- g_Port = tonumber(Properties["Port"])
@@ -144,21 +144,25 @@ function CommandInterpreter(cmdType, command, level, id, time, temp, v)
 
     if (cmdType == "Dim") then
 
-        if (tonumber(level) == 0) then
-            action = 'onoff'
-            -- value = 0
-        else
-            action = "level"
-        end
+        -- if (tonumber(level) == 0) then
+        --     action = 'onoff'
+        -- elseif (tonumber(level) == 100) then
+        --     -- value = 0
+        --     action = 'onoff'
+        --     set_level = 1
+        -- else
+        --     action = "level"
+        -- end
+        action = "level"
 
         buf = '{"version": 1,"uuid": 1,"method": "c.control","did":"' .. id .. '",' .. '"action": "' .. action ..
-                  '","value":[' .. set_level .. '],"transition":' .. 0 .. '}'
+                  '","value":[' .. set_level .. '],"transition":' .. transition .. '}'
 
     elseif (cmdType == "Temp") then
         action = "ctl"
         set_temp = temp
         buf = '{"version": 1,"uuid": 1,"method": "c.control","did":"' .. id .. '",' .. '"action": "' .. action ..
-                  '","value":[' .. set_level .. ',' .. set_temp .. '],"transition":' .. 0 .. '}'
+                  '","value":[' .. set_level .. ',' .. set_temp .. '],"transition":' .. transition .. '}'
 
     elseif (cmdType == "Switch") then
         action = 'onoff'
@@ -169,7 +173,7 @@ function CommandInterpreter(cmdType, command, level, id, time, temp, v)
         set_temp = temp
 
         buf = '{"version": 1,"uuid": 1,"method": "c.control","did":"' .. id .. '",' .. '"action": "' .. action ..
-                  '","value":[' .. set_level .. ',' .. set_temp .. ',' .. v .. '],"transition":' .. 0 .. '}'
+                  '","value":[' .. set_level .. ',' .. set_temp .. ',' .. v .. '],"transition":' .. transition .. '}'
 
     elseif (cmdType == "Blind") then
         if (tonumber(level) == 101) then

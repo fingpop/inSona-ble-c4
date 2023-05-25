@@ -12,7 +12,7 @@
   </proxies>
   <control>lua_gen</control>
   <driver>DriverWorks</driver>
-  <version>104</version>
+  <version>106</version>
   <events />
   <capabilities />
   <connections>

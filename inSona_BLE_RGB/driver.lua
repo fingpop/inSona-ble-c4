@@ -610,7 +610,8 @@ function RampToBrightness(level, rate)
         ["CmdType"] = "Dim",
         ["Command"] = "Command",
         ["Level"] = level,
-        ["MacAdd"] = g_MacAdd
+        ["MacAdd"] = g_MacAdd,
+        ["time"] = gRampTimeLeft
     }, "NOTIFY");
 
     UpdateLightColor(gBrightness, gBrightnessTarget)
@@ -736,7 +737,8 @@ function RampToColor(X, Y, colorMode, rate)
             ["Command"] = Command,
             ["Level"] = gBrightnessTarget,
             ["Temp"] = g_temp,
-            ["MacAdd"] = g_MacAdd
+            ["MacAdd"] = g_MacAdd,
+            ["time"] = rate
         }, "NOTIFY");
 
     elseif (colorMode == 0) then
@@ -749,7 +751,8 @@ function RampToColor(X, Y, colorMode, rate)
             ["Level"] = gBrightnessTarget,
             ["Temp"] = h,
             ["MacAdd"] = g_MacAdd,
-            ["Baohe"] = s
+            ["Baohe"] = s,
+            ["time"] = rate
         }, "NOTIFY");
 
     end

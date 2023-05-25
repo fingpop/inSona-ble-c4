@@ -608,7 +608,8 @@ function RampToBrightness(level, rate)
         ["CmdType"] = "Dim",
         ["Command"] = "Command",
         ["Level"] = level,
-        ["MacAdd"] = g_MacAdd
+        ["MacAdd"] = g_MacAdd,
+        ["time"] = rate
     }, "NOTIFY");
 
     UpdateLightColor(gBrightness, gBrightnessTarget)
