@@ -12,7 +12,7 @@
   </proxies>
   <control>lua_gen</control>
   <driver>DriverWorks</driver>
-  <version>106</version>
+  <version>107</version>
   <events />
   <capabilities />
   <connections>
@@ -59,12 +59,6 @@
   <config>
     <properties>
       <property>
-        <name>License</name>
-        <type>STRING</type>
-        <default></default>
-        <readonly>false</readonly>
-      </property>
-      <property>
         <name>Active Status</name>
         <type>STRING</type>
         <default>Actived</default>
@@ -110,6 +104,12 @@
         <default />
         <readonly>true</readonly>
       </property>
+      <property>
+        <name>ADVSceneData</name>
+        <type>STRING</type>
+        <default />
+        <readonly>true</readonly>
+      </property>
     </properties>
     <actions>
       <action>
@@ -133,6 +133,25 @@
           <param>
             <name>Scenes</name>
             <type>CUSTOM_SELECT:GetScenes</type>
+          </param>
+        </params>
+      </command>
+      <command>
+        <name>Active Advanced Scenes</name>
+        <description>Select Scenes PARAM1 on NAME PARAM2 on NAME</description>
+        <params>
+          <param>
+            <name>name</name>
+            <type>CUSTOM_SELECT:GetAdvancedScenes</type>
+          </param>
+          <param>
+            <name>control</name>
+            <type>LIST</type>
+            <default></default>
+            <items>
+              <item>start</item>
+              <item>stop</item>
+            </items>
           </param>
         </params>
       </command>

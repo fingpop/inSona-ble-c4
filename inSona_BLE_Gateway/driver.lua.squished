@@ -1,5 +1,5 @@
 ProxyHelper = {};
-ProxyHelper.DriverVersion = "1.06";
+ProxyHelper.DriverVersion = "1.07";
 ProxyHelper.CommandList = {};
 -- g_ServerIPAddress = Properties["IP Address"]
 -- g_Port = tonumber(Properties["Port"])
@@ -18,33 +18,10 @@ rooms = {}
 inSonaHelper = {}
 
 gSendCommandInterval = 100
+ip_address = C4:GetBindingAddress(6001)
 
 -- 封装打印日志
 gDbgPrint = false
-
-inSonaLicHelper = inSonaLicHelper or {};
-inSonaLicHelper.LicenseFileName = "12AC008CAECA485CCDDBFFC0CEFF63DE"
-inSonaLicHelper.DeviceTypeName = "INSBLE";
-inSonaLicHelper.DeviceName = "BLE Service";
-inSonaLicHelper.LicenseWebService = "http://licsvr.insona.cc/C4DevLicService/";
-inSonaLicHelper.RequestKeyTicketId = -1;
-inSonaLicHelper.ActionTicketId = -1;
-inSonaLicHelper.TrialLicenseTimerCount = 0;
-inSonaLicHelper.ReceivedCommunicateRawKey = "";
-inSonaLicHelper.ReceivedCommunicateKey = "";
-inSonaLicHelper.LicenseAction = "";
-inSonaLicHelper.CommunicateLicenseKey = "4334494e545649544164617869616e67";
-inSonaLicHelper.BindLicenseKey = "202020202065736e6563694c646e6942";
-inSonaLicHelper.unBindLicenseKey = "20202065736e6563694c646e69426e75";
-inSonaLicHelper.HasLicense = inSonaLicHelper.HasLicense or false;
-inSonaLicHelper.Actions = {
-    ["Active license"] = "ActiveV2",
-    ["Remove license"] = "RemoveRequest",
-    ["Trial license"] = "ActiveV2",
-    ["TrialOverTime"] = "TrialOverTime",
-    ["Active license V2"] = "ActiveV2",
-    ["RecheckV2"] = "RecheckV2"
-}
 
 json = require("json")
 
@@ -58,16 +35,7 @@ end
 function OnPropertyChanged(strProperty)
     local propVal = Properties[strProperty];
     dbg("strProperty = " .. strProperty .. " changed to: " .. propVal)
-    if (strProperty == "License") then
-        propVal = string.gsub(propVal, "\r", "");
-        propVal = string.gsub(propVal, "\n", "");
-        propVal = string.gsub(propVal, "\t", "");
-        propVal = string.gsub(propVal, " ", "");
-        if (propVal ~= Properties[strProperty]) then
-            C4:UpdateProperty(strProperty, propVal);
-        end
-        inSonaLicHelper.RequstCommunicateKey("Active license V2");
-    elseif (strProperty == "Debug Mode") then
+    if (strProperty == "Debug Mode") then
         DriverHelper.DebugMode = (propVal == "true");
         if (DriverHelper.DebugMode) then
             DriverHelper.DebugTimer = DriverHelper.AddTimer(DriverHelper.DebugTimer, DriverHelper.DebugTime, "MINUTES",
@@ -91,6 +59,11 @@ function OnPropertyChanged(strProperty)
         if (gSceneInfo == nil) then
             gSceneInfo = {}
         end
+	elseif (strProperty == "ADVSceneData") then
+	    gAdvancedSceneLIST = loadstring("return " .. propVal)()
+	    if (gAdvancedSceneLIST == nil) then
+	        gAdvancedSceneLIST = {}
+	    end
     end
 
 end
@@ -200,9 +173,6 @@ function ProxyHelper.BuildCommand(data)
 end
 
 function ProxyHelper.SendCommand(cmd)
-    if (inSonaLicHelper.HasActivedLicense() ~= true) then
-        return;
-    end
 
     print(cmd)
     C4:SendToNetwork(6001, 8091, ProxyHelper.BuildCommand(cmd))
@@ -394,7 +364,7 @@ function ProcessReply(strData)
         elseif (response.evt == "switch.key") then
             for str in string.gmatch(strData, "{.-}") do
                 local r_response = json:decode(str)
-                print(r_response.value[2] .. "type : " .. type(r_response.value[2]))
+                -- print(r_response.value[2])
                 if (r_response.value[2] == 0 or r_response.value[2] == 2) then
                     C4:SendToProxy(1, "KEYPAD_BUTTON_ACTION", {
                         ["DeviceID"] = r_response.did,
@@ -613,6 +583,9 @@ function SyncProject()
 
     ProxyHelper.SendCommand(cmd)
 
+    GetScenes()
+    GetAdvancedScenesInfo()
+
 end
 
 function GetScenes()
@@ -649,8 +622,51 @@ function SendScensCommand(name)
 
 end
 
+function SendAdvancedScene(name, control)
+    for k, v in pairs(gAdvancedSceneInfo) do
+        if (v.name == name) then
+            -- local buf = "{id:" .. v.id .. ",control:" .. control .."}"
+            local buf = '{"id":' .. v.id .. ',"control":"' .. control .. '"}'
+            print(buf)
+            local url = "http://" .. ip_address .. ':9090/scene/control'
+            print(url)
+
+            local t = C4:url():OnDone(function(transfer, responses, errCode, errMsg)
+                if (errCode == 0) then
+                    local lresp = responses[#responses]
+                    print(
+                        "OnDone: transfer succeeded (" .. #responses .. " responses received), last response code: " ..
+                            lresp.code)
+                    for hdr, val in pairs(lresp.headers) do
+                        print("OnDone: " .. hdr .. " = " .. val)
+                    end
+                    print("OnDone: body of last response: " .. tostring(lresp.body))
+                else
+                    if (errCode == -1) then
+                        print("OnDone: transfer was aborted")
+                    else
+                        print(
+                            "OnDone: transfer failed with error " .. errCode .. ": " .. errMsg .. " (" .. #responses ..
+                                " responses completed)")
+                    end
+                end
+            end):Post(url, buf, {
+                ["Expect"] = "100-continue"
+            })
+
+        end
+    end
+
+end
+
 function ExecuteCommand(strCommand, tParams)
     dbg("ExecuteCommand function called with : " .. strCommand)
+    if (nil ~= tParams) then
+        for k, v in pairs(tParams) do
+            print(k .. ": " .. v)
+        end
+    end
+
     if (strCommand == "LUA_ACTION" and tParams ~= nil) then
         for cmd, cmdv in pairs(tParams) do
             if cmd == "ACTION" then
@@ -748,6 +764,9 @@ function ExecuteCommand(strCommand, tParams)
         end
     elseif (strCommand == "Active Scenes") then
         SendScensCommand(tParams.Scenes)
+    elseif (strCommand == "Active Advanced Scenes") then
+        SendAdvancedScene(tParams.name, tParams.control)
+
     end
 end
 
@@ -760,6 +779,63 @@ function OnBindingChanged(idBinding, strClass, bIsBound)
     end
 end
 
+-- 新增获取动态场景的 http协议 ---------------------------------------------------------------------
+function GetAdvancedScenesInfo()
+
+    local t = C4:url()
+    t:OnDone(function(transfer, responses, errCode, errMsg)
+        local temp = {}
+
+        if (errCode == 0) then
+            local lresp = responses[#responses]
+            -- print("OnDone: transfer succeeded (" .. #responses .. " responses received), last response code: " .. lresp.code)
+            for hdr, val in pairs(lresp.headers) do
+                -- print("OnDone: " .. hdr .. " = " .. val)
+            end
+            -- print("OnDone: body of last response: " .. tostring(lresp.body))
+            local response = json:decode(lresp.body)
+            gAdvancedSceneInfo = response.result.advancedScene
+			local info = table2string(gAdvancedSceneInfo)
+			C4:UpdateProperty("ADVSceneData", info)
+            gAdvancedSceneLIST = {}
+
+            for i = 1, #gAdvancedSceneInfo do
+                if (tonumber(gAdvancedSceneInfo[i].id) > 9999) then
+                    if (gAdvancedSceneInfo[i].name ~= nil) then
+                        print(gAdvancedSceneInfo[i].name)
+                        table.insert(gAdvancedSceneLIST, gAdvancedSceneInfo[i].name)
+						
+                    end
+                end
+            end
+        else
+            if (errCode == -1) then
+                print("OnDone: transfer was aborted")
+            else
+                print("OnDone: transfer failed with error " .. errCode .. ": " .. errMsg .. " (" .. #responses ..
+                          " responses completed)")
+            end
+        end
+    end)
+    t:SetOptions({
+        ["fail_on_error"] = false,
+        ["timeout"] = 30,
+        ["connect_timeout"] = 10
+    })
+
+    url = "http://" .. ip_address .. ':9090/scene/config'
+
+    t:Get(url, {
+        ["Expect"] = "100-continue"
+    })
+end
+
+function GetAdvancedScenes()
+    return gAdvancedSceneLIST
+end
+
+-- http  end ---------------------------------------------------------------------
+
 function OnTimerExpired(idTimer)
     if (idTimer == DriverHelper.ResetSendBufTimer) then
         --  ResendBuf()
@@ -767,238 +843,14 @@ function OnTimerExpired(idTimer)
 
     elseif (idTimer == DriverHelper.UDPSendTimer) then
         SendCommandList()
-    elseif idTimer == DriverHelper.TrialLicenseTimerId then
-        inSonaLicHelper.TrialLicenseTimerCount = inSonaLicHelper.TrialLicenseTimerCount + 1;
-        if (inSonaLicHelper.TrialLicenseTimerCount > 720) then
-            DriverHelper.TrialLicenseTimerId = DriverHelper.KillTimer(DriverHelper.TrialLicenseTimerId);
-            C4:UpdateProperty("Active Status", "Removed");
-            inSonaLicHelper.HasLicense = false;
-            inSonaLicHelper.RequstCommunicateKey("TrialOverTime");
-        end
-    elseif (idTimer == DriverHelper.RecheckLicenseTimerId) then
-        inSonaLicHelper.CheckLocalLicense();
-    elseif (idTimer == DriverHelper.ReactiveLicenseTimerId) then
-        inSonaLicHelper.RequstCommunicateKey("Active license");
     end
 end
 
-function ReceivedAsync(ticketId, strData)
-    if (strData == "Error") then
-        return
+function OnDriverLateInit()
+    for k, v in pairs(Properties) do
+        OnPropertyChanged(k)
     end
-
-    if (ticketId == inSonaLicHelper.RequestKeyTicketId) then
-        inSonaLicHelper.RequestKeyTicketId = -1;
-        inSonaLicHelper.ReceivedRequestCommunicateKey(strData);
-    elseif (ticketId == inSonaLicHelper.ActionTicketId) then
-        inSonaLicHelper.ActionTicketId = -1;
-        if (string.find(strData, inSonaLicHelper.LicenseWebService) ~= nil) then
-            DriverHelper.dbg(strData)
-        elseif (inSonaLicHelper.LicenseAction == "RemoveRequest") then
-            inSonaLicHelper.RemoveLicense(strData);
-        elseif (inSonaLicHelper.LicenseAction == "ActiveV2") then
-            inSonaLicHelper.AcitveLicenseV2(strData);
-        elseif (inSonaLicHelper.LicenseAction == "RecheckV2") then
-            inSonaLicHelper.RecheckLicenseV2(strData);
-        end
-    end
+    SyncProject()
 end
-
-function inSonaLicHelper.RequstCommunicateKey(cmdAction)
-    if (Properties["License"] == "") then
-        return
-    end
-
-    inSonaLicHelper.LicenseAction = inSonaLicHelper.Actions[cmdAction];
-
-    inSonaLicHelper.ActionTicketId = -1;
-    inSonaLicHelper.ReceivedCommunicateKey = "";
-    inSonaLicHelper.ReceivedCommunicateRawKey = "";
-    inSonaLicHelper.RequestKeyTicketId = C4:urlGet(inSonaLicHelper.LicenseWebService .. "CommnunicateKey?p=C4inSona_*K");
-end
-
-function inSonaLicHelper.ReceivedRequestCommunicateKey(keyData)
-
-    inSonaLicHelper.ReceivedCommunicateRawKey = keyData;
-    keyData = string.gsub(keyData, "*", "+");
-    keyData = string.gsub(keyData, "-", "/");
-    keyData = string.gsub(keyData, "_", "=");
-    teaData = C4:Base64Decode(keyData);
-    inSonaLicHelper.ReceivedCommunicateKey = C4:TEADecrypt(teaData, inSonaLicHelper.CommunicateLicenseKey);
-
-    inSonaLicHelper.StartLicenseRequest(inSonaLicHelper.LicenseAction);
-    if inSonaLicHelper.LicenseAction == "RemoveRequest" then
-        C4:UpdateProperty("Active Status", "Removed");
-        inSonaLicHelper.HasLicense = false;
-        C4:UpdateProperty("License", "");
-    end
-end
-
-function inSonaLicHelper.StartLicenseRequest(requestAction)
-    local para = "C4_1;" .. inSonaLicHelper.DeviceTypeName .. ";CiI" .. C4:GetUniqueMAC() .. "," ..
-                     inSonaLicHelper.DeviceName .. "," .. Properties["License"];
-    while (string.len(para) % 4 > 0) do
-        para = para .. " "
-    end
-    key = inSonaLicHelper.ReceivedCommunicateKey ..
-              string.sub(inSonaLicHelper.CommunicateLicenseKey, string.len(inSonaLicHelper.ReceivedCommunicateKey) + 1,
-            32);
-
-    e = C4:TEAEncrypt(para, key)
-    base64Str = C4:Base64Encode(e);
-    base64Str = string.gsub(base64Str, "+", "*");
-    base64Str = string.gsub(base64Str, "/", "-");
-    base64Str = string.gsub(base64Str, "=", "_");
-
-    inSonaLicHelper.ActionTicketId = C4:urlGet(
-        inSonaLicHelper.LicenseWebService .. requestAction .. "?p=" .. base64Str .. "&k=" ..
-            inSonaLicHelper.ReceivedCommunicateRawKey);
-end
-
-function inSonaLicHelper.AcitveLicenseV2(licenseData)
-    local lic, key1 = inSonaLicHelper.ParseURLBase64(licenseData, inSonaLicHelper.BindLicenseKey)
-
-    if ("CiA" .. Properties["License"] == lic) then
-        C4:FileDelete(inSonaLicHelper.LicenseFileName);
-        fh = C4:FileOpen(inSonaLicHelper.LicenseFileName)
-        if (fh == -1) then
-            C4:UpdateProperty("Active Status", "Failed")
-            inSonaLicHelper.HasLicense = false;
-        else
-            DriverHelper.TrialLicenseTimerId = DriverHelper.KillTimer(DriverHelper.TrialLicenseTimerId);
-            DriverHelper.ReactiveLicenseTimerId = DriverHelper.KillTimer(DriverHelper.ReactiveLicenseTimerId);
-
-            enLic = C4:TEAEncrypt("CiI" .. Properties["License"], key1);
-            base64Lic = C4:Base64Encode(enLic);
-
-            C4:FileWriteString(fh, Properties["License"]);
-            C4:FileWriteString(fh, base64Lic);
-
-            C4:FileClose(fh)
-
-            C4:UpdateProperty("Active Status", "Actived");
-            inSonaLicHelper.HasLicense = true;
-        end
-    elseif ("CiT" .. Properties["License"] == lic) then
-        C4:FileDelete(inSonaLicHelper.LicenseFileName);
-        C4:UpdateProperty("Active Status", "Trial")
-        inSonaLicHelper.HasLicense = true;
-        DriverHelper.TrialLicenseTimerId = DriverHelper.AddTimer(DriverHelper.TrialLicenseTimerId, 1, "HOURS", true);
-    else
-        C4:UpdateProperty("Active Status", "Failed")
-        inSonaLicHelper.HasLicense = false;
-    end
-end
-
-function inSonaLicHelper.RemoveLicense(licenseData)
-    local lic = inSonaLicHelper.ParseURLBase64(licenseData, inSonaLicHelper.unBindLicenseKey);
-
-    C4:UpdateProperty("Active Status", "Removed");
-    inSonaLicHelper.HasLicense = false;
-    if ("CiI" .. Properties["License"] == lic and C4:FileExists(inSonaLicHelper.LicenseFileName)) then
-        C4:FileDelete(inSonaLicHelper.LicenseFileName);
-        inSonaLicHelper.StartLicenseRequest("RemoveConfirm");
-    end
-end
-
-function inSonaLicHelper.RecheckLicenseV2(licenseData)
-    local lic = inSonaLicHelper.ParseURLBase64(licenseData, inSonaLicHelper.BindLicenseKey);
-    lic = string.gsub(lic, " ", "");
-    dbg(lic);
-    if (lic == "SUCCEED") then
-        DriverHelper.RecheckLicenseTimerId = DriverHelper.KillTimer(DriverHelper.RecheckLicenseTimerId);
-    else
-        C4:UpdateProperty("Active Status", "Failed");
-        inSonaLicHelper.HasLicense = false;
-        C4:FileDelete(inSonaLicHelper.LicenseFileName);
-        DriverHelper.ReactiveLicenseTimerId = DriverHelper.AddTimer(DriverHelper.ReactiveLicenseTimerId, 1, "HOURS",
-            true);
-    end
-end
-
-function inSonaLicHelper.CheckLocalLicense()
-    local bexist = C4:FileExists(inSonaLicHelper.LicenseFileName)
-    if (bexist) then
-        local fh = C4:FileOpen(inSonaLicHelper.LicenseFileName)
-        if (fh == -1) then
-            C4:UpdateProperty("Active Status", "Failed");
-            inSonaLicHelper.HasLicense = false;
-            C4:FileDelete(inSonaLicHelper.LicenseFileName);
-        else
-            local fileSize = C4:FileGetSize(fh);
-
-            C4:FileSetPos(fh, 0);
-            local localLic = C4:FileRead(fh, fileSize);
-            C4:FileClose(fh);
-            local rawLic = string.sub(localLic, 0, 29);
-
-            local base64lic = string.sub(localLic, 30, string.len(localLic));
-
-            local teaData = C4:Base64Decode(base64lic);
-
-            local key = C4:GetUniqueMAC();
-            key = key .. string.sub(inSonaLicHelper.BindLicenseKey, string.len(key) + 1, 32);
-            local lic = C4:TEADecrypt(teaData, key);
-
-            if ("CiI" .. rawLic == lic) then
-                C4:UpdateProperty("License", rawLic);
-                C4:UpdateProperty("Active Status", "Actived");
-                inSonaLicHelper.HasLicense = true;
-                inSonaLicHelper.RequstCommunicateKey("RecheckV2");
-
-                DriverHelper.RecheckLicenseTimerId = DriverHelper.AddTimer(DriverHelper.RecheckLicenseTimerId, 1,
-                    "HOURS", true);
-            else
-                C4:FileDelete(inSonaLicHelper.LicenseFileName);
-                C4:UpdateProperty("Active Status", "Failed");
-                inSonaLicHelper.HasLicense = false;
-            end
-        end
-    else
-        C4:UpdateProperty("Active Status", "Not Active");
-        inSonaLicHelper.HasLicense = false;
-        inSonaLicHelper.RequstCommunicateKey("Active license");
-    end
-end
-
-function inSonaLicHelper.ParseURLBase64(urlCode, liceKey)
-    urlCode = string.gsub(urlCode, "*", "+");
-    urlCode = string.gsub(urlCode, "-", "/");
-    urlCode = string.gsub(urlCode, "_", "=");
-
-    local teaData = C4:Base64Decode(urlCode);
-    local key1 = C4:GetUniqueMAC();
-    key1 = key1 .. string.sub(liceKey, string.len(key1) + 1, 32);
-    local key2 = inSonaLicHelper.ReceivedCommunicateKey ..
-                     string.sub(inSonaLicHelper.CommunicateLicenseKey,
-            string.len(inSonaLicHelper.ReceivedCommunicateKey) + 1, 32);
-    if (teaData == nil) then
-        return nil, nil;
-    end
-    if (teaData == "") then
-        return nil, nil;
-    end
-
-    local lic = C4:TEADecrypt(teaData, key1);
-    lic = C4:TEADecrypt(lic, key2);
-
-    return lic, key1;
-end
-
-function inSonaLicHelper.HasActivedLicense()
-    -- local status = Properties["Active Status"];
-    -- return inSonaLicHelper.HasLicense and (status == "Actived" or status == "Trial");
-    return true
-end
-
-inSonaLicHelper.CheckLocalLicense();
 
 C4:UpdateProperty("Driver Version", ProxyHelper.DriverVersion)
-
-for k, v in pairs(Properties) do
-    OnPropertyChanged(k)
-end
-
-C4:SetPropertyAttribs("License", 1)
-C4:SetPropertyAttribs("Active Status", 1)
-
