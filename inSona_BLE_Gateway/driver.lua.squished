@@ -1,5 +1,5 @@
 ProxyHelper = {};
-ProxyHelper.DriverVersion = "1.07";
+ProxyHelper.DriverVersion = "1.08";
 ProxyHelper.CommandList = {};
 -- g_ServerIPAddress = Properties["IP Address"]
 -- g_Port = tonumber(Properties["Port"])
@@ -851,6 +851,7 @@ function OnDriverLateInit()
         OnPropertyChanged(k)
     end
     SyncProject()
+    GetAdvancedScenesInfo()
 end
 
 C4:UpdateProperty("Driver Version", ProxyHelper.DriverVersion)
